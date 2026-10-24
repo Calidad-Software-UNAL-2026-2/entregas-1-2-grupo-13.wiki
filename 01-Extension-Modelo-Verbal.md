@@ -11,20 +11,17 @@ Las tecnologías a utilizar incluyen desarrollo en plataformas móviles (iOS y A
 
 - Los ciudadanos recibirán alertas en tiempo real sobre emergencias cercanas a su ubicación, facilitadas a través de notificaciones push en la aplicación.
 
-- Los usuarios podrán reportar situaciones de emergencia,
-indicando su localización y el tipo de incidente.
+- Los usuarios podrán reportar situaciones de emergencia, indicando su localización y el tipo de emergencia.
 
 - Los administradores del sistema tendrán acceso a un panel de control donde podrán gestionar las alertas, revisar los reportes enviados por los usuarios y analizar datos sobre emergencias pasadas.
 
-- Módulo de estadísticas que permita evaluar la efectividad del sistema y realizar mejoras continuas. __resolver ambiguedad, bajo que valores, condiciones se evalua la efectividad de un sistema__
+- Módulo de estadísticas que permita evaluar la efectividad del sistema y realizar mejoras continuas, donde se encontrará metricas de usabilidad, fiabilidad, disponibilidad y rendimiento especificados del modelo verbal y la ISO 25000.
 
 ## Requisitos no funcionales
 
 - La usabilidad será prioritaria, con una interfaz amigable y fácil de navegar, orientada a usuarios de todas las edades.
 
 - El rendimiento del sistema deberá asegurar un tiempo de respuesta inferior a 2 segundos para la recepción de alertas y la interacción en la aplicación.
->[!NOTE]
->RESOLVER AMBIGUEDAD, REQUISITO NO FUNCIONAL RESPUESTA MENOR 2 SEGUNDOS, CRITERIO DE CALIDAD MENOR 5 SEGUND
 
 - La disponibilidad se establecerá en un 99.9%, garantizando que el sistema esté operativo en todo momento, especialmente durante emergencias. 
 
@@ -33,16 +30,17 @@ indicando su localización y el tipo de incidente.
 - Además, la escalabilidad del sistema permitirá soportar un aumento en la cantidad de usuarios sin deteriorar su rendimiento.
 
 ## Requisitos de calidad
-- **Revisar la ambiguedad de 5 segundos vs 2 de no funcionales** Se espera que el tiempo máximo de respuesta al recibir una alerta no exceda los 5 segundos.
+- El tiempo máximo de respuesta al recibir una alerta no exceda los 2 segundos.
+> Se encuentra en una incosistencia en: "El tiempo máximo de respuesta al recibir una alerta no exceda los 5 segundos", ya que en los requisitos NO funcionales se establecio dichas respuesta deben ser menor a 2 segundos, por eso tomamos el menor valor.
 
-- Las medidas de seguridad incluyan encriptación de
-datos y autenticación de usuarios para proteger la información sensible segun ISO/IEC 27701, y el estandar OWASP ASVS.
+- Las medidas de seguridad incluyan encriptación de datos y autenticación de usuarios para proteger la información sensible segun ISO/IEC 27701, y el estandar OWASP ASVS.
 
 - El nivel mínimo aceptable de usabilidad, medido con el SUS (System Usability Scale), deberá superar 70 puntos, indicando una experiencia de usuario positiva.
 
-- Las métricas de confiabilidad se establecerán con un objetivo del 95% de disponibilidad **falta aclarar el periodo de tiempo, otras medidas de confiabilidad**
+- Las métricas de confiabilidad se establecerán con un objetivo del 99% de disponibilidad 
+> En este requisito, notamos una incosistencia en modelo verdad, orignalmente establece que:"Las métricas de confiabilidad se establecerán con un objetivo del 95% de disponibilidad", sin embargo en los requisitos no funcionales ya se habia se establecido que la disponibilidad sería del 99%, por este razon tomamos el mayor porcentaje.
 
-- la mantenibilidad del sistema se medirá mediante el tiempo promedio de resolución de incidencias, que no deberá exceder las 24 horas **aclarar que es un incidencia, respuesta al reporte? problemas en el desarrollo?, problemas de estabilidad del sistema?**
+- La ~~mantenibilidad~~ fiabilidad del sistema se medirá mediante el tiempo promedio de resolución de incidencias, que no deberá exceder las 24 horas.
 
 ## Justificación 
 Las ideas clave que sustentan el proyecto son la inmediatez, la accesibilidad y la fiabilidad de la información. Estas se ven reflejadas de mejor manera en lo requisito no funcionales planteados y ayudan a justificarlos mismos.
