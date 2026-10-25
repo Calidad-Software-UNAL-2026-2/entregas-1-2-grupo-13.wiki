@@ -31,7 +31,6 @@ Sistemas con los que EmergAlert interactúa.
 |---|---|---|
 | Servicio de notificaciones push | Servicio de las plataformas móviles que entrega las alertas a los dispositivos. | Explícito (objetivos específicos y requisitos funcionales) |
 | Servicio de geolocalización | Proporciona la ubicación del usuario para segmentar alertas y georreferenciar reportes. | Explícito (objetivos específicos y tecnologías) |
-| Plataforma de nube (backend) | Infraestructura escalable que aloja el backend y gestiona grandes volúmenes de datos. | Explícito (tecnologías) |
 | Base de datos de emergencias | Repositorio de emergencias con el que se integra el sistema. | Explícito (objetivos específicos) |
 
 ## Mapa de interesados — matriz influencia / impacto
