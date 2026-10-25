@@ -36,8 +36,6 @@ Sistemas con los que EmergAlert interactúa.
 
 ## Mapa de interesados — matriz influencia / impacto
 
-Incluye solo interesados.
-
 | | **Impacto bajo** | **Impacto alto** |
 |---|---|---|
 | **Influencia alta** | Ente regulador de protección de datos → *Mantenerlo satisfecho* | Autoridades / organismos gubernamentales, Patrocinador, Administrador del sistema, Equipo de desarrollo → *Trabajar de cerca con ellos* |
