@@ -18,7 +18,7 @@ Técnica aplicada: lista y mapa de interesados (BABOK 3.2, técnica 10.43).
 | Equipo de soporte y mantenimiento | Atiende las incidencias del sistema y debe resolverlas en un tiempo promedio inferior a 24 horas. | Inferido (requisito de mantenibilidad) |
 | Patrocinador / entidad contratante | Entidad que financia el piloto en Cali (p. ej., la Alcaldía) y decide si se expande a nivel nacional. | Inferido (alcance: piloto y expansión) |
 | Ente regulador de protección de datos | Autoridad de protección de datos personales en Colombia (Superintendencia de Industria y Comercio). Vigila el tratamiento de los datos de ubicación y personales. | Inferido (requisitos de seguridad, ISO/IEC 27701) |
-| Proveedores tecnológicos | Empresas que prestan los servicios externos de los que depende el sistema: notificaciones push, geolocalización e infraestructura en la nube. Sus servicios se detallan en [02e-Requisitos-Interfaz](02e-Requisitos-Interfaz). | Inferido (tecnologías del modelo verbal) |
+| Proveedores tecnológicos | Empresas que prestan los servicios externos de los que depende el sistema: notificaciones push, geolocalización e infraestructura en la nube. | Inferido (tecnologías del modelo verbal) |
 
 ## Mapa de interesados — matriz influencia / impacto (BABOK 3.2, técnica 10.43)
 
