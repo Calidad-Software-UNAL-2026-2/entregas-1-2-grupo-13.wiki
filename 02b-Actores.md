@@ -25,7 +25,7 @@ Técnica aplicada: lista y mapa de interesados (BABOK 3.2, técnica 10.43).
 
 ## Actores tecnológicos (sistemas externos)
 
-Sistemas con los que EmergAlert interactúa. Sus interfaces se detallan en [02e-Requisitos-Interfaz](02e-Requisitos-Interfaz).
+Sistemas con los que EmergAlert interactúa.
 
 | Actor/Rol | Descripción | Mencionado explícitamente / Inferido |
 |---|---|---|
