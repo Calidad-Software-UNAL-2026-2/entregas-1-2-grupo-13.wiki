@@ -151,7 +151,6 @@ Esta funcionalidad busca apoyar la toma de decisiones y mejorar el flujo de info
 Asimismo, el seguimiento de los tiempos de clasificación y atención permitirá obtener indicadores que contribuyan a evaluar la efectividad del proceso de gestión de emergencias y detectar oportunidades de mejora.
 
 ## Referencias
-- Ministerio de Salud y Proteccion Social de Colombia - Resolución 1644 de 2026 (2026)-https://www.minsalud.gov.co/Normatividad_Nuevo/Resoluci%C3%B3n%20No%201644%20de%202026.pdf
 - OASIS. (2010). Common Alerting Protocol Version 1.2. OASIS Standard. [https://docs.oasis-open.org/emergency/cap/v1.2/CAP-v1.2-os.html]
 - International Organization for Standardization. (2023). ISO/IEC 25010:2023. Systems and software engineering — Systems and software Quality Requirements and Evaluation (SQuaRE) — Product quality model. https://www.iso.org/standard/78176.html
 - International Organization for Standardization. (2023). ISO/IEC 25019:2023. Systems and software engineering — Systems and software Quality Requirements and Evaluation (SQuaRE) — Quality-in-use model. https://www.iso.org/standard/78177.html
