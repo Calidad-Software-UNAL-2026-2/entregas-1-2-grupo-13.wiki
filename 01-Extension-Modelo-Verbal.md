@@ -2,7 +2,7 @@
 
 ## Contexto del proyecto "EmergAlert"
 
-En un mundo donde los desastres naturales y las emergencias son cada vez más frecuentes, la necesidad de un sistema eficaz de comunicación se vuelve crucial. En diversas regiones de Colombia, la falta de información oportuna puede resultar en pérdidas humanas y materiales significativas. En este contexto, el proyecto “EmergAlert” surge como una respuesta a la creciente demanda de soluciones tecnológicas que permitan alertar a la población de manera rápida y efectiva ante situaciones críticas, como terremotos, incendios forestales y otros desastres.
+En un mundo donde los desastres naturales y las emergencias son cada vez más frecuentes, la necesidad de un sistema eficaz de comunicación se vuelve crucial. En diversas regiones de Colombia, la falta de información oportuna puede resultar en pérdidas humanas y materiales significativas. En este contexto, el proyecto “EmergAlert” surge como una respuesta a la creciente demanda de soluciones tecnológicas que permitan alertar a la población de manera rápida y efectiva ante situaciones de emergencia, como terremotos, incendios forestales y otros desastres.
 
 El entorno donde se plantea implementar el software abarca áreas metropolitanas y rurales, donde las comunidades a menudo carecen de infraestructura adecuada para la respuesta a emergencias.
 
@@ -14,27 +14,28 @@ La relevancia de “EmergAlert” se manifiesta en su potencial para conectar a 
 
 El proyecto “EmergAlert” consiste en el desarrollo de una plataforma de alertas instantáneas destinada a informar a los usuarios sobre situaciones de emergencia en tiempo real. Entre sus objetivos generales se encuentra la creación de una aplicación móvil que permita la recepción de alertas, así como el envío de reportes desde los usuarios hacia las autoridades competentes.
 
+Las situaciones de emergencia se delimitarán a, terremotos, incendios, deslizamientos y crecientes subitas.  
+
 Los objetivos específicos incluyen el desarrollo de un sistema de alertas basado en geolocalización, para enviar alertas personalizadas según la ubicación del usuario; la integración de una base de datos de emergencias y la implementación de un sistema de notificaciones push.
 
-Se entenderá por comunicación en tiempo real la transmisión de información entre los componentes del sistema con un tiempo inferior a 2 segundos. Este concepto también se aplicará a la comunicación bidireccional entre ciudadanos y administradores o autoridades competentes, considerando el tiempo de transmisión de la información y no el tiempo que una persona tarde en responder.
+La comunicación de alertas de emergencia se fundamentará en los principios del estándar Common Alerting Protocol (CAP 1.2), que establece un formato común para el intercambio de información sobre emergencias, incluyendo su identificación, ubicación, urgencia y área geográfica de aplicación.
+
+En EmergAlert, la comunicación en tiempo real se entenderá como la transmisión y puesta a disposición oportuna de información sobre emergencias entre el sistema, los ciudadanos y las autoridades competentes, conforme a los tiempos de respuesta establecidos en los requisitos de calidad.
+
+La informacion sobre los desastres naturales provienen del SGC (Sistema Geológico Colombiano - sismos), el el IDEAM (Instituto de Hidrología, Meteorología y Estudios Ambientales - Incendios, deslizamientos y crecientes hidrológicas), los reportes de esatas entidades disparan el lanzamiento de alertas de la aplicación. Ademas las aleratas presentees en las bases de datos de estas entidades gubernamentales describen la emergencia junto con informacion geografica de las areas de afectación (descrito en km a la redonda, o un poligonos), y el foco. 
 
 La duración estimada del proyecto es de seis meses, distribuidos en fases de investigación, desarrollo, pruebas y lanzamiento.
 Las tecnologías a utilizar incluyen desarrollo en plataformas móviles (iOS y Android), servicios de geolocalización y un backend escalable basado en la nube que permita gestionar grandes volúmenes de datos.
 El alcance del proyecto abarca inicialmente una ciudad piloto, Cali, con la meta de expandirse a nivel nacional (Colombia) en el futuro.
 
->[!NOTE]
->Nota sobre el alcance: La selección de Cali como ciudad piloto corresponde a una delimitación propuesta por el equipo, puesto que el modelo verbal original no establece una ciudad específica.
-
 ## Requisitos Funcionales
 - Los ciudadanos recibirán alertas en tiempo real sobre emergencias cercanas a su ubicación, facilitadas a través de notificaciones push en la aplicación.
 
-  Se entenderá por emergencia cercana aquella cuya ubicación se encuentre dentro de una distancia determinada respecto a la ubicación del usuario. El sistema utilizará este criterio de proximidad para identificar a los ciudadanos que deben recibir la alerta.
+  Se entenderá por emergencia cercana aquella donde la ubicacion geografica del usuario se encuentre dentro dela area de afectación estimada por el SGC y el IDEAM (radio o polígono), además de establecer el criterio de cercania, proximidad euclidiana al foco donde se presenta la emergencia. El sistema utilizará este criterio de ubicacion para identificar a los ciudadanos que deben recibir la alerta, y de proximidad para identificar a quienes enviar con mayor urgencia las alertas.
 
-  Nota: La distancia máxima para considerar una emergencia cercana deberá establecerse con el Product Owner, teniendo en cuenta que el área de afectación puede variar según el tipo de emergencia.
+- Los usuarios podrán reportar situaciones de emergencia, el tipo de emergencia (afectacion directa, indirecta, reportar desastre natural), podrán proporcionar información descriptiva que permita contextualizar mejor la situación reportada, _Además de indicar segun los recursos educativos de la plataforma la gravedad de la emergencia "riesgo" (grave, medio, bajo)_ este ultimo haciendo puente de integracion con el **nuevo** requisito funcional.
 
-- Los usuarios podrán reportar situaciones de emergencia, indicando su localización y el tipo de emergencia. Adicionalmente, podrán proporcionar información descriptiva que permita contextualizar mejor la situación reportada.
-
-  Los reportes serán recibidos por el sistema y puestos a disposición de los administradores o autoridades competentes para su revisión y validación. Un reporte ciudadano no se considerará automáticamente una emergencia confirmada ni generará una alerta pública sin la validación correspondiente.
+  Los reportes serán recibidos por el sistema y puestos a disposición de los administradores o autoridades competentes para su revisión y validación. Un reporte ciudadano no se considerará automáticamente una emergencia confirmada ni generará una alerta pública, (en caso de ser un desastre natural no identificado por alguna de las 2 entidades gubernamentales) sin la validación correspondiente.
 
 - Los administradores del sistema tendrán acceso a un panel de control donde podrán gestionar las alertas, revisar los reportes enviados por los usuarios y analizar datos sobre emergencias pasadas.
 
@@ -59,25 +60,28 @@ El alcance del proyecto abarca inicialmente una ciudad piloto, Cali, con la meta
 
   Para las alertas de emergencia, este tiempo se medirá desde el momento en que una emergencia validada es registrada o publicada en la base de datos de emergencias hasta que la notificación llega al dispositivo del usuario destinatario.
 
-  En la comunicación bidireccional, el tiempo se medirá desde que un usuario o administrador envía información mediante el sistema hasta que esta queda disponible para el destinatario correspondiente. No se incluye el tiempo que una persona tarde en consultar o responder la información recibida.
-
-  Nota: La verificación de estos tiempos deberá considerar condiciones de prueba definidas, como conectividad activa, dispositivo operativo y permisos de notificación habilitados. La entrega efectiva de notificaciones push depende también de servicios externos y de la conectividad del usuario, por lo que será necesario validar la viabilidad técnica de garantizar el tiempo de entrega extremo a extremo.
+  En la comunicación bidireccional, el tiempo se medirá desde que un usuario o administrador envía información mediante el sistema hasta que esta queda disponible para el destinatario correspondiente.
 
 - La disponibilidad se establecerá en un 99,9 %, entendida como la proporción de tiempo durante la cual la plataforma se encuentra operativa y accesible para prestar sus servicios.
 
   Este requisito busca garantizar la continuidad del servicio, especialmente durante situaciones de emergencia.
+
 - En cuanto a la accesibilidad, la aplicación se desarrollará tomando como referencia los requisitos aplicables de la norma EN 301 549, relacionada con la accesibilidad de productos y servicios de tecnologías de información y comunicación.
 
   Se buscará facilitar la utilización de la plataforma por personas con discapacidad, considerando aspectos como la presentación comprensible de la información, el contraste visual, la compatibilidad con tecnologías de asistencia y la navegación accesible.
 
-- La escalabilidad del sistema permitirá soportar un aumento en la cantidad de usuarios y solicitudes sin un deterioro significativo del rendimiento establecido.
+- EmergAlert deberá contar con la capacidad de soportar el crecimiento progresivo de usuarios y los incrementos extraordinarios de demanda que puedan presentarse durante situaciones de emergencia, manteniendo los requisitos establecidos de rendimiento y disponibilidad. Estos estandares estan definidos por la norma ISO/IEC 25010 donde clasifica la escalabilidad dentro de Flexibilidad.
 
-  Nota pendiente de aclaración con el Product Owner: El modelo verbal original no especifica una cantidad inicial de usuarios ni el incremento esperado durante situaciones de emergencia. Es necesario esclarecer estos valores para establecer escenarios de carga y determinar las condiciones bajo las cuales se evaluará la escalabilidad del sistema.
+  Se distinguirá entre la concurrencia habitual, la concurrencia máxima durante emergencias y el volumen de notificaciones que deban distribuirse simultáneamente.
+
+  Los umbrales específicos de capacidad serán determinados mediante la estimación de usuarios del piloto en Cali y el análisis de escenarios de carga normal y extraordinaria, tomando como referencia los lineamientos de escalabilidad del MinTIC y las necesidades de las autoridades competentes.
+
+  La Resolución 2160 de 2020 del MinTIC, en su apartado 11.2, aborda expresamente la escalabilidad de los Servicios Ciudadanos Digitales, proponiendo que para estos servicios se debe suponer que la cantidad de usuarios se duplicará cada 2 años.
 
 ## Requisitos de calidad
 - El tiempo máximo de respuesta para la recepción de una alerta deberá ser inferior a 2 segundos, medido desde el registro o publicación de una emergencia validada en la base de datos hasta la recepción de la notificación en el dispositivo del usuario, bajo las condiciones de evaluación establecidas.
 
-  Resolución de inconsistencia: El modelo verbal original establece que el tiempo máximo de respuesta al recibir una alerta no debe exceder los 5 segundos. Sin embargo, en los requisitos no funcionales se establece un tiempo inferior a 2 segundos. Se adopta el valor más exigente para mantener la consistencia del modelo.
+>  Resolución de inconsistencia: El modelo verbal original establece que el tiempo máximo de respuesta al recibir una alerta no debe exceder los 5 segundos. Sin embargo, en los requisitos no funcionales se establece un tiempo inferior a 2 segundos. Se adopta el valor más exigente para mantener la consistencia del modelo.
 
 - Las medidas de seguridad incluirán cifrado de datos y autenticación de usuarios para proteger la información sensible, tomando como referencia los requisitos de verificación de seguridad de OWASP ASVS.
 
@@ -93,19 +97,17 @@ El alcance del proyecto abarca inicialmente una ciudad piloto, Cali, con la meta
 
 - La disponibilidad del sistema deberá ser de al menos 99,9 %, medida como la proporción de tiempo en que la plataforma permanece operativa y accesible durante un período de evaluación determinado.
 
-  Resolución de inconsistencia: El modelo verbal original establece una disponibilidad del 95 % en los requisitos de calidad, mientras que los requisitos no funcionales establecen un 99,9 %. Se adopta el valor más exigente, 99,9 %, para mantener la consistencia entre ambos apartados.
-  
-  Nota: Se deberá establecer con el Product Owner el período de evaluación de esta métrica.
+>  Resolución de inconsistencia: El modelo verbal original establece una disponibilidad del 95 % en los requisitos de calidad, mientras que los requisitos no funcionales establecen un 99,9 %. Se adopta el valor más exigente, 99,9 %, para mantener la consistencia entre ambos apartados.
 
 - La fiabilidad del sistema, específicamente su capacidad de recuperación ante fallos, se evaluará mediante el tiempo promedio de recuperación del servicio, el cual no deberá exceder las 24 horas.
 
   Esta medida considerará el tiempo transcurrido desde que una falla interrumpe el funcionamiento del servicio hasta que el sistema recupera su capacidad operativa.
 
-  Aclaración de clasificación: El modelo verbal original clasifica el tiempo promedio de resolución de incidencias como una medida de mantenibilidad. Para esta extensión, se adopta la fiabilidad, particularmente su subcaracterística de recuperabilidad, dado que se busca evaluar la capacidad del sistema para restablecer sus funciones después de una falla, de acuerdo con el modelo de calidad ISO/IEC 25010.
+>  Aclaración de clasificación: El modelo verbal original clasifica el tiempo promedio de resolución de incidencias como una medida de mantenibilidad, termino inconsistente con la definicion de mantenibilidad de la ISO/IEC 25010 (facilidad de cambios en la base del codigo y actualizaciones). Para esta extensión, se adopta la fiabilidad, particularmente su subcaracterística de recuperabilidad, dado que se busca evaluar la capacidad del sistema para restablecer sus funciones después de una falla, de acuerdo con el modelo de calidad ISO/IEC 25010.
   
   La disponibilidad y el tiempo promedio de recuperación se evaluarán mediante métricas diferenciadas: la primera indica la proporción de tiempo en que el sistema está operativo y la segunda el tiempo necesario para recuperarse de una interrupción.
 
-  Nota: Aunque el tiempo promedio de recuperación se establece en 24 horas, deberá comprobarse su compatibilidad con el objetivo de disponibilidad del 99,9 %, especialmente ante fallas prolongadas.
+>  Nota: Aunque el tiempo promedio de recuperación se establece en 24 horas, deberá comprobarse su compatibilidad con el objetivo de disponibilidad del 99,9 %, especialmente ante fallas prolongadas.
 
 ## Justificación
 La justificación del proyecto radica en la posibilidad de salvar vidas y mitigar daños mediante una plataforma que envíe alertas instantáneas a través de teléfonos móviles.
@@ -124,25 +126,21 @@ El sistema permitirá clasificar y priorizar los reportes ciudadanos con el prop
 
 La priorización considerará inicialmente:
 - Ubicación: localización geográfica del incidente, utilizada para identificar el área afectada y apoyar la asignación de los reportes a las autoridades competentes.
-- Tipo de emergencia: categoría del incidente reportado, como terremoto, incendio forestal, inundación u otras situaciones de emergencia.
+- Tipo de emergencia: categoría del incidente reportado desastres naturales u otras situaciones de emergencia.
 - Gravedad: nivel de severidad estimado inicialmente por el usuario y precisado en segunda instancia por la autoridad competente / administrador.
 
 La gravedad será preliminar y podrá ser revisada o ajustada por el administrador o la autoridad competente durante el proceso de validación, considerando la información adicional disponible sobre la situación.
 
-El usuario recibirá informacion de accesibilidad en la plataforma dando a aviso de que es una emergencia grave, en riesgo y no grave.
+El usuario recibirá informacion de accesibilidad en la plataforma  que le ayudará a decidir si el nivel de "riesgo" es grave, medio o no grave.
 
 El sistema generará una clasificación de prioridad que será presentada en el panel administrativo, permitiendo que las autoridades consulten los reportes y orienten sus decisiones sobre la atención de las emergencias.
 
 La priorización automática no sustituirá la validación de los reportes ni las decisiones de las autoridades responsables.
 
-
 ## Requisito de calidad asociado
-El sistema deberá clasificar y poner a disposición de las autoridades competentes los reportes de emergencias graves en un tiempo promedio inferior 2 segundos, contado desde que el reporte es recibido por la plataforma hasta que su prioridad preliminar queda disponible en el panel administrativo.
+El sistema deberá clasificar y poner a disposición de las autoridades competentes los reportes de emergencias graves en un tiempo inferior a 2 segundos, contado desde que el reporte es recibido por la plataforma hasta que su prioridad preliminar queda disponible en el panel administrativo.
 
-El valor máximo aceptable de este tiempo deberá establecerse con el Product Owner.
-Adicionalmente, se podrá evaluar como indicador operativo el tiempo promedio transcurrido desde que un reporte grave validado se pone a disposición de las autoridades hasta que estas registran el inicio de su atención.
-
-Aclaración: Se diferencia el tiempo de procesamiento y presentación de los reportes, que depende directamente del sistema, del tiempo de atención por parte de las autoridades, que también depende de factores externos a la plataforma.
+Aclaración: Se diferencia el tiempo de procesamiento y presentación de los reportes, que depende directamente del sistema, del tiempo de atención por parte de las autoridades, que depende de factores externos a la plataforma.
 
 ## Justificación de la decisión
 Para las autoridades es importante poder clasificar las emergencias y enfocar los recursos disponibles en las situaciones de mayor necesidad.
@@ -153,6 +151,8 @@ Esta funcionalidad busca apoyar la toma de decisiones y mejorar el flujo de info
 Asimismo, el seguimiento de los tiempos de clasificación y atención permitirá obtener indicadores que contribuyan a evaluar la efectividad del proceso de gestión de emergencias y detectar oportunidades de mejora.
 
 ## Referencias
+- Ministerio de Salud y Proteccion Social de Colombia - Resolución 1644 de 2026 (2026)-https://www.minsalud.gov.co/Normatividad_Nuevo/Resoluci%C3%B3n%20No%201644%20de%202026.pdf
+- OASIS. (2010). Common Alerting Protocol Version 1.2. OASIS Standard. [https://docs.oasis-open.org/emergency/cap/v1.2/CAP-v1.2-os.html]
 - International Organization for Standardization. (2023). ISO/IEC 25010:2023. Systems and software engineering — Systems and software Quality Requirements and Evaluation (SQuaRE) — Product quality model. https://www.iso.org/standard/78176.html
 - International Organization for Standardization. (2023). ISO/IEC 25019:2023. Systems and software engineering — Systems and software Quality Requirements and Evaluation (SQuaRE) — Quality-in-use model. https://www.iso.org/standard/78177.html
 - International Organization for Standardization. (2016). ISO/IEC 25023:2016. Systems and software engineering — Systems and software Quality Requirements and Evaluation (SQuaRE) — Measurement of system and software product quality. https://www.iso.org/standard/35747.html
