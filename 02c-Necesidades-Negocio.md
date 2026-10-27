@@ -2,7 +2,7 @@
 
 _El porqué de alto nivel del proyecto: qué problema de negocio resuelve._
 
-| ID  | Necesidad |
+| ID   | Necesidad |
 | :-- | :-- |
 | N-1 | Mejorar la comunicación oportuna de situaciones de emergencia a la población, con el fin de contribuir a la prevención de pérdidas humanas y materiales. |
 | N-2 | Facilitar la comunicación bidireccional entre ciudadanos y autoridades competentes para mejorar el flujo de información durante situaciones de emergencia. |
