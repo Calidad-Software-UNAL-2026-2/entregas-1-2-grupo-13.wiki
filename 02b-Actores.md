@@ -21,7 +21,6 @@ Técnica aplicada: lista y mapa de interesados (BABOK 3.2, técnica 10.43).
 | Equipo de desarrollo | Equipo que construye la solución durante los seis meses del proyecto, en fases de investigación, desarrollo, pruebas y lanzamiento, con desarrollo móvil (iOS/Android) y backend en la nube. | Inferido (duración, fases y tecnologías del proyecto) |
 | Adquiriente / entidad contratante | Entidad que contrata el desarrollo del piloto en Cali, con la meta de expandirlo a nivel nacional. | Inferido (alcance: piloto y expansión) |
 | Ente regulador de protección de datos | Autoridad encargada de vigilar el cumplimiento de la Ley 1581 de 2012 en el tratamiento de los datos personales y de geolocalización de los ciudadanos. | Inferido (Ley 1581 de 2012 e ISO/IEC 27701) |
-| Proveedores tecnológicos | Empresas que suministran los servicios externos de los que depende el sistema (notificaciones push, geolocalización, nube). Los servicios en sí se listan como actores tecnológicos. | Inferido (tecnologías del modelo verbal) |
 
 ## Actores tecnológicos (sistemas externos)
 
