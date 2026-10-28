@@ -37,7 +37,7 @@ Técnica aplicada: lista y mapa de interesados (BABOK 3.2, técnica 10.43).
 
 ## Mapa de interesados — matriz influencia / impacto
 
-Incluye solo interesados; los actores tecnológicos no se analizan en la matriz. La ubicación de cada actor en un cuadrante es un análisis del equipo.
+Incluye solo los interesados (personas y organizaciones). Los actores tecnológicos son sistemas y no se ubican en la matriz
 
 | | **Impacto bajo** | **Impacto alto** |
 |---|---|---|
