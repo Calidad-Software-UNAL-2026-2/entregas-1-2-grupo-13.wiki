@@ -39,5 +39,5 @@ Incluye solo los interesados (personas y organizaciones). Los actores tecnológi
 
 | | **Impacto bajo** | **Impacto alto** |
 |---|---|---|
-| **Influencia alta** | Ente regulador de protección de datos, SGC, IDEAM → *Mantenerlos satisfechos* | Autoridades / organismos gubernamentales, Adquiriente, Administrador del sistema, Equipo de desarrollo → *Trabajar de cerca con ellos* |
-| **Influencia baja** | Proveedores tecnológicos → *Monitorear* | Ciudadanos (incluidos los subgrupos), Equipos de rescate, ONG, Analista de calidad, Equipo de soporte → *Mantenerlos informados* |
+| **Influencia alta** | Ente regulador de protección de datos → *Mantenerlo satisfecho* | Autoridades / organismos gubernamentales, Adquiriente, Administrador del sistema, Equipo de desarrollo → *Trabajar de cerca con ellos* |
+| **Influencia baja** | Organizaciones no gubernamentales (ONG) → *Monitorear* | Ciudadanos (incluidos los subgrupos), Equipos de rescate, Analista de calidad, Equipo de soporte y mantenimiento → *Mantenerlos informados* |
