@@ -9,7 +9,7 @@ cada actor para que se cumpla la necesidad de negocio._
 | NI-02 | Ciudadano (usuario de la app) | Necesita comunicar situaciones de emergencia a las autoridades de manera sencilla, proporcionando información sobre la ubicación y el tipo de incidente.| N-2 |
 | NI-03 | Ciudadano (usuario de la app) | Necesita conocer si su reporte fue recibido y contar con información que le permita comprender qué acciones debe realizar ante una emergencia. | N-2, **N-3, N-6**|
 | NI-04 | Ciudadano con discapacidad | Necesita acceder, comprender e interactuar de manera autónoma con la información y los procesos de reporte y recepción de alertas, independientemente de sus capacidades. | **N-1**, N-6 |
-| NI-05 | Ciudadano en zona rural | Necesita recibir información pertinente sobre emergencias y disponer de medios de comunicación adecuados a las limitaciones de conectividad e infraestructura de su territorio. | N-6, N-10 |
+| NI-05 | Ciudadano en zona rural | Necesita recibir información pertinente sobre emergencias y disponer de medios de comunicación adecuados para compensar las limitaciones de infraestructura del territorio. | N-6, N-10 |
 | NI-06 | Administrador del sistema | Necesita conocer, revisar y gestionar la información de las emergencias y los reportes ciudadanos, incluyendo su ubicación, tipo y gravedad para identificar las emergencias que requieren mayor atención y darle seguimiento | N-2, N-3, N-4 |
 | NI-07 | Administrador del sistema | Necesita consultar información histórica e indicadores de funcionamiento que permitan identificar patrones y oportunidades de mejora en la gestión de emergencias. | N-5 |
 | NI-08 | Autoridades / organismos gubernamentales | Necesitan recibir información suficiente, oportuna y geográficamente precisa sobre las emergencias reportadas para verificar los incidentes y evaluar sus posibles consecuencias. | N-2, N-3, N-10 |
@@ -26,7 +26,6 @@ cada actor para que se cumpla la necesidad de negocio._
 | NI-19 | Ente regulador de protección de datos | Necesita que el tratamiento de la información personal y de ubicación de los ciudadanos cumpla la normativa aplicable y permita verificar las medidas de protección y control de acceso. | N-8 |
 | NI-20 | Proveedores tecnológicos | Necesitan contar con información clara sobre los servicios tecnológicos requeridos por EmergAlert y las condiciones de integración con el sistema, para garantizar que los servicios proporcionados funcionen correctamente y contribuyan a la continuidad de la plataforma. | N-6, N-9|
 
-> NI-05:  Revisar nuestro alcance, como llegamos a zonas con infraestructura insuficiente (señal, antena,etc..)?
 
 > NI_15 y 16 juntar?
 
