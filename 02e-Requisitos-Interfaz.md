@@ -3,6 +3,8 @@
 _Interacciones con otros sistemas o servicios mencionados o inferidos
 (APIs, pasarelas de pago, servicios de notificación, etc.)._
 
+**Técnica de apoyo:** BABOK v3, técnica 10.24 — Análisis de Interfaces (Interface Analysis).
+
 | Sistema/Servicio externo | Tipo de interacción | Justificación/Origen |
 |---|---|---|
 | Sistemas de información del SGC | EmergAlert deberá recibir información sobre eventos sísmicos, incluyendo la ubicación del foco y su área de afectación (radio o polígono), para identificar las zonas potencialmente afectadas y generar las alertas correspondientes. | Explícito (extensión del modelo verbal). Se requiere información del SGC para identificar las áreas de afectación de los sismos.|
