@@ -37,7 +37,7 @@ El alcance del proyecto abarca inicialmente una ciudad piloto, Cali, con la meta
 ## Requisitos Funcionales
 - Los ciudadanos recibirán alertas en tiempo real sobre emergencias cercanas a su ubicación, facilitadas a través de notificaciones push en la aplicación.
 
-  Se entenderá por emergencia cercana aquella donde la ubicacion geografica del usuario se encuentre dentro dela area de afectación estimada por el SGC y el IDEAM (radio o polígono), además de establecer el criterio de cercania, proximidad euclidiana al foco donde se presenta la emergencia. El sistema utilizará este criterio de ubicacion para identificar a los ciudadanos que deben recibir la alerta, y de proximidad para identificar a quienes enviar con mayor urgencia las alertas.
+  Se entenderá por emergencia cercana aquella donde la ubicacion geografica del usuario se encuentre dentro del area de afectación estimada por el SGC y el IDEAM (radio o polígono), además de establecer el criterio de cercania, proximidad euclidiana al foco donde se presenta la emergencia. El sistema utilizará este criterio de ubicacion para identificar a los ciudadanos que deben recibir la alerta, y de proximidad para identificar a quienes enviar con mayor urgencia las alertas.
 
 - Los usuarios podrán reportar situaciones de emergencia indicando su localización, el tipo de emergencia (terremoto, incendio forestal, deslizamiento o creciente súbita) y el tipo de afectación (directa o indirecta).
 
