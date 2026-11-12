@@ -25,9 +25,6 @@ cada actor para que se cumpla la necesidad de negocio._
 | NI-18 | Ente regulador de protección de datos | Necesita que el tratamiento de la información personal y de ubicación de los ciudadanos cumpla la normativa aplicable y permita verificar las medidas de protección y control de acceso. | N-8 |
 | NI-19 | Proveedores tecnológicos | Necesitan contar con información clara sobre los servicios tecnológicos requeridos por EmergAlert y las condiciones de integración con el sistema, para garantizar que los servicios proporcionados funcionen correctamente y contribuyan a la continuidad de la plataforma. | N-6, N-9|
 
-
-> NI_14 y 15 juntar?
-
 > Los requisitos funcionales y no funcionales (desglose de estas
 > necesidades) se gestionan como **Issues**: cada módulo es un issue padre
 > (`tipo:modulo`) y sus requisitos son sub-issues (`tipo:funcional` /
