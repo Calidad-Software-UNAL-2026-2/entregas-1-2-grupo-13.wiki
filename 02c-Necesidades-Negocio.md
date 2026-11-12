@@ -14,3 +14,6 @@ _El porqué de alto nivel del proyecto: qué problema de negocio resuelve._
 | N-8 | Proteger la información sensible de los usuarios y de las emergencias mediante su tratamiento seguro y el control de acceso a los datos. |
 | N-9 | Validar la solución en un piloto en Cali y posibilitar su expansión progresiva a otras regiones de Colombia sin degradar el servicio. |
 | N-10 | Mejorar la pertinencia territorial de las alertas mediante la identificación de las comunidades potencialmente afectadas por una emergencia, utilizando información geográfica confiable. |
+| N-11 | Facilitar el uso de EmergAlert por parte de ciudadanos de todas las edades, reduciendo las dificultades para consultar alertas, reportar emergencias y utilizar las funciones principales del servicio. |
+| N-12 | Garantizar una interacción ágil con la plataforma para que ciudadanos y autoridades puedan consultar, comunicar y gestionar información sobre emergencias sin demoras que dificulten la toma de decisiones. |
+| N-13 | Mantener la capacidad de atención del servicio ante incrementos extraordinarios de demanda durante situaciones de emergencia, evitando que la concurrencia de usuarios y el envío masivo de alertas comprometan la continuidad y oportunidad de la comunicación. |
