@@ -86,6 +86,8 @@ El alcance del proyecto abarca inicialmente una ciudad piloto, Cali, con la meta
 
   Los umbrales específicos de capacidad serán determinados mediante la estimación de usuarios del piloto en Cali y el análisis de escenarios de carga normal y extraordinaria, tomando como referencia los lineamientos de escalabilidad del MinTIC y las necesidades de las autoridades competentes.
 
+- En cuanto a la mantenibilidad, EmergAlert deberá desarrollarse bajo una arquitectura modular, documentada y con estándares de codificación claros que faciliten el diagnóstico, la corrección de defectos y la evolución del sistema sin introducir regresiones. Tomando como referencia la característica de mantenibilidad de la norma [ISO/IEC 25010](https://www.iso.org/standard/78176.html), el tiempo promedio de diagnóstico y corrección de incidencias atribuibles a defectos del software no deberá exceder las 24 horas desde el registro de la incidencia hasta la verificación de su corrección.
+
 ## Requisitos de calidad
 - El tiempo máximo de respuesta para la recepción de una alerta deberá ser inferior a 2 segundos, medido desde el registro o publicación de una emergencia validada en la base de datos hasta la recepción de la notificación en el dispositivo del usuario.
 
