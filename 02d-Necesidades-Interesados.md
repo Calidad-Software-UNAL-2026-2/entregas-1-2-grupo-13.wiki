@@ -25,9 +25,10 @@ cada actor para que se cumpla la necesidad de negocio._
 | NI-18 | Ente regulador de protección de datos | Necesita que el tratamiento de la información personal y de ubicación de los ciudadanos cumpla la normativa aplicable y permita verificar las medidas de protección y control de acceso. | N-8 |
 | NI-19 | Proveedores tecnológicos | Necesitan contar con información clara sobre los servicios tecnológicos requeridos por EmergAlert y las condiciones de integración con el sistema, para garantizar que los servicios proporcionados funcionen correctamente y contribuyan a la continuidad de la plataforma. | N-6, N-9|
 | NI-20 | Ciudadano (usuario de la app) | Necesita disponer de un medio para presentar peticiones, quejas, reclamos y sugerencias (PQRS) relacionadas con el funcionamiento de EmergAlert, así como consultar el estado y las respuestas de sus solicitudes, para comunicar dificultades y contribuir a la mejora continua del sistema.| N-5 |
-| NI-21 | Ciudadano (usuario de la app) | Necesita usar la aplicación con facilidad, sin importar su edad o su experiencia con la tecnología, para consultar alertas y reportar emergencias sin dificultad. | N-11 |
+| NI-21 | Ciudadano (usuario de la app) | Necesita usar la aplicación con facilidad, sin importar su edad, situacion de discapacidad o su experiencia con la tecnología, para consultar alertas y reportar emergencias sin dificultad. | N-11, N-14 |
 | NI-22 | Administrador del sistema / Autoridades | Necesitan que la plataforma responda sin demoras al consultar, validar y gestionar reportes y alertas, para no retrasar las decisiones durante una emergencia. | N-3, N-12 |
 | NI-23 | Ciudadano (usuario de la app) | Necesita seguir recibiendo las alertas a tiempo aun cuando muchas personas usan la aplicación al mismo tiempo durante una emergencia. | N-6, N-13 |
+| NI-23 | Todos los interesados | Necesitan una plataforma siempre activa para poder reportar, administrar y compartir informacion siempre que se necesite en situaciones críticas. | N-6, N-13 |
 
 > Los requisitos funcionales y no funcionales (desglose de estas
 > necesidades) se gestionan como **Issues**: cada módulo es un issue padre
