@@ -37,6 +37,15 @@ Use este bloque una vez por cada proceso seleccionado, sin importar su tipo:
 
 _(pegue aquí un bloque del molde por cada proceso estratégico seleccionado)_
 
+### Proceso: <Nombre del proceso>
+
+- **Tipo:** Estratégico / De apoyo / Clave
+- **Justificación de la selección:** <por qué se incluye este proceso en el tailoring del proyecto>
+- **Entradas:** <...>
+- **Actividades:** <...>
+- **Salidas:** <...>
+- **Recursos:** <...>
+
 ### 3.2 Procesos de apoyo
 
 _(pegue aquí un bloque del molde por cada proceso de apoyo seleccionado)_
