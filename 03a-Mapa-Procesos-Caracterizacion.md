@@ -318,9 +318,5 @@ La selección considera el desarrollo de una plataforma de alertas geolocalizada
 - **Recursos:** Equipo de soporte y mantenimiento, Equipo de desarrollo, Analista de calidad / mejora continua, Administrador del sistema, Git/GitHub y herramientas de seguimiento de incidencias.
 
 ## 4. Diagrama del mapa de procesos
+<img width="2644" height="1171" alt="Diagrama-Mapa_Procesos" src="https://github.com/user-attachments/assets/232c2443-6296-4c7c-8361-d81d786b8734" />
 
-Elabore un diagrama (herramienta libre) que muestre los tres tipos de procesos y su relación entre sí, y arrástrelo directamente a este editor — GitHub lo sube y genera el enlace automáticamente.
-
-<!-- Arrastra aquí la imagen del mapa de proce
-<img width="2644" height="1171" alt="Diagrama-Mapa_Procesos" src="https://github.com/user-attachments/assets/50f17310-9ef5-44a1-b349-9268c19ff81e" />
-sos -->
