@@ -319,3 +319,4 @@ La selección considera el desarrollo de una plataforma de alertas geolocalizada
 
 ## 4. Diagrama del mapa de procesos
 <img width="100%" alt="Diagrama-Mapa_Procesos" src="https://github.com/user-attachments/assets/232c2443-6296-4c7c-8361-d81d786b8734" />
+<a href="https://github.com/user-attachments/assets/232c2443-6296-4c7c-8361-d81d786b8734"><img width="100%" alt="Diagrama-Mapa_Procesos" src="https://github.com/user-attachments/assets/232c2443-6296-4c7c-8361-d81d786b8734" /></a>
