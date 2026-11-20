@@ -191,7 +191,7 @@ La selección considera el desarrollo de una plataforma de alertas geolocalizada
 
 - **Tipo:** Clave.
 - **Justificación de la selección:** EmergAlert requiere integrar aplicación móvil, backend, panel administrativo y servicios externos. Este proceso permite definir una estructura que responda a los requisitos de seguridad, disponibilidad, rendimiento y escalabilidad.
-- **Entradas:** Requisitos del sistema, atributos de calidad, restricciones y servicios externos.
+- **Entradas:** Requisitos del sistema, atributos de calidad, restricciones, servicios externos e informes de análisis técnico y resultados de pruebas de concepto.
 - **Actividades:**
   1. Identificar los componentes y sus responsabilidades.
   2. Definir las interfaces y mecanismos de comunicación.
@@ -295,7 +295,7 @@ La selección considera el desarrollo de una plataforma de alertas geolocalizada
 
 - **Tipo:** Clave.
 - **Justificación de la selección:** Permite mantener el funcionamiento de EmergAlert durante el piloto, supervisando la recepción de reportes, distribución de alertas, disponibilidad y atención de incidentes operativos.
-- **Entradas:** Sistema desplegado, procedimientos operativos, indicadores y planes de continuidad.
+- **Entradas:** Sistema desplegado, informe de validación del piloto, procedimientos operativos, indicadores y planes de continuidad.
 - **Actividades:**
   1. Supervisar el funcionamiento y rendimiento de la plataforma.
   2. Gestionar alertas y reportes desde el panel administrativo.
