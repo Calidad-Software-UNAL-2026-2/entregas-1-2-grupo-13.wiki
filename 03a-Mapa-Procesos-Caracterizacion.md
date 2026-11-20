@@ -321,4 +321,6 @@ La selección considera el desarrollo de una plataforma de alertas geolocalizada
 
 Elabore un diagrama (herramienta libre) que muestre los tres tipos de procesos y su relación entre sí, y arrástrelo directamente a este editor — GitHub lo sube y genera el enlace automáticamente.
 
-<!-- Arrastra aquí la imagen del mapa de procesos -->
+<!-- Arrastra aquí la imagen del mapa de proce
+<img width="2644" height="1171" alt="Diagrama-Mapa_Procesos" src="https://github.com/user-attachments/assets/50f17310-9ef5-44a1-b349-9268c19ff81e" />
+sos -->
