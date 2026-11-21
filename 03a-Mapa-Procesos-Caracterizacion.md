@@ -28,41 +28,44 @@ La selección considera el desarrollo de una plataforma de alertas geolocalizada
 ### Proceso: E01 — Adquisición
 
 - **Tipo:** Estratégico.
-- **Justificación de la selección:** EmergAlert requiere servicios externos de geolocalización, notificaciones push e infraestructura en la nube. Este proceso permite seleccionar alternativas que satisfagan los requisitos técnicos, económicos y de calidad.
-- **Entradas:** Requisitos del sistema, necesidades de servicios externos, presupuesto y criterios de selección.
+- **Justificación de la selección:** El cliente necesita obtener la solución EmergAlert conforme a sus necesidades y condiciones acordadas. Este proceso se representa para identificar las responsabilidades del adquirente en la preparación de la adquisición, el establecimiento y seguimiento del acuerdo y la aceptación del producto o servicio suministrado. Su interacción con el proceso de suministro permite establecer los compromisos que orientan el PMP y mantener la relación entre las necesidades del cliente, los requisitos acordados y los entregables.
+- **Entradas:** Necesidades y requisitos del cliente, objetivos de la adquisición, restricciones técnicas y económicas, propuesta de suministro de EmergAlert y evidencias de cumplimiento de los compromisos.
 - **Actividades:**
-  1. Identificar los productos y servicios que deben adquirirse.
-  2. Evaluar alternativas según costo, seguridad, disponibilidad y compatibilidad.
-  3. Seleccionar proveedores y establecer condiciones de adquisición.
-  4. Comprobar el cumplimiento de los criterios de aceptación.
-- **Salidas:** Plan de adquisiciones, acuerdos con proveedores y registros de evaluación y aceptación.
-- **Recursos:** Equipo de desarrollo, Adquiriente / entidad contratante, documentación de proveedores y presupuesto.
+  1. Definir la necesidad de adquirir EmergAlert, preparar la solicitud de suministro y establecer los requisitos y criterios para seleccionar al proveedor.
+  2. Evaluar la propuesta y seleccionar al proveedor conforme a los criterios establecidos.
+  3. Establecer y mantener el acuerdo con la empresa proveedora, incluyendo alcance, responsabilidades, entregables, hitos, criterios de aceptación y tratamiento de cambios.
+  4. Supervisar el cumplimiento del acuerdo, proporcionar la información y colaboración comprometidas y resolver oportunamente los asuntos que correspondan al adquirente.
+  5. Comprobar la conformidad de los productos o servicios recibidos, formalizar su aceptación, cumplir las obligaciones del adquirente y cerrar el acuerdo cuando corresponda.
+- **Salidas:** Solicitud de suministro, registro de evaluación y selección del proveedor, acuerdo y modificaciones acordadas, registros de seguimiento, decisiones de aceptación y evidencias de cumplimiento y cierre del acuerdo.
+- **Recursos:** Adquirente / entidad contratante como responsable, equipo proveedor de EmergAlert como participante, presupuesto y documentación contractual y técnica.
 
 ### Proceso: E02 — Suministro
 
 - **Tipo:** Estratégico.
-- **Justificación de la selección:** Permite organizar y controlar la entrega de EmergAlert al Adquiriente / entidad contratante, asegurando que la solución corresponda con los requisitos y compromisos establecidos para el piloto.
-- **Entradas:** Alcance, requisitos acordados, cronograma, entregables y criterios de aceptación.
+- **Justificación de la selección:** La empresa desarrolladora debe proporcionar al cliente una solución de software que satisfaga los requisitos y compromisos acordados. Este proceso permite preparar la propuesta, establecer y mantener el acuerdo, organizar su ejecución y realizar la entrega y el soporte comprometidos. Sus resultados orientan el alcance, las responsabilidades, los recursos y los hitos del PMP, mientras que las necesidades del cliente y sus modificaciones se analizan para determinar su incorporación a los compromisos de suministro.
+- **Entradas:** Solicitud de suministro del cliente, necesidades y requisitos del adquirente, restricciones técnicas y económicas, capacidades de la empresa proveedora, PMP y evidencias de avance y cumplimiento.
 - **Actividades:**
-  1. Definir los compromisos y condiciones de entrega.
-  2. Preparar los productos y la documentación correspondiente.
-  3. Comprobar el cumplimiento de los requisitos acordados.
-  4. Formalizar la entrega y registrar su aceptación.
-- **Salidas:** Acuerdo de suministro, entregables del sistema y registros de entrega y aceptación.
-- **Recursos:** Equipo de desarrollo, Adquiriente / entidad contratante, Analista de calidad / mejora continua y repositorio documental.
+  1. Identificar al adquirente y sus necesidades, definir la estrategia de suministro y evaluar la viabilidad de atender su solicitud.
+  2. Preparar una propuesta que responda a los requisitos solicitados, indicando la solución ofrecida, los entregables, los plazos, los recursos y las condiciones de suministro.
+  3. Negociar, establecer y mantener el acuerdo con el cliente, incluyendo responsabilidades, hitos, criterios de aceptación, soporte y procedimientos para gestionar cambios.
+  4. Ejecutar y evaluar el cumplimiento del acuerdo mediante los planes del proyecto, coordinando los procesos necesarios para desarrollar y suministrar EmergAlert.
+  5. Analizar los cambios solicitados, acordar las modificaciones pertinentes y comunicar sus efectos para actualizar el PMP y los requisitos afectados.
+  6. Entregar la solución y su documentación, proporcionar el soporte pactado y transferir las responsabilidades correspondientes, conservando los registros de entrega y de aceptación emitidos por el adquirente.
+- **Salidas:** Propuesta de suministro, acuerdo y modificaciones acordadas, informes de cumplimiento, solución y documentación entregadas, registros de soporte y transferencia de responsabilidades y constancias de entrega y aceptación.
+- **Recursos:** Empresa proveedora de EmergAlert como responsable, equipo de desarrollo, analista de calidad / mejora continua, equipo de soporte y mantenimiento, adquirente / entidad contratante como contraparte y herramientas de planificación, seguimiento y gestión documental.
 
 ### Proceso: E03 — Gestión del modelo de ciclo de vida
 
 - **Tipo:** Estratégico.
-- **Justificación de la selección:** EmergAlert debe organizar sus actividades de investigación, desarrollo, pruebas y lanzamiento durante seis meses. Este proceso permite establecer las etapas de trabajo, sus criterios de avance y los ajustes necesarios.
-- **Entradas:** Objetivos, alcance, procesos seleccionados, restricciones y requisitos iniciales.
+- **Justificación de la selección:** La empresa desarrolladora de EmergAlert necesita establecer y mantener una forma de trabajo para sus actividades durante el ciclo de vida del software (desde el inicio hasta los 6 meses de plazo). Este proceso permite definir, evaluar y mejorar las políticas, los procesos, los modelos de ciclo de vida y las actividades de la organización.
+- **Entradas:** Objetivos y políticas de la empresa, características de sus proyectos, procesos seleccionados, necesidades de los equipos, restricciones, resultados de evaluaciones y oportunidades de mejora.
 - **Actividades:**
-  1. Definir el modelo de ciclo de vida del proyecto.
-  2. Establecer etapas, hitos, entregables y criterios de avance.
-  3. Evaluar periódicamente la aplicación del modelo.
-  4. Incorporar y documentar las mejoras necesarias.
-- **Salidas:** Modelo de ciclo de vida, procedimientos de trabajo y registros de evaluación y mejora.
-- **Recursos:** Equipo de desarrollo, Analista de calidad / mejora continua, Adquiriente / entidad contratante y herramientas de planificación.
+  1. Establecer las políticas y los procedimientos para definir, aplicar y mantener los procesos y modelos de ciclo de vida de la empresa.
+  2. Definir los modelos de ciclo de vida disponibles, sus etapas, resultados esperados y criterios de progresión.
+  3. Establecer los roles, las responsabilidades y las autoridades para aplicar y gestionar los procesos.
+  4. Priorizar, implementar y comunicar mejoras en los procesos, modelos y procedimientos, conservando las lecciones aprendidas.
+- **Salidas:** Procesos y actividades del ciclo de vida, modelos de ciclo de vida definidos, responsabilidades y criterios de avance, registros de evaluación y mejoras implementadas.
+- **Recursos:** Responsable de los procesos de la empresa, equipo de desarrollo, analista de calidad / mejora continua, tailoring de procesos y herramientas de documentación y evaluación.
 
 ### Proceso: E07 — Gestión de la calidad
 
@@ -146,16 +149,18 @@ La selección considera el desarrollo de una plataforma de alertas geolocalizada
 
 ### Proceso: A08 — Aseguramiento de la calidad
 
-- **Tipo:** De apoyo.
-- **Justificación de la selección:** Permite evaluar objetivamente si los procesos y productos de EmergAlert cumplen los procedimientos y criterios de calidad acordados, identificando incumplimientos antes de que comprometan el proyecto.
-- **Entradas:** Plan de calidad, procedimientos, estándares, entregables y evidencias del trabajo realizado.
+- **Tipo:** Apoyo.
+- **Justificación de la selección:** EmergAlert necesita evidenciar que las políticas, los objetivos y las practicas de calidad establecidos por la empresa se aplican eficazmente al proyecto. Este proceso permite evaluar sus productos, servicios y procesos, comunicar incumplimientos y dar seguimiento al tratamiento de incidentes y problemas. Sus salidas proporcionan información para el seguimiento proyecto y permiten identificar defectos y corregirlos.
+- **Entradas:** Plan de gestión de la calidad del proyecto, requisitos y compromisos acordados, estándares aplicables, entregables, evidencias del trabajo realizado y registros de incidentes, problemas y acciones correctivas.
 - **Actividades:**
-  1. Planificar las revisiones de calidad.
-  2. Evaluar el cumplimiento de procedimientos y criterios establecidos.
-  3. Registrar y comunicar los hallazgos.
-  4. Verificar la ejecución y cierre de las acciones correctivas.
-- **Salidas:** Informes de aseguramiento de la calidad, registro de no conformidades y evidencias de cierre.
-- **Recursos:** Analista de calidad / mejora continua, Equipo de desarrollo, Equipo de soporte y mantenimiento y listas de verificación.
+  1. Definir la estrategia de aseguramiento de la calidad, incluyendo alcance, prioridades, responsabilidades, criterios y métodos de evaluación.
+  2. Evaluar los productos, servicios y procesos de EmergAlert frente a los requisitos, acuerdos, políticas, procedimientos y criterios aplicables.
+  3. Comprobar que las actividades de verificación y validación previstas se realizan y conservan evidencias de sus resultados.
+  4. Registrar, analizar y clasificar los incidentes, problemas y no conformidades identificados, determinando sus causas cuando sea viable y priorizando su tratamiento.
+  5. Comunicar los resultados a los responsables e interesados pertinentes y dar seguimiento a las acciones ejecutadas por los procesos correspondientes hasta su cierre.
+  6. Analizar tendencias y proponer mejoras para prevenir la repetición de problemas en los productos y procesos.
+- **Salidas:** Estrategia y procedimientos de aseguramiento de la calidad, informes de evaluación, registros de incidentes, problemas y no conformidades, recomendaciones de mejora, informes de seguimiento y evidencias de resolución y cierre.
+- **Recursos:** Responsable de aseguramiento de la calidad con independencia definida respecto del trabajo evaluado, analista de calidad / mejora continua, responsable del proyecto, equipo de desarrollo y equipo de soporte y mantenimiento como participantes, listas de verificación, repositorio de evidencias y herramientas de seguimiento de problemas.
 
 ### 3.3 Procesos clave / misionales
 
