@@ -129,3 +129,99 @@ Las integraciones críticas y los requisitos transversales de calidad deberán e
 ## Justificación
 
 _(por qué este modelo se adapta al dominio y alcance del proyecto)_
+
+### 1. Adecuación al dominio y alcance de EmergAlert
+
+El modelo iterativo e incremental se selecciona porque permite equilibrar las necesidades de desarrollo, integración y evaluación de una plataforma destinada a comunicar información crítica durante situaciones de emergencia.
+
+EmergAlert contempla funcionalidades que pueden organizarse progresivamente, como el reporte de emergencias, su validación, la gestión administrativa, la integración con fuentes oficiales, las alertas geolocalizadas y los mecanismos de priorización.
+
+Sin embargo, estas funcionalidades presentan dependencias técnicas importantes. El sistema requiere interactuar con los servicios de información del SGC y del IDEAM, los mecanismos de geolocalización, las notificaciones push y la infraestructura en la nube.
+
+Además, establece requisitos exigentes de calidad, como disponibilidad del 99,9 %, tiempos de respuesta inferiores a 2 segundos bajo las condiciones especificadas, accesibilidad, seguridad y capacidad para soportar incrementos extraordinarios de demanda.
+
+Estas características hacen conveniente comprobar la viabilidad y el cumplimiento de los requisitos desde etapas tempranas, sin esperar a que todos los componentes estén completamente implementados.
+
+El modelo incremental permitirá obtener versiones internas progresivamente más completas, mientras que el enfoque iterativo facilitará corregir defectos y ajustar decisiones a partir de los resultados obtenidos.
+
+La existencia de una única entrega final no contradice este enfoque, ya que **los incrementos constituyen resultados internos de desarrollo y evaluación, no necesariamente entregas oficiales al adquiriente**.
+
+### 2. Ventajas del modelo seleccionado
+
+- **Detección temprana de problemas técnicos:** permite comprobar progresivamente las integraciones con fuentes oficiales y servicios externos, reduciendo la posibilidad de descubrir incompatibilidades importantes al finalizar el proyecto.
+- **Evaluación continua de la calidad:** facilita ejecutar pruebas de rendimiento, seguridad, disponibilidad, accesibilidad y funcionamiento durante el desarrollo, en lugar de concentrarlas exclusivamente en las etapas finales.
+- **Flexibilidad controlada ante cambios:** permite ajustar requisitos, diseños y componentes cuando las evaluaciones identifiquen necesidades no satisfechas, manteniendo el control mediante los procesos de configuración y seguimiento seleccionados.
+- **Reducción progresiva de riesgos:** permite evaluar primero las decisiones técnicas más inciertas y utilizar los resultados para orientar los incrementos posteriores.
+- **Resultados funcionales intermedios:** facilita evaluar el progreso mediante componentes integrados y funcionales, aunque se realice una sola entrega oficial.
+- **Compatibilidad con el tailoring:** permite aplicar los procesos estratégicos y de apoyo transversalmente, mientras los procesos clave se ejecutan de forma recurrente según las necesidades de cada incremento.
+
+### 3. Desventajas y medidas para controlarlas
+
+El modelo seleccionado también presenta limitaciones que deben considerarse durante la planificación.
+
+| Desventaja | Consecuencia para EmergAlert | Medida de control |
+|---|---|---|
+| Mayor esfuerzo de integración y pruebas | Cada incremento requiere comprobar su compatibilidad con los componentes existentes. | Planificar pruebas de integración y regresión utilizando T08 y T09. |
+| Posibilidad de retrabajo | Los ajustes de una iteración pueden afectar funcionalidades desarrolladas anteriormente. | Mantener trazabilidad de requisitos y controlar cambios mediante A05. |
+| Dependencia de una arquitectura inicial adecuada | Una arquitectura deficiente puede dificultar la incorporación de nuevos incrementos. | Evaluar las decisiones críticas mediante T06 antes de consolidar la arquitectura. |
+| Dificultad para controlar cambios frecuentes | Las modificaciones pueden afectar el cronograma de seis meses. | Priorizar los requisitos y controlar el alcance mediante A01 y A02. |
+| Necesidad de coordinación continua | Los incrementos requieren comunicación y seguimiento entre los integrantes del equipo. | Definir responsabilidades, entregables y criterios de finalización para cada incremento. |
+| Sobrecarga de documentación y evaluación | Repetir actividades sin adaptación puede consumir recursos innecesarios. | Aplicar los procesos seleccionados de manera proporcional al alcance y riesgo de cada incremento. |
+
+Estas medidas permiten aprovechar las ventajas del modelo sin perder el control del plazo, la calidad y los recursos disponibles.
+
+### 4. Comparación con otros modelos de ciclo de vida
+
+**Modelo en cascada**
+
+El modelo en cascada representa una alternativa viable porque EmergAlert tiene un alcance inicial definido, una duración limitada y una única entrega oficial.
+
+Sin embargo, una entrega única no exige que el desarrollo sea completamente secuencial.
+
+En EmergAlert todavía existen incertidumbres relacionadas con las integraciones externas, los criterios geográficos de notificación y el cumplimiento de los requisitos de rendimiento. Aunque cascada permite planificar pruebas tempranas, su estructura secuencial clásica no favorece tanto la incorporación sistemática de resultados funcionales y su refinamiento durante el desarrollo.
+
+Por esta razón, se prefiere el modelo iterativo e incremental, que permite integrar y evaluar componentes progresivamente antes de la entrega definitiva.
+
+**Modelo en V**
+
+El modelo en V resulta atractivo por su énfasis en la relación entre requisitos y actividades de verificación y validación, especialmente importante para los requisitos de calidad de EmergAlert.
+
+No obstante, su aplicación clásica conserva una estructura predominantemente secuencial que puede dificultar la incorporación de cambios significativos durante el desarrollo.
+
+El modelo seleccionado permite mantener la trazabilidad entre requisitos y pruebas mediante T03, T09 y T11, ejecutando estas actividades en diferentes incrementos. Así, se conservan las ventajas de planificación de pruebas del modelo en V sin depender de un único recorrido secuencial.
+
+**Modelo en espiral**
+
+El modelo en espiral ofrece ventajas importantes para proyectos con riesgos técnicos elevados, debido a que organiza sus ciclos alrededor de la identificación, evaluación y reducción de riesgos.
+
+En EmergAlert existen riesgos relacionados con la disponibilidad de información oficial, la entrega de notificaciones, la protección de datos y la escalabilidad. Sin embargo, aplicar formalmente un modelo en espiral completo podría introducir una complejidad de gestión considerable para un proyecto de seis meses.
+
+El enfoque iterativo e incremental permite atender estas incertidumbres mediante evaluaciones tempranas y la aplicación continua de A04 — Gestión de riesgos, sin convertir el análisis formal de riesgos en el eje organizador de todos los ciclos de desarrollo.
+
+**Desarrollo ágil y Scrum**
+
+Los enfoques ágiles son compatibles con el desarrollo iterativo e incremental, por lo que no representan necesariamente alternativas excluyentes.
+
+Scrum podría utilizarse para organizar la ejecución mediante períodos cortos de trabajo y revisiones frecuentes, pero incorporarlo formalmente supondría adoptar reglas y responsabilidades adicionales que no son necesarias para definir el modelo de ciclo de vida.
+
+En consecuencia, se selecciona el enfoque iterativo e incremental como estructura general, manteniendo la posibilidad de utilizar prácticas ágiles de planificación y retroalimentación sin introducir nuevos roles en el proyecto.
+
+**Modelo basado en prototipos**
+
+El desarrollo mediante prototipos permite explorar requisitos y evaluar tempranamente interfaces y funcionalidades.
+
+En EmergAlert puede resultar útil para comprobar la facilidad de uso de la aplicación móvil, la comprensión de las alertas y los procedimientos de reporte ciudadano.
+
+Sin embargo, el prototipado por sí solo no proporciona una estructura suficiente para organizar todos los procesos seleccionados, especialmente integración, transición, operación y mantenimiento.
+
+Por ello, se utilizará como una técnica complementaria dentro de las iteraciones cuando sea necesario evaluar requisitos o alternativas de diseño.
+
+### 5. Conclusión de la selección
+
+La selección del modelo iterativo e incremental no se fundamenta únicamente en su flexibilidad, sino en su capacidad para atender las características específicas de EmergAlert: dependencias tecnológicas externas, requisitos exigentes de calidad, necesidad de verificar funcionalidades críticas y un plazo de desarrollo limitado.
+
+Aunque otros modelos presentan ventajas relevantes, el enfoque seleccionado permite combinar la planificación y trazabilidad de los modelos secuenciales con la evaluación progresiva, la gestión continua de riesgos y el refinamiento de las funcionalidades.
+
+Su aplicación resulta coherente con el mapa de procesos del Paso 3 y con el tailoring realizado sobre ISO/IEC/IEEE 12207:2017, siempre que el equipo establezca incrementos internos verificables, criterios de finalización y mecanismos de retroalimentación.
+
+De esta manera, EmergAlert podrá avanzar hacia una **única entrega final del piloto en Cali**, respaldada por un proceso de construcción, integración y evaluación progresiva que reduzca los riesgos asociados al funcionamiento de la plataforma.
