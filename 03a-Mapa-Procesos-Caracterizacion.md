@@ -323,4 +323,6 @@ La selección considera el desarrollo de una plataforma de alertas geolocalizada
 - **Recursos:** Equipo de soporte y mantenimiento, Equipo de desarrollo, Analista de calidad / mejora continua, Administrador del sistema, Git/GitHub y herramientas de seguimiento de incidencias.
 
 ## 4. Diagrama del mapa de procesos
-<a href="https://github.com/user-attachments/assets/2d125994-92ee-45e3-a23a-4bd78cc5ea8b"><img width="100%" alt="Mapa de procesos EmergAlert" src="https://github.com/user-attachments/assets/2d125994-92ee-45e3-a23a-4bd78cc5ea8b" /></a>
+
+<a href="https://github.com/user-attachments/assets/b244187a-ea4f-476a-bb44-fdcbf6995f14"><img width="100%" alt="Mapa de procesos EmergAlert" src="https://github.com/user-attachments/assets/b244187a-ea4f-476a-bb44-fdcbf6995f14" /></a>
+
