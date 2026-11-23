@@ -63,7 +63,8 @@ La selección considera el desarrollo de una plataforma de alertas geolocalizada
   1. Establecer las políticas y los procedimientos para definir, aplicar y mantener los procesos y modelos de ciclo de vida de la empresa.
   2. Definir los modelos de ciclo de vida disponibles, sus etapas, resultados esperados y criterios de progresión.
   3. Establecer los roles, las responsabilidades y las autoridades para aplicar y gestionar los procesos.
-  4. Priorizar, implementar y comunicar mejoras en los procesos, modelos y procedimientos, conservando las lecciones aprendidas.
+  4. Supervisar la aplicación de los procesos y revisar periódicamente los modelos de ciclo de vida usados en los proyectos para identificar oportunidades de mejora.
+  5. Priorizar, implementar y comunicar mejoras en los procesos, modelos y procedimientos, conservando las lecciones aprendidas.
 - **Salidas:** Procesos y actividades del ciclo de vida, modelos de ciclo de vida definidos, responsabilidades y criterios de avance, registros de evaluación y mejoras implementadas.
 - **Recursos:** Responsable de los procesos de la empresa, equipo de desarrollo, analista de calidad / mejora continua, tailoring de procesos y herramientas de documentación y evaluación.
 
@@ -86,13 +87,14 @@ La selección considera el desarrollo de una plataforma de alertas geolocalizada
 
 - **Tipo:** De apoyo.
 - **Justificación de la selección:** Permite organizar las actividades, recursos y entregables necesarios para desarrollar EmergAlert dentro de los seis meses previstos, estableciendo una referencia para controlar su ejecución.
-- **Entradas:** Objetivos, alcance, requisitos, recursos disponibles, restricciones y riesgos iniciales.
+- **Entradas:** Objetivos, acuerdo de suministro (alcance), modelos de ciclo de vida definidos por la empresa, requisitos, recursos disponibles, restricciones y riesgos iniciales
 - **Actividades:**
-  1. Descomponer el trabajo en actividades y entregables.
-  2. Estimar esfuerzo, duración y costos.
-  3. Establecer dependencias, responsabilidades e hitos.
-  4. Elaborar y mantener el plan del proyecto.
-- **Salidas:** Plan para la Dirección del Proyecto (PMP), EDT, cronograma y estimaciones de recursos y costos.
+  1. Definir el modelo de ciclo de vida del proyecto a partir de los modelos definidos por la empresa.
+  2. Descomponer el trabajo en actividades y entregables.
+  3. Estimar esfuerzo, duración y costos.
+  4. Establecer dependencias, responsabilidades e hitos.
+  5. Elaborar y mantener el plan del proyecto.
+- **Salidas:** Plan para la Dirección del Proyecto (PMP), modelo de ciclo de vida del proyecto, EDT, cronograma y estimaciones de recursos y costos.
 - **Recursos:** Equipo de desarrollo, Adquiriente / entidad contratante, Analista de calidad / mejora continua y herramientas de planificación.
 
 ### Proceso: A02 — Evaluación y control del proyecto
