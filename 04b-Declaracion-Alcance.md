@@ -13,7 +13,11 @@
 
 | Tipo | Restricción |
 | ---- | ----------- |
-|      |             |
+| Temporal| El desarrollo y la validación de EmergAlert deberán realizarse dentro de un período estimado de seis meses, cumpliendo los entregables y actividades establecidos en la planificación del proyecto.|
+|Geográfica	|La implementación inicial del sistema estará limitada a la ciudad de Cali, Colombia, como zona piloto. La expansión a otras regiones del país quedará fuera del alcance de esta primera etapa.|
+|Económica	|El proyecto deberá desarrollarse dentro del presupuesto aprobado, considerando los recursos humanos, tecnológicos y financieros disponibles.|
+|Tecnológica	|La aplicación deberá ser compatible con dispositivos Android e iOS y ajustarse a las capacidades y restricciones de ambos sistemas operativos.|
+|Dependencia de fuentes externas	|La identificación de emergencias y sus áreas de afectación dependerá de la disponibilidad, actualización y precisión de la información proporcionada por fuentes oficiales como el Servicio Geológico Colombiano (SGC) y el IDEAM.|
 
 ## 3. Qué entra en el alcance
 
