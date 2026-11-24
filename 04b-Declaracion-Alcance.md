@@ -4,8 +4,9 @@
 
 | Objetivo | Descripción |
 | -------- | ----------- |
-|          |             |
-
+| Objetivo general    | Desarrollar y validar, en un período estimado de seis meses, un sistema de alertas y gestión de emergencias para la ciudad de Cali, Colombia, mediante una aplicación móvil para Android e iOS que permita informar oportunamente a los ciudadanos sobre situaciones de riesgo según su ubicación, facilitar el reporte de emergencias y apoyar su gestión por las autoridades competentes, considerando criterios de seguridad, accesibilidad, confiabilidad y escalabilidad.|
+| Objetivo específico 1 | Garantizar la comunicación oportuna y geográficamente pertinente de las alertas de emergencia, utilizando información de fuentes oficiales como el Servicio Geológico Colombiano (SGC) y el IDEAM, para informar a los ciudadanos que se encuentren dentro de las áreas potencialmente afectadas.|
+| Objetivo específico 2|Facilitar la comunicación bidireccional entre ciudadanos y autoridades competentes, permitiendo el reporte de emergencias, el seguimiento de su estado y la presentación de peticiones, quejas, reclamos y sugerencias (PQRS), con el fin de promover la participación ciudadana y mejorar el flujo de información. |
 ## 2. Restricciones del proyecto
 
 | Tipo | Restricción |
