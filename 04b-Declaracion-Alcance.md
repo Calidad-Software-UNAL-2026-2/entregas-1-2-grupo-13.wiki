@@ -18,6 +18,10 @@
 |Económica	|El proyecto deberá desarrollarse dentro del presupuesto aprobado, considerando los recursos humanos, tecnológicos y financieros disponibles.|
 |Tecnológica	|La aplicación deberá ser compatible con dispositivos Android e iOS y ajustarse a las capacidades y restricciones de ambos sistemas operativos.|
 |Dependencia de fuentes externas	|La identificación de emergencias y sus áreas de afectación dependerá de la disponibilidad, actualización y precisión de la información proporcionada por fuentes oficiales como el Servicio Geológico Colombiano (SGC) y el IDEAM.|
+|Operativa — Geolocalización|La recepción de alertas geolocalizadas dependerá de la disponibilidad de la ubicación del ciudadano. Si el usuario desactiva este permiso, EmergAlert no podrá determinar si se encuentra dentro de una zona de afectación y deberá advertirle que no recibirá alertas basadas en su ubicación.|
+|Operativa — Notificaciones|La recepción de notificaciones push estará condicionada a los permisos del dispositivo y a la disponibilidad de conexión con los servicios de notificación. Si el usuario desactiva estos permisos, no podrá recibir avisos de emergencia mediante notificaciones push.|
+|Operativa — Validación de reportes|Los reportes realizados por ciudadanos no podrán generar automáticamente alertas públicas sin validación de las autoridades o administradores autorizados, salvo que la emergencia ya haya sido identificada mediante fuentes oficiales.|
+|Legal y de seguridad|El tratamiento de datos personales y de ubicación deberá cumplir la legislación colombiana aplicable, especialmente la Ley 1581 de 2012, garantizando la protección de la información y el acceso según los permisos de cada usuario.|
 
 ## 3. Qué entra en el alcance
 
