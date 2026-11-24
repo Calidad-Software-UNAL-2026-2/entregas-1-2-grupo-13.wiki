@@ -158,6 +158,7 @@ Facilitará el acceso a personas de zonas rurales que no tienen medios directos 
 
 > Los criterios de aceptación y las exclusiones no se redactan como
 > secciones separadas: quedan cubiertos implícitamente por los
+
 > requisitos no funcionales y por lo declarado aquí como fuera de alcance.
 
 ## 5. EDT / WBS
@@ -167,6 +168,8 @@ Arrastra la imagen/captura directamente a este editor — GitHub la sube
 y genera el enlace automáticamente._
 
 <!-- Arrastra aquí la imagen del EDT -->
+<img width="1674" height="812" alt="EDT- Calidad de software drawio" src="https://github.com/user-attachments/assets/5ed588ce-8102-46bb-954c-deca26fb2a06" />
+
 
 ## 6. Índice de entregables del proyecto
 
