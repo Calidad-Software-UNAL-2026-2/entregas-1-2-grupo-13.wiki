@@ -25,20 +25,6 @@ La selección considera el desarrollo de una plataforma de alertas geolocalizada
 
 ### 3.1 Procesos estratégicos
 
-### Proceso: E01 — Adquisición
-
-- **Tipo:** Estratégico.
-- **Justificación de la selección:** El cliente necesita obtener la solución EmergAlert conforme a sus necesidades y condiciones acordadas. Este proceso se representa para identificar las responsabilidades del adquirente en la preparación de la adquisición, el establecimiento y seguimiento del acuerdo y la aceptación del producto o servicio suministrado. Su interacción con el proceso de suministro permite establecer los compromisos que orientan el PMP y mantener la relación entre las necesidades del cliente, los requisitos acordados y los entregables.
-- **Entradas:** Necesidades y requisitos del cliente, objetivos de la adquisición, restricciones técnicas y económicas, propuesta de suministro de EmergAlert y evidencias de cumplimiento de los compromisos.
-- **Actividades:**
-  1. Definir la necesidad de adquirir EmergAlert, preparar la solicitud de suministro y establecer los requisitos y criterios para seleccionar al proveedor.
-  2. Evaluar la propuesta y seleccionar al proveedor conforme a los criterios establecidos.
-  3. Establecer y mantener el acuerdo con la empresa proveedora, incluyendo alcance, responsabilidades, entregables, hitos, criterios de aceptación y tratamiento de cambios.
-  4. Supervisar el cumplimiento del acuerdo, proporcionar la información y colaboración comprometidas y resolver oportunamente los asuntos que correspondan al adquirente.
-  5. Comprobar la conformidad de los productos o servicios recibidos, formalizar su aceptación, cumplir las obligaciones del adquirente y cerrar el acuerdo cuando corresponda.
-- **Salidas:** Solicitud de suministro, registro de evaluación y selección del proveedor, acuerdo y modificaciones acordadas, registros de seguimiento, decisiones de aceptación y evidencias de cumplimiento y cierre del acuerdo.
-- **Recursos:** Adquirente / entidad contratante como responsable, equipo proveedor de EmergAlert como participante, presupuesto y documentación contractual y técnica.
-
 ### Proceso: E02 — Suministro
 
 - **Tipo:** Estratégico.
