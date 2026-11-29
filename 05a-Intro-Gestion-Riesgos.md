@@ -102,8 +102,8 @@ Esta área de proceso busca identificar problemas potenciales antes de que ocurr
 
 **Delimitación del análisis de riesgos.** Para el alcance de esta entrega, la gestión de riesgos se concentra en las situaciones de incertidumbre que puedan generar efectos negativos sobre los objetivos del proyecto, con base en los objetivos principales del área de RSKM, por lo que el análisis y la evaluación de oportunidades (riesgos positivos) que contempla la ISO/IEC/IEEE 12207:2017 no se aplican y quedan fuera del alcance.
 
-*Fuente: Una Introducción a CMMI (Axentia), pp. 12 y 33.*
----
+Fuente: Una Introducción a CMMI (Axentia), pp. 12 y 33.
+
 
 ## 3. Narrativa de implementación: cómo se lleva a cabo el proceso
 
