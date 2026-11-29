@@ -21,18 +21,18 @@ asociados a dicho proceso.
 
 Este documento describe cómo se lleva a cabo, bajo criterios normativos, el proceso de gestión de riesgos del proyecto (Paso 5 de la Entrega 1). Toma como insumo la línea base de requisitos aprobada en el Paso 2, el mapa de procesos caracterizado en el Paso 3 y los resultados de la planificación del proyecto del Paso 4. Su resultado es el plan de gestión de riesgos y el registro y matriz de riesgos del proyecto, donde se identifican, analizan, priorizan y establecen tratamientos para los riesgos que puedan comprometer el cumplimiento de los objetivos del proyecto __proporcionando una base para la estimación, el cronograma y el presupuesto del Paso 6__, así como para el seguimiento y control durante el ciclo de vida del proyecto.
 
-### 1.2 Documentos complementarios de esta sección *(En caso de que se requieran)*
+### 1.2 Documentos complementarios de esta sección
 
 | Página / artefacto | Qué contiene | Relación con este documento |
 |---|---|---|
-| [[02a-Tailoring-Normativo-Requisitos]] | Tailoring del proceso de requisitos | Insumo: línea base de requisitos aprobada |
-| [[03a-Mapa-Procesos-Caracterizacion]] | Mapa de procesos (estratégicos, de apoyo y clave) | Insumo directo para la selección del modelo de ciclo de vida |
-| [[04b-Declaracion-Alcance]] | Alcance, entregables y EDT/WBS | Resultado de este proceso |
-| [[04c-Modelo-Ciclo-Vida]] | Modelo de ciclo de vida seleccionado y justificado | Resultado de este proceso |
-
+| [[02a-Tailoring-Normativo-Requisitos]] | Tailoring del proceso de requisitos | Insumo: línea base de requisitos aprobada de la cual se identificaran riesgos que no permitan cumplir con el desarrollo de los mismos |
+| [[03a-Mapa-Procesos-Caracterizacion]] | Mapa de procesos (estratégicos, de apoyo y clave) | Insumo: procesos del ciclo de vida de para identificar riesgos que no permitan el desarrollo satisfactorio del alguno  |
+| [[04b-Declaracion-Alcance]] | Alcance, entregables y EDT/WBS | Insumo: permite ajustar los riesgos frente a los compromisos y restricciones del software |
+| [[04c-Modelo-Ciclo-Vida]] | Modelo de ciclo de vida | Insumo: Identificar riesgos referentes al cronogramas, entregables, etapas, transiciones etc. |
+| [[05a-Intro-Gestion-Riesgos]] | Gestion del riesgo: tailoring normativo y martiz de riesgos| Resultado de este proceso |
 ---
 
-## 2. Uso y adaptación de las normas (*tailoring*)
+## 2. Uso y adaptación de las normas
 
 ### 2.1 ISO/IEC/IEEE 12207:2017 — Proceso 6.3.1 Planificación del Proyecto
 
