@@ -29,7 +29,8 @@ Este documento describe cómo se lleva a cabo, bajo criterios normativos, el pro
 | [[03a-Mapa-Procesos-Caracterizacion]] | Mapa de procesos (estratégicos, de apoyo y clave) | Insumo: procesos del ciclo de vida de para identificar riesgos que no permitan el desarrollo satisfactorio del alguno  |
 | [[04b-Declaracion-Alcance]] | Alcance, entregables y EDT/WBS | Insumo: permite ajustar los riesgos frente a los compromisos y restricciones del software |
 | [[04c-Modelo-Ciclo-Vida]] | Modelo de ciclo de vida | Insumo: Identificar riesgos referentes al cronogramas, entregables, etapas, transiciones etc. |
-| [[05a-Intro-Gestion-Riesgos]] | Gestion del riesgo: tailoring normativo y martiz de riesgos| Resultado de este proceso |
+| [[05a-Intro-Gestion-Riesgos]] | Gestion del riesgo: tailoring normativo | Resultado de este proceso |
+| [[05a-Intro-Gestion-Riesgos]] | Pestaña Issues + vista "Registro de Riesgos" del Project  | Resultado de la aplicacion normativa de este proceso |
 ---
 
 ## 2. Uso y adaptación de las normas
