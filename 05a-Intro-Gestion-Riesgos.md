@@ -83,23 +83,26 @@ Este documento describe cómo se lleva a cabo, bajo criterios normativos, la apl
 
 ### 2.3 CMMI — Área de proceso Gestión de Riesgos (RSKM)
 
+> *"Esta área es una evolución de las prácticas básicas de manejo de riesgo incluidas en Planificación del Proyecto (PP) y Monitoreo y Control del Proyecto (PMC) pertenecientes al nivel 2. Aquí se plantea un enfoque sistemático para planear, anticipar y mitigar riesgos para proactivamente minimizar su impacto en el proyecto."* (Una Introducción a CMMI, p. 33)
+
 Esta área de proceso busca identificar problemas potenciales antes de que ocurran, de manera que puedan planificarse acciones de tratamiento que reduzcan sus efectos adversos sobre los objetivos del proyecto. Toma como referencia los requisitos administrados en el Paso 2, los procesos caracterizados en el Paso 3 y los resultados de la planificación del Paso 4. Se seleccionan sus tres objetivos específicos, acotando la aplicación del tercero al alcance de la planificación inicial del proyecto:
 
-| Objetivo / práctica | Aplicación |
+| Objetivo / práctica (texto de CMMI) | Aplicación |
 |---|---|
-| **SG 1 Preparar la gestión de riesgos** | Aplica |
-| SP 1.1 Determinar las fuentes y categorías de riesgos | Aplica: se establecen las fuentes y categorías de riesgos a partir de los requisitos, los procesos del ciclo de vida, los objetivos, las restricciones y las características particulares del proyecto. |
-| SP 1.2 Definir los parámetros de riesgos | Aplica: se establecen las escalas de probabilidad e impacto, los criterios de priorización y los umbrales de aceptación que servirán como referencia para la evaluación de los riesgos. |
-| SP 1.3 Establecer una estrategia de gestión de riesgos | Aplica: se consolida con la actividad equivalente de ISO/IEC/IEEE 12207:2017, estableciendo los mecanismos, criterios y responsabilidades para la gestión de riesgos durante el ciclo de vida del proyecto. |
-| **SG 2 Identificar y analizar los riesgos** | Aplica |
-| SP 2.1 Identificar los riesgos | Aplica: se identifican y documentan sistemáticamente las situaciones de incertidumbre que puedan comprometer el cumplimiento de los requisitos y los objetivos del proyecto, materializándose en el registro de riesgos. |
-| SP 2.2 Evaluar, categorizar y priorizar los riesgos | Aplica: los riesgos identificados se clasifican y valoran según los parámetros previamente establecidos, determinando su prioridad y la necesidad de tratamiento. Esta práctica se consolida con las tareas correspondientes de las actividades b) y c) de la ISO. |
-| **SG 3 Mitigar los riesgos** | Aplica parcialmente |
-| SP 3.1 Desarrollar planes de mitigación de riesgos | Aplica: se definen las acciones de mitigación y, cuando corresponda, los planes de contingencia, sus responsables y las condiciones que determinarán su implementación. Las acciones que requieran recursos, tiempo o esfuerzo deberán considerarse en la estimación, el cronograma y el presupuesto del Paso 6. |
-| SP 3.2 Implementar los planes de mitigación de riesgos | **No se aplica en este documento**: la implementación efectiva de los planes de mitigación y el seguimiento continuo de los riesgos corresponden a la ejecución del proyecto, la cual excede el alcance de esta entrega. No obstante, los mecanismos para su implementación y seguimiento quedan establecidos en la estrategia de gestión de riesgos. |
+| **SG 1 Preparar la Gestión del Riesgo** — *"Se establece y mantiene una estrategia para identificar, analizar y mitigar riesgos."* | Aplica |
+| SP 1.1 Determinar Fuentes y Categorías de Riesgo | Aplica: se establecen las fuentes y categorías de riesgos a partir de los requisitos, los procesos del ciclo de vida, los objetivos, las restricciones y las características particulares del proyecto. |
+| SP 1.2 Definir Parámetros de Riesgo | Aplica: se establecen las escalas de probabilidad e impacto, los criterios de priorización y los umbrales de aceptación que servirán como referencia para la evaluación de los riesgos. |
+| SP 1.3 Establecer una Estrategia para la Gestión del Riesgo | Aplica: se consolida con la actividad equivalente de ISO/IEC/IEEE 12207:2017, estableciendo los mecanismos, criterios y responsabilidades para la gestión de riesgos durante el ciclo de vida del proyecto. |
+| **SG 2 Identificar y Analizar Riesgos** — *"Los riesgos son identificados y analizados para determinar su importancia relativa."* | Aplica |
+| SP 2.1 Identificar Riesgos | Aplica: se identifican y documentan sistemáticamente las situaciones de incertidumbre que puedan comprometer el cumplimiento de los requisitos y los objetivos del proyecto, materializándose en el registro de riesgos. |
+| SP 2.2 Evaluar, Categorizar y Priorizar Riesgos | Aplica: los riesgos identificados se clasifican y valoran según los parámetros previamente establecidos, determinando su prioridad y la necesidad de tratamiento. Esta práctica se consolida con las tareas correspondientes de las actividades b) y c) de la ISO. |
+| **SG 3 Mitigar Riesgos** — *"Los riesgos son manejados y mitigados para reducir su impacto negativo en los objetivos."* | Aplica parcialmente |
+| SP 3.1 Desarrollar Planes de Mitigación de Riesgo | Aplica: se definen las acciones de mitigación y, cuando corresponda, los planes de contingencia, sus responsables y las condiciones que determinarán su implementación. Las acciones que requieran recursos, tiempo o esfuerzo deberán considerarse en la estimación, el cronograma y el presupuesto del Paso 6. |
+| SP 3.2 Implementar Planes de Mitigación de Riesgo | **No se aplica en este documento**: la implementación efectiva de los planes de mitigación y el seguimiento continuo de los riesgos corresponden a la ejecución del proyecto, la cual excede el alcance de esta entrega. No obstante, los mecanismos para su implementación y seguimiento quedan establecidos en la estrategia de gestión de riesgos. |
 
-**Delimitación del análisis de riesgos.** Para el alcance de esta entrega, la gestión de riesgos se concentra en las situaciones de incertidumbre que puedan generar efectos negativos sobre los objetivos del proyecto, con base en los objetivos principales del area de RSKM, por lo que el analisis y evaluacion de riesgos oportunistas que se propone en la ISO 12207:2017 no se aplican y quedan fuera del alcance.
+**Delimitación del análisis de riesgos.** Para el alcance de esta entrega, la gestión de riesgos se concentra en las situaciones de incertidumbre que puedan generar efectos negativos sobre los objetivos del proyecto, con base en los objetivos principales del área de RSKM, por lo que el análisis y la evaluación de oportunidades (riesgos positivos) que contempla la ISO/IEC/IEEE 12207:2017 no se aplican y quedan fuera del alcance.
 
+*Fuente: Una Introducción a CMMI (Axentia), pp. 12 y 33.*
 ---
 
 ## 3. Narrativa de implementación: cómo se lleva a cabo el proceso
