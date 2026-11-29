@@ -13,9 +13,7 @@
   - [[04a-Tailoring-Normativo-Planificacion-Proyecto]]
   - [[04b-Declaracion-Alcance]]
   - [[04c-Modelo-Ciclo-Vida]]
-- Paso 5: 
-  - [[05a-Intro-Gestion-Riesgos]]
-  - [[05b‐Identificacion‐Riesgos]]
+- Paso 5: [[05a-Intro-Gestion-Riesgos]]
 - Paso 6:
   - [[06a-Intro-Estimacion]]
   - [[06b-Presupuesto-Curva-S]]
