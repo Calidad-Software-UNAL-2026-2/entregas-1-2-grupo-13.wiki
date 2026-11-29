@@ -88,7 +88,8 @@ Esta área de proceso busca identificar problemas potenciales antes de que ocurr
 | SP 3.1 Desarrollar planes de mitigación de riesgos | Aplica: se definen las acciones de mitigación y, cuando corresponda, los planes de contingencia, sus responsables y las condiciones que determinarán su implementación. Las acciones que requieran recursos, tiempo o esfuerzo deberán considerarse en la estimación, el cronograma y el presupuesto del Paso 6. |
 | SP 3.2 Implementar los planes de mitigación de riesgos | **No se aplica en este documento**: la implementación efectiva de los planes de mitigación y el seguimiento continuo de los riesgos corresponden a la ejecución del proyecto, la cual excede el alcance de esta entrega. No obstante, los mecanismos para su implementación y seguimiento quedan establecidos en la estrategia de gestión de riesgos. |
 
-**Delimitación del análisis de riesgos.** Para el alcance de esta entrega, la gestión de riesgos se concentra en las situaciones de incertidumbre que puedan generar efectos negativos sobre los objetivos del proyecto, con base en los objetivos principales del area de RSKM, por lo que el analisis y evaluacion de riesgos oportunistas que se propone en la ISO 12207:2017 no se aplican y quedan fuera del alcance de este proceso
+**Delimitación del análisis de riesgos.** Para el alcance de esta entrega, la gestión de riesgos se concentra en las situaciones de incertidumbre que puedan generar efectos negativos sobre los objetivos del proyecto, con base en los objetivos principales del area de RSKM, por lo que el analisis y evaluacion de riesgos oportunistas que se propone en la ISO 12207:2017 no se aplican y quedan fuera del alcance.
+
 ---
 
 ## 3. Narrativa de implementación: cómo se lleva a cabo el proceso
