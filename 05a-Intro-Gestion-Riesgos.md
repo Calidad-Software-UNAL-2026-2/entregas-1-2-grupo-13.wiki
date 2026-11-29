@@ -19,7 +19,7 @@ asociados a dicho proceso.
 
 ### 1.1 Propósito del documento
 
-Este documento describe cómo se lleva a cabo, bajo criterios normativos, el proceso de **planificación del proyecto** (Paso 4 de la Entrega 1). Toma como insumo la línea base de requisitos aprobada en el Paso 2 y el mapa de procesos caracterizado en el Paso 3, y su resultado es la **declaración de alcance**, la **Estructura de Desglose del Trabajo (EDT/WBS)** y la **selección formal del modelo de ciclo de vida** del proyecto — la base sobre la cual se apoyarán la estimación, el cronograma y el presupuesto del Paso 6.
+Este documento describe cómo se lleva a cabo, bajo criterios normativos, el proceso de gestión de riesgos del proyecto (Paso 5 de la Entrega 1). Toma como insumo la línea base de requisitos aprobada en el Paso 2, el mapa de procesos caracterizado en el Paso 3 y los resultados de la planificación del proyecto del Paso 4. Su resultado es el plan de gestión de riesgos y el registro y matriz de riesgos del proyecto, donde se identifican, analizan, priorizan y establecen tratamientos para los riesgos que puedan comprometer el cumplimiento de los objetivos del proyecto __proporcionando una base para la estimación, el cronograma y el presupuesto del Paso 6__, así como para el seguimiento y control durante el ciclo de vida del proyecto.
 
 ### 1.2 Documentos complementarios de esta sección *(En caso de que se requieran)*
 
