@@ -17,7 +17,7 @@ En resumen:
 
 ## 2. Selección y tailoring de procesos
 
-De los procesos del ciclo de vida de la **ISO/IEC/IEEE 12207:2017**, se seleccionaron 22 procesos pertinentes al alcance de EmergAlert: 4 estratégicos, 6 de apoyo y 12 clave/misionales.
+De los procesos del ciclo de vida de la **ISO/IEC/IEEE 12207:2017**, se seleccionaron 21 procesos pertinentes al alcance de EmergAlert: 3 estratégicos, 6 de apoyo y 12 clave/misionales.
 
 La selección considera el desarrollo de una plataforma de alertas geolocalizadas, reportes ciudadanos y gestión de emergencias, con un piloto inicial en Cali y una duración estimada de seis meses.
 
