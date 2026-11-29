@@ -312,5 +312,5 @@ La selección considera el desarrollo de una plataforma de alertas geolocalizada
 
 ## 4. Diagrama del mapa de procesos
 
-<a href="https://github.com/user-attachments/assets/b244187a-ea4f-476a-bb44-fdcbf6995f14"><img width="100%" alt="Mapa de procesos EmergAlert" src="https://github.com/user-attachments/assets/b244187a-ea4f-476a-bb44-fdcbf6995f14" /></a>
+<a href="https://github.com/user-attachments/assets/45ba53f2-3311-4e1c-8923-119e55e92191"><img width="100%" alt="Mapa de procesos EmergAlert" src="https://github.com/user-attachments/assets/45ba53f2-3311-4e1c-8923-119e55e92191" /></a>
 
