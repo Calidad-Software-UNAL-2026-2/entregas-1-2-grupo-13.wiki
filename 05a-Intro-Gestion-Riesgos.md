@@ -107,44 +107,71 @@ Fuente: Una Introducción a CMMI (Axentia), pp. 12 y 33.
 
 ## 3. Narrativa de implementación: cómo se lleva a cabo el proceso
 
-> **Caso ilustrativo.** Continúa el caso de *Consultora Nova* (Ana, Bruno, Carla, Diego y Elena) y la **Clínica Veterinaria Huellitas**, ya con la línea base de requisitos del Paso 2 aprobada. Entre paréntesis se indica la cláusula que respalda cada decisión.
-
 ### 3.1 Institucionalización: un proceso planificado, con recursos y responsables
-
-Con los requisitos ya aprobados, Nova abrió una nueva etapa del mismo proceso administrado (**GG 2 Institucionalizar un proceso administrado**). Ana volvió a redactar en la wiki un plan breve —esta vez para la planificación del proyecto— con sus pasos, su orden y el criterio de salida: objetivos y restricciones, una declaración de alcance, una EDT y un modelo de ciclo de vida aprobados (**GP 2.2 Planificar el proceso**). Como recursos, el equipo declaró el repositorio de GitHub, el mapa de procesos que Carla y Diego habían terminado en el Paso 3, y dos sesiones adicionales de trabajo (**GP 2.3 Proveer recursos**). Las responsabilidades se repartieron de nuevo: Elena tomó los objetivos, restricciones y el alcance, Bruno la EDT, y Ana y Carla el modelo de ciclo de vida, mientras Diego coordinaba la revisión final (**GP 2.4 Asignar responsabilidades**). Los interesados hipotéticos seguían siendo los mismos del Paso 2 (**GP 2.7**), así que no fue necesario volver a identificarlos.
-
-### 3.2 Declarar qué procesos se aplicarán
-
-Antes de producir cualquier artefacto, el equipo ejecutó explícitamente la tarea 5 de la actividad a) (**definir y mantener los procesos que se aplicarán en el proyecto**): dejó por escrito que, de la ISO 12207, este paso seguiría únicamente la actividad de definir el proyecto, y que las actividades de planificación de la gestión técnica y de activación del proyecto quedaban fuera, la primera porque se retomaría en el Paso 6 y la segunda porque no entraba en el alcance de la entrega. Del CMMI, declaró que seguiría el objetivo genérico GG 2 con las prácticas ya mencionadas, más las específicas de Planificación del Proyecto (PP) que se detallan más adelante. Esta declaración explícita, hecha por escrito, es justamente lo que distingue un *tailoring* razonado de una aplicación mecánica de la norma.
-
-### 3.3 Objetivos y restricciones del proyecto
-
-Con los procesos ya declarados, Elena ejecutó la tarea 1 de la actividad a) (**identificar los objetivos y las restricciones del proyecto**): como objetivo, que la clínica redujera las citas perdidas por llamadas no atendidas; como restricciones, que el proyecto debía completarse dentro del tiempo establecido y bajo las restricciones tecnológicas dados por el modelo verbal. Dejar esto establecido primero le dio al equipo un criterio explícito contra el cual contrastar cada decisión posterior de alcance, EDT y ciclo de vida, en lugar de apoyarse en supuestos implícitos que solo salieran a la luz más adelante.
-
-### 3.4 Definir el proyecto: delimitar el alcance
-
-Con los objetivos y restricciones declarados, Elena continuó con la tarea 2 de la actividad a) (**definir el alcance del proyecto tal como quedó establecido en el acuerdo**), apoyada en **CMMI SP 1.1 Estimar el alcance del proyecto**. Tomó la línea base de requisitos del Paso 2 y la tradujo en una declaración breve de qué entra y qué no entra en el proyecto. Por ejemplo, declaró que el alcance cubría la reserva de citas, el historial clínico y el envío de recordatorios, pero que quedaba fuera de alcance la facturación electrónica ante autoridades tributarias, mencionada tangencialmente en el enunciado (Normalmente, ese tipo de menciones en el enunciado, se podrían considerar como una posible extensión del modelo verbal, en este caso se omitió) pero sin requisitos que la respaldaran.
-
-### 3.5 Definir el proyecto: construir la EDT/WBS
-
-Con el alcance delimitado, Bruno ejecutó la tarea 4 de la actividad a) (**establecer una Estructura de Desglose del Trabajo basada en los productos entregables**), apoyado en **CMMI SP 1.2 Estimar atributos de las tareas y de los productos del proyecto**. Usando el alcance como entrada y los entregables exigidos por la rúbrica (PMP y contrato) como nivel más alto, descompuso el trabajo en paquetes manejables: por ejemplo, dentro del entregable "PMP", un paquete de trabajo para "Especificación de requisitos" y otro para "Cronograma y presupuesto". Bruno construyó el diagrama en la herramienta de su preferencia y lo incrustó como imagen en la página de alcance. No fue necesario aplicar métricas de tamaño de software: bastó con estimar, a nivel de cada paquete de trabajo, qué tan grande era relativo a los demás, para más adelante poder asignarle una actividad de cronograma en el Paso 6.
-
-### 3.6 Definir el proyecto: seleccionar el modelo de ciclo de vida
-
-Con el mapa de procesos del Paso 3 ya terminado, Ana y Carla ejecutaron la tarea 3 de la actividad a) (**definir y mantener un modelo de ciclo de vida compuesto por etapas**), apoyadas en **CMMI SP 1.3 Definir el ciclo de vida del proyecto**. Revisaron el orden y la relación entre los procesos clave que Diego había caracterizado (Requisitos, Diseño, Implementación y Testing) y, dado que el dominio de la clínica no exigía entregas incrementales al cliente, decidieron adoptar un modelo de cascada simple. Documentaron esa decisión en la wiki, explicando el orden de los procesos y por qué ese modelo se ajustaba mejor que uno iterativo al contexto de un proyecto académico de alcance acotado, con su respectivo diagrama.
-
-### 3.7 Un marco preliminar de cronograma, recursos y costo
-
-Con las cinco tareas de la actividad a) completas, el equipo dejó además un marco de referencia preliminar, sin entrar en el detalle que le correspondería a la actividad b) —pospuesta al Paso 6, como se declaró en 3.2—. Con **CMMI SP 1.4 Estimar esfuerzo y costo del proyecto** y **SP 2.1 Establecer el cronograma y el presupuesto del proyecto**, aplicados de forma preliminar, solo para verificar que la EDT y el modelo de ciclo de vida fueran razonables. Con **SP 2.4 Planificar recursos necesarios para el proyecto**, el equipo listó brevemente lo que necesitaría: los cinco integrantes, sus laptops y las herramientas ya declaradas como sistema habilitante — sin planificar adquisición de conocimientos ni participación de interesados, tareas que quedaron fuera de esta entrega (**SP 2.5 y SP 2.6**, no seleccionadas).
-
-### 3.8 Revisión con la alta gerencia y cierre
-
-Antes de dar por cerrado el paso, Nova aplicó **GP 2.10 Revisar el estado con la alta gerencia**: en una sesión breve, el equipo presentó el alcance, la EDT y el modelo de ciclo de vida al docente/monitor del curso (Recuerden que es simplemente un ejemplo, no es obligatorio), quien —en el escenario de la licitación— representa al comité evaluador ante el que la consultora debe responder. De esa revisión surgieron ajustes menores al alcance, que el equipo incorporó antes de continuar. Con los ajustes hechos, el alcance, la EDT y el modelo de ciclo de vida quedaron como la línea base del proyecto (*Scope Baseline*), lo que cumple **GP 2.6 Administrar la configuración**: cualquier cambio posterior a estos tres artefactos debe quedar registrado en el historial de la wiki y justificado explícitamente, no simplemente sobrescrito.
-
-### 3.9 Resultado
-
-Al terminar, Nova había ejecutado íntegramente las cinco tareas de la actividad a) (procesos declarados, objetivos y restricciones, alcance, EDT y modelo de ciclo de vida), dejando explícitamente pospuestas la actividad b) al Paso 6 y la actividad c) fuera del alcance de la entrega. Los tres artefactos centrales quedaron revisados con el docente/monitor y consolidados como línea base. El marco preliminar de cronograma, recursos y costo dejó además el terreno preparado para que el Paso 6 desarrolle en detalle la estimación, el cronograma y el presupuesto, y para que el Paso 8 consolide, ya sin necesidad de reescribirlos, estos mismos artefactos dentro del PMP (**CMMI SP 2.7**, aplicado en ese paso posterior).
-
+ 
+Con la línea base de requisitos del Paso 2, el mapa de procesos del Paso 3 y la planificación del Paso 4 establecidos, el equipo de EmergAlert abordó la gestión de riesgos como un proceso administrado (**GG 2 Institucionalizar un proceso administrado**), caracterizado en el mapa de procesos como **A04 — Gestión de riesgos**. **[Líder del Paso 5]** redactó en esta página el plan del proceso, con sus etapas —planificar, identificar, analizar, planificar la respuesta y monitorear—, su orden y el criterio de salida: un Registro de Riesgos valorado, con tratamientos y responsables definidos, revisado por el equipo (**GP 2.2 Planificar el proceso**). Como recursos, el equipo declaró el repositorio de GitHub, el formulario de issue *Riesgo*, la vista "Registro de Riesgos" del Project, los artefactos de los Pasos 1 a 4 como insumo y las sesiones de trabajo del equipo (**GP 2.3 Proveer Recursos**).
+ 
+Las responsabilidades se repartieron así (**GP 2.4 Asignar responsabilidades**): **[Líder del Paso 5]** coordinó el proceso, definió la estrategia y los parámetros y consolidó el registro; cada integrante del equipo identificó y valoró los riesgos de las categorías más cercanas a su trabajo, y quedó como responsable de vigilar su disparador y ejecutar su respuesta, asignado como *Assignee* del issue correspondiente. Los interesados de referencia siguieron siendo los identificados en [[02b-Actores]], de modo que no fue necesario volver a identificarlos (**GP 2.7 Identificar e involucrar a los interesados**).
+ 
+### 3.2 Declarar qué partes de las normas se aplican
+ 
+Antes de producir cualquier artefacto, el equipo dejó por escrito el alcance del proceso en esta entrega, conforme a la sección 2. De ISO/IEC/IEEE 12207:2017, el paso ejecuta las actividades de **planificar la gestión de riesgos (a)**, **gestionar el perfil de riesgos (b)** y **analizar los riesgos (c)**; aplica de forma acotada la actividad de **tratar los riesgos (d)**, limitada a planificar las respuestas; y difiere a la ejecución del proyecto la actividad de **monitorear los riesgos (e)** y la implementación de los tratamientos (d.2). Del CMMI, sigue el objetivo genérico GG 2 con las prácticas GP 2.2, 2.3, 2.4, 2.6, 2.7 y 2.10, y los tres objetivos específicos del área de Gestión de Riesgos (RSKM), con SG 3 limitado a la práctica SP 3.1. Quedaron fuera, de forma explícita, el análisis de oportunidades y el objetivo genérico GG 3, por las razones expuestas en la sección 2.
+ 
+### 3.3 Estrategia y contexto de la gestión de riesgos
+ 
+Con el alcance declarado, el equipo ejecutó la tarea 1 de la actividad a) (**definir la estrategia de gestión de riesgos**), apoyado en **CMMI SP 1.3 Establecer una Estrategia para la Gestión del Riesgo**. Acordó que cada riesgo se registraría como un issue `[RSG-XX]` con la etiqueta `riesgo`, mediante el formulario del repositorio, redactado en formato condición–consecuencia: *"Dado que [condición], existe la posibilidad de que [consecuencia]"*. Cada riesgo indicaría su categoría, su tipo —riesgo del proyecto, del producto o del negocio— y su origen en los artefactos del proyecto; se valoraría con los parámetros de 3.4 y recibiría una estrategia de respuesta y un plan de acción con disparador, frecuencia de revisión y medida de efectividad.
+ 
+Luego ejecutó la tarea 2 de la actividad a) (**definir y registrar el contexto del proceso de gestión de riesgos**), apoyado en **CMMI SP 1.1 Determinar Fuentes y Categorías de Riesgo**. El contexto no se generó de nuevo, sino que se consolidó por referencia: los objetivos y restricciones de [[04b-Declaracion-Alcance]], las necesidades y requisitos de [[02c-Necesidades-Negocio]], [[02d-Necesidades-Interesados]], [[02e-Requisitos-Interfaz]] y de los issues de requisitos, los procesos de [[03a-Mapa-Procesos-Caracterizacion]] y las etapas y desventajas declaradas en [[04c-Modelo-Ciclo-Vida]]. A partir de él se establecieron cinco categorías de riesgo, cada una con su fuente:
+ 
+| Categoría | Fuente en el proyecto | Riesgos |
+|---|---|---|
+| Técnico | Requisitos de disponibilidad (99,9 %), rendimiento (menos de 2 s) y escalabilidad (01); restricción tecnológica Android e iOS (04b); arquitectura inicial (04c); criterio de emergencia cercana (01) | #46, #47, #58, #59, #61 |
+| Dependencias externas | Restricción "Dependencia de fuentes externas" (04b); interfaces con el SGC, el IDEAM y el servicio de notificaciones (02e) | #48, #51 |
+| Seguridad y protección de datos | Requisitos de calidad de seguridad y protección de datos (01); Ley 1581 de 2012 (04b) | #53, #54 |
+| Gestión del proyecto | Restricciones temporal y económica (04b); incrementos y coordinación del equipo (04c) | #49, #55, #57, #60 |
+| Uso y adopción | Permisos del dispositivo (04b); reportes ciudadanos (01); usabilidad y accesibilidad (01) | #50, #52, #56 |
+ 
+### 3.4 Parámetros, matriz de probabilidad e impacto y umbral de aceptación
+ 
+Para que un impacto "alto" significara lo mismo para todos los integrantes, el equipo ejecutó la tarea 1 de la actividad b) (**definir y registrar los umbrales de riesgo y las condiciones bajo las cuales se puede aceptar un nivel de riesgo**), apoyado en **CMMI SP 1.2 Definir Parámetros de Riesgo**. Adoptó las escalas del formulario de riesgo y les asignó valores: probabilidad **Baja (1), Media (2) o Alta (3)** e impacto **Bajo (1), Medio (2) o Alto (3)**. El nivel de cada riesgo se calcula como probabilidad × impacto y se ubica en la matriz de probabilidad e impacto:
+ 
+| Probabilidad \ Impacto | Bajo (1) | Medio (2) | Alto (3) |
+|---|---|---|---|
+| **Alta (3)** | 3 · Medio | 6 · Alto | 9 · Alto |
+| **Media (2)** | 2 · Bajo | 4 · Medio | 6 · Alto |
+| **Baja (1)** | 1 · Bajo | 2 · Bajo | 3 · Medio |
+ 
+| Nivel | Valor | Condición de aceptación | Revisión |
+|---|---|---|---|
+| Bajo | 1 a 2 | Se acepta y se monitorea | Al cierre de cada incremento |
+| Medio | 3 a 4 | Supera el umbral: requiere estrategia, plan de acción y medida | Al cierre de cada incremento |
+| Alto | 6 a 9 | Supera el umbral: requiere estrategia, plan de acción y medida | Cada quince días, en el seguimiento del proyecto (A02), y al cierre de cada incremento |
+ 
+### 3.5 Identificación, análisis y perfil de riesgos
+ 
+Con las categorías y los parámetros definidos, el equipo ejecutó la tarea 1 de la actividad c) (**identificar los riesgos en las categorías descritas en el contexto**), apoyado en **CMMI SP 2.1 Identificar Riesgos**. Mediante el análisis de los documentos del proyecto y de sus supuestos, recorrió los requisitos, las interfaces, las restricciones, la EDT y el modelo de ciclo de vida, y trazó cada riesgo a la fuente que lo origina. Por ejemplo, el incumplimiento de la disponibilidad de 99,9 % (#46) se deriva del requisito de disponibilidad (N-14, NI-24) y de la nota de la página 01 sobre su compatibilidad con el tiempo de corrección de 24 h; la indisponibilidad o el cambio de formato de los datos del SGC o del IDEAM (#48), de la restricción de dependencia de fuentes externas; y la ausencia de un integrante o la falta de coordinación (#60), de la desventaja "Necesidad de coordinación continua" que declara el modelo de ciclo de vida.
+ 
+A continuación ejecutó las tareas 2 y 3 de la actividad c) (**estimar la probabilidad de ocurrencia y las consecuencias de cada riesgo** y **evaluar cada riesgo contra su umbral**), apoyado en **CMMI SP 2.2 Evaluar, Categorizar y Priorizar Riesgos**. Para cada riesgo se estimaron la probabilidad y el impacto, se identificó si su consecuencia es técnica, de cronograma, de costo o de calidad, y se contrastó el nivel resultante con el umbral de 3.4. Los 16 riesgos superan el umbral: siete quedan en nivel Alto (#46, #47, #48, #50, #52, #58 y #61) y nueve en nivel Medio. La matriz ordena, pero no decide: riesgos de probabilidad baja e impacto alto, como el incumplimiento de la Ley 1581 (#53) o el acceso no autorizado (#54), recibieron la misma atención por la gravedad de su consecuencia.
+ 
+Con ello quedó cumplida la tarea 2 de la actividad b) (**establecer y mantener un perfil de riesgos**): el Registro de Riesgos, consolidado en la vista "Registro de Riesgos" del Project, reúne para cada riesgo su contexto, probabilidad, consecuencias, nivel, prioridad, tratamiento y estado.
+ 
+### 3.6 Planificación de la respuesta
+ 
+Para cada riesgo que superó el umbral, el equipo ejecutó la tarea 4 de la actividad c) (**definir y registrar estrategias de tratamiento recomendadas y medidas**), consolidada con la tarea 1 de la actividad d) (**identificar alternativas recomendadas de tratamiento**) y apoyada en **CMMI SP 3.1 Desarrollar Planes de Mitigación de Riesgo**. Cada riesgo recibió una estrategia —evitar, transferir, mitigar o aceptar—, un plan preventivo, un plan de contingencia, el **disparador** que activa la contingencia y una medida para comprobar la efectividad del tratamiento. Por ejemplo, para el retraso en la integración con las fuentes oficiales (#49) se planificó una prueba de concepto en el mes 1, y su disparador es que esa prueba no esté completa al cierre del mes; para los cambios de alcance (#55), el disparador es una desviación del cronograma superior al 15 % al cierre de un incremento.
+ 
+La falla del servicio de notificaciones push (#51) se acepta aunque supera el umbral, porque el equipo no puede actuar sobre la disponibilidad del servicio externo; por eso se registró como prioritaria y bajo seguimiento, conforme a la tarea 3 de la actividad d) (**considerar de alta prioridad y monitorear continuamente un riesgo aceptado que no cumple su umbral**). Finalmente, conforme a la tarea 4 de la actividad d) (**coordinar la acción de gestión una vez seleccionado el tratamiento**), cada riesgo quedó con su responsable y las acciones que requieren tiempo, recursos o costo se trasladaron como insumo a la estimación, el cronograma y el presupuesto del Paso 6, cuyo seguimiento se apoya en el proceso A02 — Evaluación y control del proyecto. La implementación de los tratamientos (d.2; **SP 3.2**) queda para la ejecución del proyecto.
+ 
+### 3.7 Comunicación, revisión con la alta gerencia y línea base
+ 
+El equipo definió que el perfil de riesgos se revisará con la frecuencia de 3.4 y se comunicará al equipo en cada revisión de seguimiento y al adquiriente en cada hito del proyecto, con lo que se planifica la tarea 3 de la actividad b) (**proporcionar periódicamente el perfil de riesgos pertinente a los interesados**). El monitoreo continuo de los disparadores, la evaluación de la efectividad de los tratamientos con sus medidas y la detección de nuevos riesgos (actividad e) se realizarán durante la ejecución, actualizando el registro cada vez que cambie el estado de un riesgo.
+ 
+Antes de dar por cerrado el paso, el equipo aplicará **GP 2.10 Revisar el estado con la alta gerencia**: presentará la estrategia, los riesgos prioritarios, el umbral y los tratamientos al docente/monitor, que en el escenario de la licitación representa al comité evaluador ante el que la consultora debe responder, e incorporará los ajustes que surjan. Con ellos, el Registro de Riesgos queda como la línea base de riesgos del proyecto, lo que cumple **GP 2.6 Administrar la configuración**: cualquier cambio posterior en un riesgo debe quedar registrado en el historial del issue y justificado, no simplemente sobrescrito.
+ 
+### 3.8 Resultado
+ 
+Al terminar, el equipo había ejecutado íntegramente las actividades a) y c) y las tareas 1 y 2 de la actividad b) —estrategia, contexto con cinco categorías, matriz de probabilidad e impacto con su umbral y un Registro de Riesgos de 16 riesgos (#46 a #61)—, había planificado la comunicación del perfil (b.3) y las respuestas a los riesgos (d.1, d.3 y d.4), y había dejado explícitamente pospuestas a la ejecución del proyecto la implementación de los tratamientos (d.2) y el monitoreo (actividad e). Cada riesgo cuenta con causa, efecto, responsable, análisis cualitativo, estrategia de respuesta, plan de acción, disparador y medida. Esta línea base deja preparado el terreno para que el Paso 6 estime el esfuerzo y el costo de las respuestas y defina la reserva de contingencia, y para que el Paso 8 la consolide, sin necesidad de reescribirla, en la sección de gestión de riesgos del PMP que exige ISO/IEC/IEEE 16326.
+ 
+*Fuentes: ISO/IEC/IEEE 12207:2017, cláusula 6.3.4; CMMI for Development, Version 1.3 (CMU/SEI-2010-TR-033); Una Introducción a CMMI (Axentia); Espinosa, A. Gestión de Riesgos y Sesión 06: Proceso Plan Proyecto, Calidad de Software, Universidad Nacional de Colombia, sede Medellín.*
 ---
 
 > El Registro de Riesgos completo (causa, efecto, responsable, análisis
