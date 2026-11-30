@@ -171,7 +171,7 @@ Antes de dar por cerrado el paso, el equipo aplicará **GP 2.10 Revisar el estad
  
 Al terminar, el equipo había ejecutado íntegramente las actividades a) y c) y las tareas 1 y 2 de la actividad b) —estrategia, contexto con cinco categorías, matriz de probabilidad e impacto con su umbral y un Registro de Riesgos de 16 riesgos (#46 a #61)—, había planificado la comunicación del perfil (b.3) y las respuestas a los riesgos (d.1, d.3 y d.4), y había dejado explícitamente pospuestas a la ejecución del proyecto la implementación de los tratamientos (d.2) y el monitoreo (actividad e). Cada riesgo cuenta con causa, efecto, responsable, análisis cualitativo, estrategia de respuesta, plan de acción, disparador y medida. Esta línea base deja preparado el terreno para que el Paso 6 estime el esfuerzo y el costo de las respuestas y defina la reserva de contingencia, y para que el Paso 8 la consolide, sin necesidad de reescribirla, en la sección de gestión de riesgos del PMP que exige ISO/IEC/IEEE 16326.
  
-*Fuentes: ISO/IEC/IEEE 12207:2017, cláusula 6.3.4; CMMI for Development, Version 1.3 (CMU/SEI-2010-TR-033); Una Introducción a CMMI (Axentia); Espinosa, A. Gestión de Riesgos y Sesión 06: Proceso Plan Proyecto, Calidad de Software, Universidad Nacional de Colombia, sede Medellín.*
+Fuentes: ISO/IEC/IEEE 12207:2017, cláusula 6.3.4; CMMI for Development, Version 1.3 (CMU/SEI-2010-TR-033); Una Introducción a CMMI (Axentia); Espinosa, A. Gestión de Riesgos y Sesión 06: Proceso Plan Proyecto, Calidad de Software, Universidad Nacional de Colombia, sede Medellín.
 ---
 
 > El Registro de Riesgos completo (causa, efecto, responsable, análisis
