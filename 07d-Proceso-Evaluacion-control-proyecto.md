@@ -43,7 +43,12 @@ Se selecciona el área de proceso de Monitoreo y Control del Proyecto (*Project 
 
 Las demás prácticas específicas y genéricas no se incorporan en esta caracterización, dado que se priorizan aquellas directamente relacionadas con la evaluación de los objetivos de calidad, el seguimiento del proyecto y la gestión de acciones correctivas. Esta selección no implica el cumplimiento integral del área de proceso PMC ni la consecución de un nivel de madurez CMMI.
 
-**Referencia normativa:** CMMI Product Team. (2010). *CMMI for Development, Version 1.3*. Technical Report CMU/SEI-2010-TR-033. Software Engineering Institute, Carnegie Mellon University. Área de proceso Project Monitoring and Control (PMC), pp. 272–278; Generic Goals and Generic Practices, pp. 72 y 82.
+**Fuente:** CMMI Product Team. (2010). *CMMI for Development, Version 1.3* (Informe técnico CMU/SEI-2010-TR-033). Software Engineering Institute, Carnegie Mellon University.
+
+**Secciones consultadas:**
+- Monitoreo y Control del Proyecto (PMC): pp. 272–278.
+- Objetivos y prácticas genéricas: GP 2.2, p. 72, y GP 2.4, p. 82.
+
 
 ## 4. Narrativa de implementación consolidada
 
