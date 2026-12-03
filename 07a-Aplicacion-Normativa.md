@@ -88,6 +88,8 @@ A partir de las tres tablas anteriores, seleccione un mínimo de tres (3) proces
 
 | Proceso | Relacionado con (calidad / riesgos / ruta crítica) | Justificación de la selección |
 |---|---|---|
-| | | |
+| E07 — Gestión de la calidad | Calidad / Riesgos | Una definición inadecuada de los objetivos, indicadores, criterios y métodos de evaluación de la calidad puede constituir la causa raíz de incumplimientos no detectados en los requisitos no funcionales de EmergAlert. Asimismo, una supervisión deficiente puede impedir la identificación oportuna de desviaciones y la aplicación de acciones correctivas. |
+| A02 — Evaluación y control del proyecto | Calidad / Riesgos / Ruta crítica | Un seguimiento inadecuado del avance del proyecto puede ocasionar que las desviaciones de tiempo, costo, alcance y calidad no se identifiquen ni se atiendan oportunamente. La falta de análisis de sus causas y de seguimiento a las acciones correctivas puede permitir que los problemas se acumulen y comprometan el cumplimiento de los objetivos y del plazo establecido de seis meses. |
+| T07 — Implementación | Calidad / Riesgos / Ruta crítica potencial | Una implementación incorrecta de los componentes o una ejecución insuficiente de las pruebas unitarias puede constituir la causa raíz de defectos en funcionalidades críticas de EmergAlert, como la geolocalización, la gestión de reportes y el envío de notificaciones. Estos defectos pueden propagarse hacia la integración y la verificación, generar retrabajos, afectar el cumplimiento de los requisitos de calidad y ocasionar retrasos en el cronograma. |
 
 > Por cada proceso de esta tabla, cree una página de caracterización a partir del molde [[07b-Molde-Caracterizacion-Proceso]] — cree una página nueva (Wiki → New Page) con el nombre `07c-Proceso-<Nombre>` (luego `07d-Proceso-<Nombre>`, y así sucesivamente) y copie en ella el contenido del molde y enlácela desde esta tabla y desde `_Sidebar.md`.
