@@ -27,7 +27,6 @@ El mapa representa una secuencia principal de procesos clave, complementada por 
 Los procesos estratégicos establecen las condiciones generales bajo las cuales se desarrollará y entregará EmergAlert.
 
 - **E03 — Gestión del modelo de ciclo de vida:** establece la organización del desarrollo en incrementos e iteraciones, los criterios de avance y las condiciones para revisar el modelo. En el mapa de procesos proporciona el modelo de ciclo de vida al proceso T02.
-- **E01 — Adquisición:** permite evaluar y obtener los servicios externos necesarios, como geolocalización, notificaciones push e infraestructura en la nube. En el mapa, sus acuerdos contribuyen al proceso T08 — Integración, donde estos servicios se conectan con los componentes desarrollados.
 - **E02 — Suministro:** establece los compromisos de entrega y aceptación frente al Adquiriente / entidad contratante. En el mapa se relaciona con T10 — Transición, al proporcionar las condiciones acordadas para preparar la entrega del sistema.
 - **E07 — Gestión de la calidad:** establece los objetivos y criterios de calidad que deben cumplirse durante el proyecto. En el mapa proporciona el plan de gestión de la calidad a T11 — Validación y recibe sus resultados como retroalimentación para identificar oportunidades de mejora.
 
