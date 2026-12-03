@@ -14,9 +14,9 @@ Registren aquí el reparto antes de empezar.
 |---|---|
 | Jeronimo Rua Herrera | Paso 5 — gestión de riesgos |
 | Valentina Leon Beltran | Paso 6 — estimación, cronograma y presupuesto |
-| | Paso 7 — proceso 1: |
-| | Paso 7 — proceso 2: |
-| | Paso 7 — proceso 3: |
+| Tomás Velasquez Eusse | Paso 7 — proceso 1: Proceso de Gestión de Calidad |
+| Paulina Gomez Hincapie | Paso 7 — proceso 2: Procesos de Gestión y Control de proyecto |
+| Julián Bedoya Palacio | Paso 7 — proceso 3: Proceso de Implementación |
 
 ## Estado de la entrega
 
