@@ -22,7 +22,7 @@
   - [[07b-Molde-Caracterizacion-Proceso]]
   - [[07c-Proceso-Gestion-Calidad]]
   - [[07d-Proceso-Evaluacion-control-proyecto]]
-  -[[07e-Proceso-Implementacion]]
+  - [[07e-Proceso-Implementacion]]
 - Paso 8:
   - [[08a-PMP]]
   - [[08b-Contrato]]
