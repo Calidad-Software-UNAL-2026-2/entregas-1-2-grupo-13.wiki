@@ -156,8 +156,8 @@ resultados finales de ambas técnicas._
 
 | Técnica | Tamaño estimado | Factor de conversión | Esfuerzo estimado (h-persona) | Duración teórica (días laborables) | Observaciones|
 | -- | -- | -- | -- | -- | --|
-| FPA | 100,98 PF ajustados | 9 h/PF | 908,82 | 22,72 | Método de contraste de la estimación.|
-| Planning Poker | 267 SP | 3,62 h/SP | 966,72 | 24,17 | Método seleccionado como base de la estimación del esfuerzo funcional.|
+| FPA | 100,98 PF ajustados | 18 h/PF | 1817,64 | 45,44 | Método de contraste de la estimación.|
+| Planning Poker | 267 SP | 7,16 h/SP | 1911,72 | 47,79 | Método seleccionado como base de la estimación del esfuerzo funcional.|
 
 Ambas técnicas se aplicaron exclusivamente al alcance de los 26 requisitos funcionales de EmergAlert. 
 La duración teórica se calculó considerando un equipo de cinco integrantes con una dedicación de ocho horas diarias. No representa la duración definitiva del cronograma.
