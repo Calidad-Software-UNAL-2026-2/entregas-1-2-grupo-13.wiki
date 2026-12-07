@@ -145,7 +145,7 @@ Al terminar, el equipo habrá ejecutado las tareas 1, 2, 3 y 5 de la actividad b
 
 ## Estimación de esfuerzos (FPA + Planning Poker)
 
-[EmergAlert_Estimacion_Funcional](https://docs.google.com/spreadsheets/d/1I0AbEjIinuyum_lBXSCSn5Q4wwUOGcpS/edit?usp=sharing&ouid=106157340579581574458&rtpof=true&sd=true)
+[EmergAlert_Estimacion_Funcional](https://docs.google.com/spreadsheets/d/1XLrXuUgsk_rbDuCSkmCvsULbb6Ft3aYm/edit?usp=sharing&ouid=106157340579581574458&rtpof=true&sd=true)
 
 _Desarrollar en una hoja de cálculo externa (Excel/Sheets) y adjuntarla
 arrastrándola a este editor. Debajo, agregar la tabla-resumen con los
