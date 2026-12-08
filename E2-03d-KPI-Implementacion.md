@@ -6,10 +6,8 @@
 - **Caracterización en la Entrega 1:** [[07e-Proceso-Implementacion]]
 - **Por qué fue crítico:** Ruta crítica potencial / Calidad / Riesgos, según [[07a-Aplicacion-Normativa]]: "Este proceso concentra la construcción de los componentes de EmergAlert, cuyos resultados constituyen entradas necesarias para los procesos posteriores de integración y verificación. Una ejecución deficiente, una productividad inferior a la estimada o la necesidad de retrabajos pueden prolongar las actividades de desarrollo, retrasar las actividades dependientes y comprometer el cumplimiento del plazo de seis meses. Adicionalmente, los defectos introducidos durante la implementación pueden afectar el cumplimiento de los requisitos de calidad e incrementar los riesgos técnicos asociados al funcionamiento del sistema." El cronograma lo confirma: 7 de las 15 actividades de la ruta crítica son de implementación (ACT-08, ACT-09, ACT-11, ACT-12, ACT-13, ACT-15 y ACT-18), todas con holgura 0.
 ## 2. Objetivo GQM
- 
+
 > Objetivo: Analizar el proceso de implementación (T07) con el propósito de controlarlo con respecto al cumplimiento del plazo de las actividades críticas, la detección y corrección oportuna de defectos y el retrabajo, desde el punto de vista del analista de calidad / mejora continua, en el contexto del desarrollo iterativo e incremental de EmergAlert (tres incrementos internos en 100 días laborables, con piloto en Cali).
- 
-Se elige el propósito **controlar** porque el proyecto aún no tiene datos de una situación previa: controlar es *"detectar desviaciones durante la ejecución"*, mientras que mejorar *"exige comparar con una situación previa"* (Sesión 13, diap. 20). El punto de vista es el del analista de calidad / mejora continua, rol del mapa de procesos ([[03a-Mapa-Procesos-Caracterizacion]]) que, según la necesidad NI-11, *"necesita disponer de indicadores y datos confiables […] para evaluar la efectividad del sistema y proponer acciones de mejora continua"* (#44).
  
 ## 3. Preguntas
  
