@@ -1,39 +1,36 @@
-# Entrega 2 · Paso 3a — Molde de KPI de proceso crítico
-
-> **Tipo de documento:** plantilla. **No se modifica esta página**: se deja intacta como referencia. Por cada proceso crítico de la Entrega 1 (Paso 7, páginas `07c-Proceso-<Nombre>`, `07d-...`), cree una página nueva (Wiki → New Page) con el nombre `E2-03b-KPI-<Proceso>` (luego `E2-03c-KPI-<Proceso>`, y así sucesivamente), copie en ella el contenido de este molde, complételo para ese proceso y enlácela desde la sección **Entrega 2** de `_Sidebar.md`.
-
----
-
+# Entrega 2 · Paso 3d — KPI del proceso de Implementación (T07)
+ 
 ## 1. Identificación del proceso
-
-- **Proceso:**
-- **Caracterización en la Entrega 1:** [[07c-Proceso-<Nombre>]] _(reemplace por el enlace a la página del proceso)_
-- **Por qué fue crítico:** _(calidad, riesgo o ruta crítica; tal como quedó registrado en [[07a-Aplicacion-Normativa]])_
-
+ 
+- **Proceso:** T07 — Implementación (ISO/IEC/IEEE 12207:2017, cláusula 6.4.7).
+- **Caracterización en la Entrega 1:** [[07e-Proceso-Implementacion]]
+- **Por qué fue crítico:** Ruta crítica potencial / Calidad / Riesgos, según [[07a-Aplicacion-Normativa]]: "Este proceso concentra la construcción de los componentes de EmergAlert, cuyos resultados constituyen entradas necesarias para los procesos posteriores de integración y verificación. Una ejecución deficiente, una productividad inferior a la estimada o la necesidad de retrabajos pueden prolongar las actividades de desarrollo, retrasar las actividades dependientes y comprometer el cumplimiento del plazo de seis meses. Adicionalmente, los defectos introducidos durante la implementación pueden afectar el cumplimiento de los requisitos de calidad e incrementar los riesgos técnicos asociados al funcionamiento del sistema." El cronograma lo confirma: 7 de las 15 actividades de la ruta crítica son de implementación (ACT-08, ACT-09, ACT-11, ACT-12, ACT-13, ACT-15 y ACT-18), todas con holgura 0.
 ## 2. Objetivo GQM
-
-*"Analizar [el proceso] con el propósito de [controlarlo / mejorarlo] con respecto a [foco], desde el punto de vista de [rol del proyecto], en el contexto de [proyecto]."*
-
-> Objetivo:
-
+ 
+> Objetivo: Analizar el proceso de implementación (T07) con el propósito de controlarlo con respecto al cumplimiento del plazo de las actividades críticas, la detección y corrección oportuna de defectos y el retrabajo, desde el punto de vista del analista de calidad / mejora continua, en el contexto del desarrollo iterativo e incremental de EmergAlert (tres incrementos internos en 100 días laborables, con piloto en Cali).
+ 
+Se elige el propósito **controlar** porque el proyecto aún no tiene datos de una situación previa: controlar es *"detectar desviaciones durante la ejecución"*, mientras que mejorar *"exige comparar con una situación previa"* (Sesión 13, diap. 20). El punto de vista es el del analista de calidad / mejora continua, rol del mapa de procesos ([[03a-Mapa-Procesos-Caracterizacion]]) que, según la necesidad NI-11, *"necesita disponer de indicadores y datos confiables […] para evaluar la efectividad del sistema y proponer acciones de mejora continua"* (#44).
+ 
 ## 3. Preguntas
-
-Las preguntas permiten juzgar el objetivo y se derivan de lo que hizo crítico al proceso en la Entrega 1. Indique de qué RNF, riesgo o actividad de la ruta crítica proviene cada una, con su número (por ejemplo, `#14`).
-
-| # | Pregunta | Origen (RNF, riesgo o actividad, con `#NN`) |
+ 
+Las preguntas permiten juzgar el objetivo y se derivan de lo que hizo crítico al proceso en la Entrega 1: la ruta crítica del cronograma, el requisito de mantenibilidad y el riesgo de retrabajo.
+ 
+| # | Pregunta | Origen |
 |---|---|---|
-| P1 | | |
-| P2 | | |
-| P3 | | |
-
+| P1 | ¿Las actividades de implementación de la ruta crítica terminan en la fecha planificada? | Actividades de la ruta crítica con holgura 0: ACT-08 #75, ACT-09 #76, ACT-11 #78, ACT-12 #79, ACT-13 #80, ACT-15 #82 y ACT-18 #85 |
+| P2 | ¿Qué proporción de los defectos se detecta dentro de la implementación, antes de que lleguen a integración, verificación o validación? | RNF-06 Mantenibilidad #44 ("evolución del sistema sin introducir regresiones") |
+| P3 | ¿Los defectos detectados durante la implementación se corrigen a tiempo? | RNF-06 Mantenibilidad #44 (diagnóstico y corrección de defectos en máximo 24 horas) |
+| P4 | ¿Cuánto retrabajo genera la implementación sobre componentes ya integrados? | RSG-14 #59 ("Una arquitectura inicial inadecuada obliga a rehacer componentes") |
+ 
 ## 4. KPI
-
-Como mínimo **tres (3) KPI**. La **meta** es el valor que se espera alcanzar; el **umbral de alerta** es el valor a partir del cual el proceso se considera desviado y debe analizarse (puede coincidir con la meta, pero normalmente es más tolerante).
-
+ 
+La **meta** es el valor que se espera alcanzar; el **umbral de alerta** es el valor a partir del cual el proceso se considera desviado y debe analizarse. Todos los KPI miden el proceso, es decir, cómo trabaja el equipo, y no el producto.
+ 
 | KPI | Pregunta que responde | Fórmula y definición operativa | Escala | Meta | Umbral de alerta | Justificación de meta y umbral |
 |---|---|---|---|---|---|---|
-| KPI-1 | | | | | | |
-| KPI-2 | | | | | | |
-| KPI-3 | | | | | | |
-
-> **Recuerde:** un KPI mide **el proceso** (cómo trabaja el equipo: tiempos, esfuerzo, retrabajo, cumplimiento, defectos detectados…), **no el producto**. "El tiempo de respuesta del sistema es menor a 2 s" es una medida de producto (Paso 1). En cambio, "porcentaje de requisitos funcionales cuyos criterios de aceptación fueron validados con el cliente antes de iniciar su desarrollo" es un KPI del proceso de requisitos.
+| KPI-1 Retraso acumulado en la ruta crítica de implementación | P1 | **Fórmula:** Σ máx(0, fecha real de fin − fecha de fin planificada), en días laborables, sobre las actividades de implementación de la ruta crítica ya terminadas. **Qué se cuenta:** solo las 7 actividades críticas de implementación (ACT-08, 09, 11, 12, 13, 15 y 18). **De dónde sale el dato:** la fecha planificada, de la vista Roadmap del Project; la fecha real, del cierre del issue de la actividad. **Cuándo:** al cerrar cada una de esas actividades y al cierre de cada incremento (hitos H-03, H-04 y H-05). | Razón (días laborables) | 0 días | Más de 3,7 días | **Meta:** las actividades críticas tienen holgura 0, así que cualquier retraso mueve la fecha final del proyecto (100 días laborables, [[06a-Intro-Estimacion]]). **Umbral:** 3,7 días es la desviación estándar de la ruta crítica, calculada con las desviaciones PERT de sus 15 actividades. Un retraso menor cabe en la variabilidad esperada del cronograma; uno mayor es una señal real de desviación (Sesión 13, diap. 41). |
+| KPI-2 Eficacia de detección de defectos en la implementación (DRE de T07) | P2 | **Fórmula:** DRE = D_imp / (D_imp + D_post) × 100. **Qué se cuenta:** D_imp son los defectos detectados en pruebas unitarias o en la revisión del *pull request*, antes del merge; D_post son los defectos de componentes del mismo incremento detectados después, en integración, verificación o validación. **De dónde sale el dato:** issues de defecto con la etiqueta de la fase en que se detectaron. **Cuándo:** al cierre de cada incremento y al terminar ACT-20 #87. | Razón (%) | 90 % o más | Menos de 80 % | **Fórmula:** adaptada de la eficacia de eliminación de defectos (Sesión 18, diap. 49). **Meta:** el caso del curso parte de una DRE de 90 % (Sesión 18, diap. 55); se toma como meta inicial porque los defectos que escapan llegan a ACT-19 y ACT-20, que están en la ruta crítica. **Umbral:** por debajo de 80 %, al menos 1 de cada 5 defectos sale de la implementación sin detectarse. Ambos valores se recalibran con la línea base medida al cierre del Incremento 1. |
+| KPI-3 Tiempo medio de corrección de defectos de implementación | P3 | **Fórmula:** Σ (fecha y hora de cierre − fecha y hora de registro) / número de defectos cerrados, en horas. **Qué se cuenta:** los defectos registrados durante la implementación (D_imp del KPI-2), desde que se abre el issue hasta que se fusiona y verifica su corrección. **De dónde sale el dato:** las fechas de apertura y cierre de los issues de defecto en GitHub. **Cuándo:** se calcula al cierre de cada incremento con los defectos cerrados en él. | Razón (horas) | 24 h o menos | Más de 48 h | **Meta:** se adopta como referente el RNF-06 #44, que fija en 24 horas el tiempo promedio de diagnóstico y corrección de las incidencias atribuibles a defectos del software; aplicar el mismo límite durante la construcción evita acumular defectos abiertos. **Umbral:** 48 horas es el doble del referente del RNF-06; un defecto abierto más tiempo bloquea las actividades críticas que dependen del componente, porque no tienen holgura. |
+| KPI-4 Tasa de retrabajo sobre cambios integrados | P4 | **Fórmula:** PR_retrabajo / PR_total × 100. **Qué se cuenta:** PR_retrabajo son los *pull requests* fusionados en el incremento que corrigen o rehacen código que ya había sido fusionado; PR_total son todos los *pull requests* fusionados en el incremento. **De dónde sale el dato:** los *pull requests* de GitHub, marcados con la etiqueta de retrabajo al crearlos. **Cuándo:** al cierre de cada incremento. | Razón (%) | 10 % o menos | Más de 20 % | **Meta:** hasta 1 de cada 10 cambios rehechos se considera compatible con ajustes puntuales detectados en revisión. **Umbral:** por encima de 1 de cada 5, el retrabajo deja de ser puntual y apunta a un problema de diseño o de requisitos, como el que describe RSG-14 #59; además, consume tiempo que el cronograma no tiene previsto en las actividades críticas. Ambos valores se recalibran con la línea base del Incremento 1. |
+ 
+**Fuentes:** Espinosa Bedoya, A. *Método GQM* [Diapositivas, Sesión 13] (diap. 20 y 41) y *Mejora del Proceso de Software* [Diapositivas, Sesión 18] (diap. 49 y 55). Calidad de Software (3007849), Universidad Nacional de Colombia, sede Medellín. Datos del cronograma tomados de los issues ACT-01 a ACT-23 (#68 a #90) y de [[06a-Intro-Estimacion]].
