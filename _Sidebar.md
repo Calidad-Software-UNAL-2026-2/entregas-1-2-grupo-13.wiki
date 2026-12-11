@@ -35,6 +35,7 @@
 - Paso 3:
   - [[E2-03a-Molde-KPI-Proceso]]
   - _(agregar aquí cada proceso: E2-03b-KPI-Nombre, E2-03c-KPI-Nombre, ...)_
+  - [[E2-03b-KPI-Gestion-Calidad]]
   - [[E2-03d-KPI-Implementacion]]
   - [[E2-03c-KPI-Evaluacion-Control]]
 - Paso 4: [[E2-04a-Ciclo-PDCA]]
