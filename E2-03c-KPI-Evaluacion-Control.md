@@ -5,6 +5,7 @@
 - **Proceso:** A02 — Evaluación y control del proyecto (ISO/IEC/IEEE 12207:2017, cláusula 6.3.2).
 - **Caracterización en la Entrega 1:** [[07d-Proceso-Evaluacion-control-proyecto]]
 - **Por qué fue crítico:** Riesgos / Calidad / Ruta crítica, según [[07a-Aplicacion-Normativa]]. Es el proceso que identifica las desviaciones del proyecto, analiza sus causas y establece las acciones correctivas; si falla, los riesgos técnicos, económicos y organizacionales se materializan sin detectarse a tiempo, y se comprometen los requisitos de calidad y los plazos del cronograma. La ruta crítica tiene 15 actividades con holgura 0, así que un retraso que no se detecte a tiempo mueve la fecha final del proyecto.
+
 ## 2. Objetivo GQM
  
 > Objetivo: Analizar el proceso de evaluación y control del proyecto (A02) con el propósito de controlarlo con respecto a la periodicidad del seguimiento, la rapidez y la eficacia de las acciones correctivas y el cumplimiento de la línea base de costos, desde el punto de vista del adquiriente / entidad contratante, en el contexto del desarrollo de EmergAlert (100 días laborables distribuidos en 20 semanas, con piloto en Cali).
