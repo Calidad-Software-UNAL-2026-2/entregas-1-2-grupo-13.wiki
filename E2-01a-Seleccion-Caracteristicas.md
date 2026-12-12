@@ -6,18 +6,20 @@
 
 ## 1. Selección (ISO/IEC 25010:2011)
 
-Seleccione **como mínimo tres (3)** de las ocho características, teniendo en cuenta los RNF de la Entrega 1, el modelo verbal y su extensión. Justifique por qué se **incluye** cada característica seleccionada y por qué se **excluye** cada una de las restantes. Cuando la justificación se apoye en un RNF, escriba su número precedido de `#`.
+La selección de las características de calidad del producto se realizó teniendo en cuenta los requisitos no funcionales de la Entrega 1, el modelo verbal y su extensión, las necesidades del negocio y de los interesados, y la criticidad de las funcionalidades de EmergAlert. Se priorizaron aquellas características que inciden directamente en la comunicación oportuna, accesible y continua de las situaciones de emergencia.
 
-| Característica | ¿Se incluye? (Sí / No) | Justificación | Issue `[CAR-XX]` |
+| Característica | ¿Se incluye? (Sí / No) | Justificación | Issue [CAR-XX] |
 |---|---|---|---|
-| Adecuación funcional | | | |
-| Eficiencia de desempeño | | | |
-| Compatibilidad | | | |
-| Usabilidad | | | |
-| Fiabilidad | | | |
-| Seguridad | | | |
-| Mantenibilidad | | | |
-| Portabilidad | | | |
+| Adecuación funcional | No | Aunque la completitud y corrección de las funcionalidades son importantes para EmergAlert, su evaluación se abordará mediante las pruebas funcionales y los criterios de aceptación de los requisitos funcionales. Se priorizan otras características para el plan de medición. | — |
+| Eficiencia de desempeño | Sí | La comunicación oportuna es fundamental para prevenir pérdidas humanas y materiales. El sistema debe responder en menos de 2 segundos y soportar incrementos extraordinarios de demanda sin degradar el servicio, conforme a los RNF #40 y #43 y las necesidades N-1, N-12 y N-13. | Pendiente |
+| Compatibilidad | No | Aunque EmergAlert depende de la interoperabilidad con el SGC, el IDEAM y otros servicios externos, su verificación se abordará mediante las pruebas de integración y el cumplimiento de los requisitos de interfaz establecidos. | — |
+| Usabilidad | Sí | EmergAlert está dirigido a ciudadanos con diferentes edades, capacidades y niveles de experiencia tecnológica, quienes deben comprender las alertas y reportar emergencias incluso en situaciones de estrés. Su inclusión se fundamenta en los RNF #39 y #42 y las necesidades N-6, N-11, NI-04 y NI-21. | Pendiente |
+| Fiabilidad | Sí | La naturaleza crítica del sistema exige que sus servicios permanezcan disponibles cuando los ciudadanos y las autoridades los necesiten, especialmente durante situaciones de emergencia. Se sustenta en el objetivo de disponibilidad del 99,9 % establecido en el RNF #41, las condiciones de escalabilidad del RNF #43 y las necesidades N-14 y NI-24. | Pendiente |
+| Seguridad | No | Aunque la protección de datos personales, la autenticación y el control de acceso son relevantes, su verificación se abordará mediante los controles y las pruebas de seguridad contemplados en el modelo verbal, tomando como referencia OWASP ASVS. Su exclusión del plan de medición no implica omitir los compromisos asociados a la necesidad N-8. | — |
+| Mantenibilidad | No | A pesar de estar contemplada en el RNF #44, se priorizan las características con mayor incidencia directa en la prestación del servicio durante situaciones de emergencia. Su cumplimiento se verificará mediante revisiones de código, evaluación de la arquitectura y seguimiento de los tiempos de resolución de defectos. | — |
+| Portabilidad | No | El alcance establece Android e iOS como plataformas objetivo, cuyo funcionamiento se verificará mediante las pruebas de aceptación correspondientes. No se contemplan necesidades específicas de migración o reemplazo de plataformas que justifiquen priorizar esta característica. | — |
+
+La exclusión de una característica del plan de medición no implica eliminar los requisitos, necesidades o compromisos de calidad asociados, sino delimitar las características que serán objeto de medición específica en esta etapa.
 
 > **Nota sobre los nombres de la Entrega 1:** el formulario de RNF no usaba exactamente los nombres de la norma. Ubique cada RNF en la característica de la ISO/IEC 25010:2011 que corresponda.
 
