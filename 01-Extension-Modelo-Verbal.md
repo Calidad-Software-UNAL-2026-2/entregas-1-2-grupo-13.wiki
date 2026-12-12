@@ -86,7 +86,7 @@ El alcance del proyecto abarca inicialmente una ciudad piloto, Cali, con la meta
 
   Los umbrales específicos de capacidad serán determinados mediante la estimación de usuarios del piloto en Cali y el análisis de escenarios de carga normal y extraordinaria, tomando como referencia los lineamientos de escalabilidad del MinTIC y las necesidades de las autoridades competentes.
 
-- En cuanto a la mantenibilidad, EmergAlert deberá desarrollarse bajo una arquitectura modular, documentada y con estándares de codificación claros que faciliten el diagnóstico, la corrección de defectos y la evolución del sistema sin introducir regresiones. Tomando como referencia la característica de mantenibilidad de la norma [ISO/IEC 25010](https://www.iso.org/standard/78176.html), el tiempo promedio de diagnóstico y corrección de incidencias atribuibles a defectos del software no deberá exceder las 24 horas desde el registro de la incidencia hasta la verificación de su corrección.
+- En cuanto a la mantenibilidad, EmergAlert deberá desarrollarse bajo una arquitectura modular, documentada y con estándares de codificación claros que faciliten el diagnóstico, la corrección de defectos y la evolución del sistema sin introducir regresiones. Tomando como referencia la característica de mantenibilidad de la norma [ISO/IEC 25010](https://www.iso.org/standard/78176.html), el tiempo máximo de diagnóstico y corrección de incidencias atribuibles a defectos del software no deberá exceder las 24 horas desde el registro de la incidencia hasta la verificación de su corrección.
 
 ## Requisitos de calidad
 - El tiempo máximo de respuesta para la recepción de una alerta deberá ser inferior a 2 segundos, medido desde el registro o publicación de una emergencia validada en la base de datos hasta la recepción de la notificación en el dispositivo del usuario.
@@ -109,7 +109,7 @@ El alcance del proyecto abarca inicialmente una ciudad piloto, Cali, con la meta
 
 >  Resolución de inconsistencia: El modelo verbal original establece una disponibilidad del 95 % en los requisitos de calidad, mientras que los requisitos no funcionales establecen un 99,9 %. Se adopta el valor más exigente, 99,9 %, para mantener la consistencia entre ambos apartados.
 
-- La mantenibilidad del sistema se evaluará mediante el tiempo promedio de diagnóstico y corrección de incidencias atribuibles a defectos del software, el cual no deberá exceder las 24 horas.
+- La mantenibilidad del sistema se evaluará mediante el tiempo máximo de diagnóstico y corrección de incidencias atribuibles a defectos del software, el cual no deberá exceder las 24 horas.
 
 >   Alcance de las incidencias: Se considerarán incidencias los errores o defectos propios de EmergAlert que afecten el funcionamiento esperado de sus funcionalidades, como fallos en la generación de notificaciones, procesamiento de reportes, geolocalización, autenticación o gestión de información.
 
@@ -117,7 +117,7 @@ Se excluyen las interrupciones ocasionadas exclusivamente por factores externos,
 
 El tiempo de resolución se medirá desde el registro de la incidencia hasta la verificación de su corrección.
 
->  Nota: Aunque el tiempo promedio de recuperación se establece en 24 horas, deberá comprobarse su compatibilidad con el objetivo de disponibilidad del 99,9 %, especialmente ante fallas prolongadas.
+>  Nota: La mantenibilidad y la disponibilidad no tienen relacion y no se deben confundir, mantenibilidad hace alusion a defectos en el software, reporte y resolucion de estos defectos en un umbral de 24 horas, no tiene que ver con tener el servicio abajo o sin funcionamiento un software puede funcionar y prestar servicio con defectos en el mismo.
 
 ## Justificación
 La justificación del proyecto radica en la posibilidad de salvar vidas y mitigar daños mediante una plataforma que envíe alertas instantáneas a través de teléfonos móviles.
