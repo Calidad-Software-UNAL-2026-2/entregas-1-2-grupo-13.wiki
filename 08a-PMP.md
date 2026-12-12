@@ -1,5 +1,10 @@
 # Plan de Gestión del Proyecto (PMP) · EmergAlert
 
+| Versión | Fecha | Secciones que cambiaron | Por qué |
+|---|---|---|---|
+| 1.0 | 11/12/2026 | Versión inicial | Entrega 1 |
+| 2.0 | 12/12/2026| Correcciones menores al PMP y a el contrato, principalmente esta tabla de cambios en el PMP | No se habia lei la peticion de crear este recurso en el PMP y habian incongruencias entre patrocinador/adquiriente, se dejó adquiriente |
+
 ## 1. Visión general del proyecto (ISO 5.1)
 
 La norma pide que el lector pueda entender qué proyecto se emprende y cómo se mantendrá vigente su plan. En EmergAlert, la visión se construye desde las necesidades del Paso 2 y el alcance del Paso 4; se contrasta con la estimación del Paso 6 y se controla mediante A02 y A05. Una referencia a la visión del producto no sustituye los compromisos que aún debe formalizar el acuerdo.
