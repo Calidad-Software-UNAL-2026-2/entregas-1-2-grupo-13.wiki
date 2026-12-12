@@ -91,14 +91,12 @@ Cualquiera de las partes podrá solicitar la terminación anticipada por incumpl
 
 ## 11. Firmas
 
-| Por el adquirente (rol académico) | Por el Proveedor (Grupo 13) |
+| Por el adquirente | Por el Proveedor (Grupo 13) |
 |---|---|
 | Albeiro Espinosa Bedoya, patrocinador académico | Jerónimo Rúa Herrera, representante del Grupo 13 (proveedor) |
-| Constancia académica: [si aplica] | Constancia académica: [si aplica] |
+| | |
 
 ## Anexo 1. Especificación y criterios de aceptación
-
-**Base a versionar antes de firmar:** [[04b-declaracion-alcance]], [[02e-requisitos-interfaz]] y registro de RF/RNF. Los casos siguientes resumen criterios clave y no sustituyen la especificación completa.
 
 | Criterio | Comprobación y evidencia |
 |---|---|
