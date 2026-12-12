@@ -105,7 +105,7 @@ La plataforma deberá desarrollarse considerando los siguientes objetivos:
 - Disponibilidad mínima del 99,9 %.
 - Puntuación de usabilidad SUS superior a 70 puntos.
 - Clasificación y presentación de reportes graves en el panel administrativo en menos de dos segundos.
-- Tiempo promedio de diagnóstico y corrección de defectos del software no superior a 24 horas.
+- Tiempo máximo de diagnóstico y corrección de defectos del software no superior a 24 horas.
 - Capacidad de escalabilidad ante el crecimiento de usuarios y los incrementos extraordinarios de demanda durante emergencias.
 - Accesibilidad e interfaces intuitivas, considerando las necesidades de personas con discapacidad.
 - Arquitectura modular, documentada y mantenible.
@@ -148,7 +148,7 @@ La responsabilidad funcional de EmergAlert se concentra en la comunicación, cla
 
 ### 4.7. Garantía de funcionamiento de servicios e infraestructura externos
 
-Las interrupciones ocasionadas exclusivamente por fallos de conectividad de los usuarios, indisponibilidad de servicios de terceros o problemas de infraestructura ajenos al software no se incluirán en las incidencias atribuibles a defectos propios de EmergAlert para el cálculo del tiempo promedio de diagnóstico y corrección.
+Las interrupciones ocasionadas exclusivamente por fallos de conectividad de los usuarios, indisponibilidad de servicios de terceros o problemas de infraestructura ajenos al software no se incluirán en las incidencias atribuibles a defectos propios de EmergAlert para el cálculo del tiempo máximo de diagnóstico y corrección.
 
 Esta exclusión no elimina los requisitos de disponibilidad y rendimiento establecidos para la plataforma.
 
