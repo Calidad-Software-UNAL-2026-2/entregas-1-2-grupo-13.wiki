@@ -4,7 +4,7 @@
 |---|---|---|---|
 | 1.0 | 11/12/2026 | Versión inicial | Entrega 1 |
 | 2.0 | 12/12/2026 | Correcciones menores al PMP y a el contrato, principalmente esta tabla de cambios en el PMP | No se habia leído la peticion de crear este recurso en el PMP y habian incongruencias entre patrocinador/adquiriente, se dejó adquiriente |
-| 3.0 | 12/12/2026| [[01-Extension-Modelo-Verbal]], [[02b Actores]], [[04b-Declaracion-Alcance]], [[05a-Intro-Gestion-Riesgos]],[[08a-PMP]], [[08b-Contrato]], Issue #44 (RNF-06 Mantenibilidad), Issue #28 (RF-15 Consultar indicadores de calidad del software), Issue #46 (RSG-01 Incumplimiento de la disponibilidad) | Correccion completa del requisito no funcional RNF-06 #44 anteriormente se habia propuesto como 24 horas promedio para la resolucion de una incidencia mientras el modelo verbal dice explícitamente 24 máximo para la resolucion de una incidencia, esto modifica todos los documentos que dependian de la meción de este requisito. |
+| 3.0 | 12/12/2026| [[01-Extension-Modelo-Verbal]], [[02b Actores]], [[04b-Declaracion-Alcance]], [[05a-Intro-Gestion-Riesgos]],[[08a-PMP]], [[08b-Contrato]], Issue #44 (RNF-06 Mantenibilidad), Issue #29 (RF-15 Consultar indicadores de calidad del software), Issue #46 (RSG-01 Incumplimiento de la disponibilidad) | Correccion completa del requisito no funcional RNF-06 #44 anteriormente se habia propuesto como 24 horas promedio para la resolucion de una incidencia mientras el modelo verbal dice explícitamente 24 máximo para la resolucion de una incidencia, esto modifica todos los documentos que dependian de la meción de este requisito. |
 
 ## 1. Visión general del proyecto (ISO 5.1)
 
