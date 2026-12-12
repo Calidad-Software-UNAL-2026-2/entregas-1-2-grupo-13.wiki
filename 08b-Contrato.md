@@ -5,7 +5,7 @@
 Para este ejercicio de la asignatura Calidad de Software, las partes desempeñan los siguientes roles:
 
 - **EmergAlert, Grupo 13 (proveedor):** equipo encargado de diseñar, implementar, probar y entregar EmergAlert. Su representante para el ejercicio es **Jerónimo Rúa Herrera**.
-- **Cliente o adquirente:** la contraparte del ejercicio, representada en el rol de **patrocinador académico** por el profesor **Albeiro Espinosa Bedoya**.
+- **Cliente o adquirente:** Adquiriente encargado de licitar, aprovar y definir acuerdos con el provedor en representación por el el profesor **Albeiro Espinosa Bedoya**.
 
 La comunicación entre las partes será directa, de organización a organización (B2B), a través de sus representantes o contactos designados. Las notificaciones de entrega, las observaciones, la aceptación y los cambios quedarán por escrito.
 
@@ -59,7 +59,7 @@ El precio fijo por el alcance pactado es de **COP 400.000.000**. El esquema comp
 | H-06 | Entrega y aceptación final, semana 20 | 47.000.000 |
 | **Total** | | **400.000.000** |
 
-El cierre de H-01 a H-05 se dejará por escrito con evidencia del cumplimiento del hito; el pago correspondiente no equivale a la aceptación final del software ni inicia la garantía. H-06 se acredita con el acta de aceptación final. Cada pago por hito deberá hacerse en un máximo de **siete días calendario desde su aprobación por escrito**. La responsabilidad por el costo de la nube durante la operación se establece en la cláusula 9. Las cifras son parte del ejercicio académico y no constituyen un compromiso real de pago del patrocinador.
+El cierre de H-01 a H-05 se dejará por escrito con evidencia del cumplimiento del hito; el pago correspondiente no equivale a la aceptación final del software ni inicia la garantía. H-06 se acredita con el acta de aceptación final. Cada pago por hito deberá hacerse en un máximo de **siete días calendario desde su aprobación por escrito**. La responsabilidad por el costo de la nube durante la operación se establece en la cláusula 9.
 
 El presupuesto del Paso 6 es una referencia de planificación: **COP 270.250.513** de línea base de costos y **COP 297.275.564** de presupuesto total incluida la reserva de gestión. Ninguna cifra se convierte por sí sola en precio ni en pago al Proveedor (Grupo 13).
 
@@ -93,7 +93,7 @@ Cualquiera de las partes podrá solicitar la terminación anticipada por incumpl
 
 | Por el adquirente | Por el Proveedor (Grupo 13) |
 |---|---|
-| Albeiro Espinosa Bedoya, patrocinador académico | Jerónimo Rúa Herrera, representante del Grupo 13 (proveedor) |
+| Albeiro Espinosa Bedoya, adquiriente | Jerónimo Rúa Herrera, representante del Grupo 13 (proveedor) |
 | | |
 
 ## Anexo 1. Especificación y criterios de aceptación
