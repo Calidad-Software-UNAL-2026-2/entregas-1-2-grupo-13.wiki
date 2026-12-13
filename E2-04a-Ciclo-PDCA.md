@@ -69,14 +69,11 @@ Este resultado constituye la línea base del ciclo PDCA, puesto que representa e
 
 - **Por qué es una señal real de desviación y no una variación normal:**
 
-  El tiempo promedio de respuesta supera en 2 días laborables el umbral de alerta y en 4 días laborables la meta establecida en el Paso 3. Además, las cinco desviaciones presentan tiempos de respuesta superiores a 5 días laborables, con una mediana de 7 días y una desviación estándar muestral de 1 día. Esto permite identificar que el promedio elevado no se debe únicamente a un caso aislado.
+  El tiempo promedio de respuesta de 7 días laborables supera en 2 días el umbral de alerta y en 4 días la meta establecida para el KPI-3. Asimismo, las cinco desviaciones analizadas presentan tiempos de respuesta superiores al umbral de alerta, con una mediana de 7 días y una desviación estándar muestral de 1 día. Estos resultados evidencian que las demoras son recurrentes y no corresponden a un caso aislado.
 
-  De acuerdo con la justificación del KPI-3, cinco días laborables corresponden a una semana completa de trabajo. Superar este umbral indica que las desviaciones pueden permanecer pendientes de aprobación durante más de un periodo de seguimiento.
+  Dado que el seguimiento del proyecto se realiza semanalmente, los tiempos de respuesta superiores a 5 días laborables retrasan la toma de decisiones y el tratamiento oportuno de las desviaciones. Esta situación adquiere mayor relevancia al involucrar actividades pertenecientes a la ruta crítica, cuya demora puede afectar el cumplimiento del cronograma y los objetivos de calidad del incremento.
 
-  Considerando que las actividades afectadas pertenecen a la ruta crítica y cuentan con una holgura de cero días, estas demoras pueden comprometer el cumplimiento del cronograma y los objetivos de calidad del incremento.
-
-  Siguiendo lo presentado en la Sesión 13 sobre la interpretación de las métricas, la decisión de iniciar el ciclo PDCA se fundamenta en el incumplimiento del umbral de alerta, la distribución de los tiempos registrados y el contexto del proyecto. No se pretende establecer una conclusión estadística sobre la estabilidad del proceso, debido a que no se dispone de una serie histórica de mediciones reales.
-
+  El incumplimiento del umbral de alerta y la recurrencia de las demoras justifican el inicio del ciclo PDCA, orientado a identificar las causas del problema y mejorar el desempeño del proceso A02 en la aprobación de acciones correctivas.
 
 ---
 
