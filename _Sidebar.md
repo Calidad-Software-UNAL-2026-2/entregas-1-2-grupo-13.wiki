@@ -39,6 +39,6 @@
   - [[E2-03d-KPI-Implementacion]]
   - [[E2-03c-KPI-Evaluacion-Control]]
 - Paso 4: [[E2-04a-Ciclo-PDCA]]
-  -[[E2-04a-Ciclo-PDCA]]
+  - [[E2-04a-Ciclo-PDCA]]
 - Paso 5: [[E2-05a-Practicas-Mejora-Continua]]
 - Paso 6: [[08a-PMP]] (actualizar sobre la misma página)
