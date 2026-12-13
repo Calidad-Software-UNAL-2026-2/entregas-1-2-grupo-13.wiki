@@ -81,22 +81,28 @@ Este resultado constituye la línea base del ciclo PDCA, puesto que representa e
 
 ### 1.1 Diagrama de Ishikawa
 
-El diagrama de Ishikawa permite organizar las posibles causas de un problema en diferentes categorías, facilitando su identificación y análisis antes de establecer acciones de mejora (Espinosa Bedoya, Sesión 18, diap. 22–23).
+El diagrama de Ishikawa permite identificar y organizar las posibles causas de un problema, facilitando el análisis de los factores que afectan el desempeño de un proceso.
 
-Para EmergAlert, el efecto analizado corresponde al tiempo promedio de respuesta ante desviaciones superior al umbral de alerta del KPI-3.
+En el proceso A02 — Evaluación y control del proyecto, el problema identificado corresponde al tiempo promedio de respuesta ante desviaciones, cuyo valor de 7 días laborables supera el umbral de alerta de 5 días establecido para el KPI-3.
 
-Se consideran cuatro categorías: personas, proceso, herramientas e información.
+Para analizar las causas de este incumplimiento, se consideran cuatro categorías: personas, proceso, herramientas e información. Estas permiten evaluar los factores organizativos y operativos que intervienen en el registro, análisis y aprobación de las acciones correctivas.
+
+**Figura 1. Diagrama de Ishikawa — Demoras en la aprobación de acciones correctivas.**
 
 **INSERTAR AQUÍ EL DIAGRAMA DE ISHIKAWA.**
 
+A continuación, se describen las posibles causas identificadas en cada categoría y su relación con el problema.
+
 | **Categoría** | **Causa** | **Explicación** |
 |---|---|---|
-| Personas | Autoridad de aprobación no delimitada. | En el escenario simulado, los integrantes identifican y registran las desviaciones, pero no tienen suficiente claridad respecto a quién debe aprobar las acciones correctivas. Esto genera consultas adicionales y retrasa la toma de decisiones. La situación es coherente con la brecha identificada en la sección 4.6.3 de [[08a-PMP]], relacionada con la definición de autoridades y responsabilidades de los procesos de apoyo. |
-| Proceso | Ausencia de un plazo interno de aprobación y de un mecanismo de escalamiento. | Se plantea que el procedimiento de evaluación y control utilizado durante la simulación no establece un plazo específico para aprobar las acciones correctivas ni un mecanismo para atender los casos que permanecen pendientes. Como consecuencia, algunas decisiones se aplazan hasta la siguiente revisión de seguimiento. |
-| Herramientas | Registros de desviaciones sin campos uniformes de aprobación. | Aunque GitHub Issues y GitHub Projects permiten realizar el seguimiento de las actividades, en el escenario simulado los registros de desviaciones no utilizan una estructura común para identificar la acción propuesta, el responsable de aprobación, el plazo y el estado de la decisión. |
-| Información | Evidencias e información de impacto dispersas. | La información necesaria para evaluar las desviaciones se encuentra distribuida entre los registros de actividades, los resultados de las evaluaciones y los comentarios de seguimiento. Esto genera consultas adicionales antes de determinar y aprobar la acción correctiva correspondiente. |
+| Personas | Falta de claridad en la asignación de responsabilidades de aprobación. | Los integrantes del equipo identifican y registran las desviaciones, pero no existe suficiente claridad sobre quién tiene la autoridad para aprobar las acciones correctivas. Esto genera consultas adicionales entre los responsables y retrasa la toma de decisiones. |
+| Proceso | Ausencia de plazos de aprobación y mecanismos de escalamiento. | El procedimiento de evaluación y control no establece un plazo interno para aprobar las acciones correctivas ni determina cómo proceder cuando una decisión permanece pendiente. Como consecuencia, algunas desviaciones continúan sin atención hasta la siguiente reunión de seguimiento. |
+| Herramientas | Falta de estandarización en el registro de desviaciones. | Los registros realizados mediante GitHub Issues no cuentan con una estructura uniforme que permita identificar fácilmente la acción correctiva propuesta, el responsable de su aprobación, el plazo y el estado de la decisión. Esto dificulta el seguimiento de las acciones pendientes. |
+| Información | Dispersión de las evidencias y de la información sobre el impacto de las desviaciones. | La información necesaria para evaluar las desviaciones se encuentra distribuida entre los registros de actividades, los resultados de las evaluaciones y los comentarios de seguimiento. Por tanto, los responsables deben recopilar y revisar información adicional antes de aprobar las acciones correctivas. |
 
-Las causas relacionadas con el procedimiento, las herramientas y la información se plantean como hipótesis del escenario simulado. No corresponden a deficiencias comprobadas mediante la ejecución real de EmergAlert.
+Las causas identificadas están relacionadas principalmente con la organización del procedimiento de aprobación de acciones correctivas. La falta de responsabilidades claramente definidas, plazos de aprobación, registros estandarizados e información consolidada dificulta la toma oportuna de decisiones y contribuye al aumento del tiempo de respuesta del proceso A02.
+
+A partir de estas posibles causas, se aplica la técnica de los cinco porqués para profundizar en el origen del problema y determinar la causa raíz sobre la cual se deben orientar las acciones de mejora.
 
 ### 1.2 Cinco porqués
 
