@@ -13,7 +13,9 @@ Se conservan los indicadores, metas, umbrales de alerta, actividades y requisito
 
   Se selecciona este proceso debido a su relación con la calidad, los riesgos y la ruta crítica de EmergAlert. Una gestión inadecuada de las desviaciones puede ocasionar que los problemas identificados durante el desarrollo permanezcan sin atención, comprometiendo el cumplimiento de los requisitos de calidad y los plazos establecidos en el cronograma.
 
-- **Momento del cronograma en que ocurre:** H-04 — Incremento 2: Alertas geolocalizadas, durante el desarrollo y seguimiento de las siguientes actividades:
+- **Momento del cronograma en que ocurre:** Durante el desarrollo del segundo incremento de EmergAlert, correspondiente al hito H-04 — Alertas geolocalizadas. El escenario simulado se sitúa en el seguimiento de las actividades ACT-12 (#79), ACT-13 (#80) y ACT-15 (#82), relacionadas con la integración de fuentes oficiales, la identificación de áreas de afectación y la gestión de alertas.
+
+  Se selecciona este momento porque las tres actividades pertenecen a la ruta crítica del proyecto y una demora en la aprobación de acciones correctivas podría comprometer el cumplimiento del cronograma. El ciclo PDCA se aplica al proceso A02, encargado de gestionar estas desviaciones, y no directamente al desarrollo técnico de las actividades mencionadas.
 
   - ACT-12 (#79): Implementar la integración con SGC e IDEAM.
   - ACT-13 (#80): Implementar la identificación de áreas de afectación.
