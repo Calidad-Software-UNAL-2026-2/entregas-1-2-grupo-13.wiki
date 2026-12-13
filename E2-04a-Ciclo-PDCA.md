@@ -1,9 +1,11 @@
+# Entrega 2 — Paso 4a: Ciclo PDCA
 
-# Entrega 2 · Paso 4a — Ciclo PDCA
+El ciclo PDCA (Planificar, Hacer, Verificar y Actuar) constituye una metodología de mejora continua orientada a identificar problemas en los procesos, analizar sus causas, implementar acciones de mejora y evaluar los resultados obtenidos.
 
-El ciclo PDCA se desarrolla sobre el proceso de Evaluación y Control del Proyecto (A02) de EmergAlert, siguiendo la metodología de mejora continua presentada en la Sesión 18 de Calidad de Software (Espinosa Bedoya, diap. 13–17).
+En EmergAlert, su aplicación se centra en el proceso A02 — Evaluación y control del proyecto, con el objetivo de reducir el tiempo de respuesta ante desviaciones y mejorar la gestión de las acciones correctivas.
 
-Se conservan los indicadores, metas, umbrales de alerta, actividades y requisitos establecidos en las entregas anteriores. Las desviaciones, los tiempos de respuesta y los resultados del ciclo corresponden a una simulación académica.
+El desarrollo del ciclo parte del análisis de los resultados del KPI-3, considerando las metas y los umbrales de alerta establecidos para el proceso, así como su incidencia en el cumplimiento del cronograma y los objetivos de calidad del proyecto.
+
 
 ---
 
