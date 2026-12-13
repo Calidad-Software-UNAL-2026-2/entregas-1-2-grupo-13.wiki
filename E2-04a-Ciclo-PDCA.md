@@ -13,25 +13,23 @@ Se conservan los indicadores, metas, umbrales de alerta, actividades y requisito
 
   Se selecciona este proceso debido a su relación con la calidad, los riesgos y la ruta crítica de EmergAlert. Una gestión inadecuada de las desviaciones puede ocasionar que los problemas identificados durante el desarrollo permanezcan sin atención, comprometiendo el cumplimiento de los requisitos de calidad y los plazos establecidos en el cronograma.
 
-- **Momento del cronograma en que ocurre:** Durante el desarrollo del segundo incremento de EmergAlert, correspondiente al hito H-04 — Alertas geolocalizadas. El escenario simulado se sitúa en el seguimiento de las actividades ACT-12 (#79), ACT-13 (#80) y ACT-15 (#82), relacionadas con la integración de fuentes oficiales, la identificación de áreas de afectación y la gestión de alertas.
-
-  Se selecciona este momento porque las tres actividades pertenecen a la ruta crítica del proyecto y una demora en la aprobación de acciones correctivas podría comprometer el cumplimiento del cronograma. El ciclo PDCA se aplica al proceso A02, encargado de gestionar estas desviaciones, y no directamente al desarrollo técnico de las actividades mencionadas.
+- **Momento del cronograma en que ocurre:** Durante el desarrollo del segundo incremento de EmergAlert, correspondiente al hito H-04 — Alertas geolocalizadas, específicamente en el seguimiento de las siguientes actividades:
 
   - ACT-12 (#79): Implementar la integración con SGC e IDEAM.
   - ACT-13 (#80): Implementar la identificación de áreas de afectación.
   - ACT-15 (#82): Implementar la consulta y gestión de alertas.
 
-  Estas actividades pertenecen a la ruta crítica del proyecto y cuentan con una holgura de cero días, según el cronograma establecido en [[06a-Intro-Estimacion]].
+  Durante el seguimiento de estas actividades se identificaron demoras en la aprobación de las acciones correctivas. Esta situación requiere atención prioritaria, debido a que las tres actividades pertenecen a la ruta crítica del proyecto y no cuentan con holgura para absorber posibles retrasos.
 
 - **KPI que cruzó su umbral de alerta:** KPI-3 — Tiempo de respuesta ante desviaciones.
 
   Este indicador responde a la pregunta P3 del objetivo GQM definido en [[E2-03c-KPI-Evaluacion-Control]]: ¿Las desviaciones detectadas reciben una acción correctiva a tiempo?
 
-- **Qué pasó:** Durante el segundo incremento se simula la identificación de cinco desviaciones relacionadas con la integración de fuentes oficiales, la identificación de áreas de afectación y la consulta de alertas.
+- **Qué pasó:** Durante el desarrollo del segundo incremento de EmergAlert se identificaron cinco desviaciones relacionadas con la integración de fuentes oficiales, la identificación de áreas de afectación y la consulta y gestión de alertas.
 
-  A pesar de que las desviaciones fueron registradas, la aprobación de las acciones correctivas presentó demoras. En el escenario planteado, los integrantes tuvieron dificultades para determinar quién debía aprobar las acciones, consolidar las evidencias necesarias y realizar el seguimiento de las decisiones pendientes.
+  Las desviaciones fueron registradas en GitHub Issues; sin embargo, transcurrió un promedio de 7 días laborables entre su registro y la aprobación de las acciones correctivas correspondientes, superando el umbral de alerta de 5 días establecido para el KPI-3 del proceso A02.
 
-  Esta situación representa un problema para el proceso A02, puesto que las desviaciones fueron identificadas, pero su tratamiento no se inició oportunamente. Al estar relacionadas con actividades críticas, las demoras pueden comprometer el cumplimiento de los plazos y los objetivos de calidad del incremento.
+  Esta demora dificulta la atención oportuna de los problemas y pone en riesgo el cumplimiento del cronograma, dado que las actividades afectadas pertenecen a la ruta crítica del proyecto. Ante esta situación, se inicia un ciclo PDCA para identificar las causas de las demoras y mejorar el procedimiento de aprobación de las acciones correctivas.
 
 - **Valor observado del KPI (línea base del ciclo):** 7 días laborables.
 
