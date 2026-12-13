@@ -89,7 +89,8 @@ Para analizar las causas de este incumplimiento, se consideran cuatro categoría
 
 **Figura 1. Diagrama de Ishikawa — Demoras en la aprobación de acciones correctivas.**
 
-**INSERTAR AQUÍ EL DIAGRAMA DE ISHIKAWA.**
+<img width="1774" height="887" alt="Diagrama de Ishikawa_ Evaluación y control" src="https://github.com/user-attachments/assets/ccc9ea9f-38c3-484c-98c0-b31a29a60cc9" />
+
 
 A continuación, se describen las posibles causas identificadas en cada categoría y su relación con el problema.
 
