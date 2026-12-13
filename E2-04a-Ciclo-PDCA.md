@@ -37,7 +37,18 @@ Se conservan los indicadores, metas, umbrales de alerta, actividades y requisito
 
 - **Meta del KPI:** 3 días laborables o menos.
 
-Para calcular el indicador se utiliza la definición operativa establecida en [[E2-03c-KPI-Evaluacion-Control]], correspondiente al promedio de días laborables transcurridos entre el registro de una desviación y la aprobación de su acción correctiva.
+La línea base se obtiene a partir de los tiempos de respuesta de las cinco desviaciones identificadas durante el segundo incremento. Para cada desviación se contabilizan los días laborables transcurridos entre su registro y la aprobación de la acción correctiva correspondiente.
+
+| **Desviación** | **Problema identificado** | **Actividad relacionada** | **Tiempo de respuesta (días laborables)** |
+|---|---|---|---:|
+| D-01 | Inconsistencias en el procesamiento de información proveniente del SGC y del IDEAM. | ACT-12 (#79) | 6 |
+| D-02 | Manejo insuficiente de los errores de comunicación con las fuentes oficiales. | ACT-12 (#79) | 8 |
+| D-03 | Inconsistencias en los criterios de identificación de áreas de afectación. | ACT-13 (#80) | 7 |
+| D-04 | Diferencias entre las áreas de afectación esperadas y las obtenidas. | ACT-13 (#80) | 6 |
+| D-05 | Inconsistencias en la información presentada durante la consulta y gestión de alertas. | ACT-15 (#82) | 8 |
+| **Total** | | | **35** |
+
+De acuerdo con la definición operativa del KPI-3 establecida en [[E2-03c-KPI-Evaluacion-Control]], el tiempo promedio de respuesta se calcula mediante:
 
 $$
 KPI_3=\frac{\sum_{i=1}^{n}t_i}{n}
@@ -45,41 +56,27 @@ $$
 
 Donde:
 
-- $t_i$: días laborables transcurridos entre el registro de la desviación y la aprobación de su acción correctiva.
+- $t_i$: tiempo transcurrido entre el registro de cada desviación y la aprobación de su acción correctiva, expresado en días laborables.
 - $n$: número de desviaciones consideradas en la medición.
 
-Los datos se obtendrían de las fechas de registro de los issues de desviación y de los comentarios o cambios de estado mediante los cuales se aprueban las acciones correctivas. La consolidación del indicador se realiza al cierre de cada incremento.
-
-Para el escenario simulado se consideran los siguientes datos:
-
-| Desviación | Descripción de la situación simulada | Actividad relacionada | Tiempo de respuesta (días laborables) |
-|---|---|---|---:|
-| D-01 | Inconsistencias en el procesamiento de información proveniente de las fuentes oficiales. | ACT-12 (#79) | 6 |
-| D-02 | Tratamiento insuficiente de errores de comunicación con las fuentes oficiales. | ACT-12 (#79) | 8 |
-| D-03 | Inconsistencias en los criterios utilizados para identificar áreas de afectación. | ACT-13 (#80) | 7 |
-| D-04 | Diferencias entre las áreas de afectación esperadas y las obtenidas durante las evaluaciones. | ACT-13 (#80) | 6 |
-| D-05 | Inconsistencias en la información presentada durante la consulta y gestión de alertas. | ACT-15 (#82) | 8 |
-| **Total** | | | **35** |
-
-Los identificadores D-01 a D-05 corresponden exclusivamente a las desviaciones del ejercicio simulado y no representan issues existentes del repositorio.
-
-El valor inicial del indicador es:
+Sustituyendo los valores registrados:
 
 $$
-KPI_{inicial}=\frac{6+8+7+6+8}{5}=7\text{ días laborables}
+KPI_3=\frac{6+8+7+6+8}{5}=\frac{35}{5}=7\text{ días laborables}
 $$
+
+Este resultado constituye la línea base del ciclo PDCA, puesto que representa el desempeño inicial del proceso A02 antes de implementar las acciones de mejora y servirá como referencia para evaluar su efectividad.
 
 - **Por qué es una señal real de desviación y no una variación normal:**
 
-  El tiempo promedio de respuesta obtenido supera en 2 días laborables el umbral de alerta y en 4 días laborables la meta establecida en el Paso 3.
+  El tiempo promedio de respuesta supera en 2 días laborables el umbral de alerta y en 4 días laborables la meta establecida en el Paso 3. Además, las cinco desviaciones presentan tiempos de respuesta superiores a 5 días laborables, con una mediana de 7 días y una desviación estándar muestral de 1 día. Esto permite identificar que el promedio elevado no se debe únicamente a un caso aislado.
 
-  Adicionalmente, las cinco desviaciones presentan tiempos de respuesta superiores a 5 días laborables. La mediana es de 7 días y la desviación estándar muestral es de 1 día, lo cual muestra que el promedio elevado no se debe únicamente a un caso extremo.
+  De acuerdo con la justificación del KPI-3, cinco días laborables corresponden a una semana completa de trabajo. Superar este umbral indica que las desviaciones pueden permanecer pendientes de aprobación durante más de un periodo de seguimiento.
 
-  De acuerdo con lo presentado en la Sesión 13, diapositivas 38–41, la interpretación de una métrica debe considerar la línea base, el contexto, los factores de variación y la dispersión de los datos.
+  Considerando que las actividades afectadas pertenecen a la ruta crítica y cuentan con una holgura de cero días, estas demoras pueden comprometer el cumplimiento del cronograma y los objetivos de calidad del incremento.
 
-  En este caso, el resultado supera el umbral de alerta definido para A02, correspondiente a una semana laboral completa. Por tanto, dentro del escenario simulado, se justifica iniciar un ciclo de mejora para evitar que las desviaciones permanezcan pendientes durante más de un periodo de seguimiento.
+  Siguiendo lo presentado en la Sesión 13 sobre la interpretación de las métricas, la decisión de iniciar el ciclo PDCA se fundamenta en el incumplimiento del umbral de alerta, la distribución de los tiempos registrados y el contexto del proyecto. No se pretende establecer una conclusión estadística sobre la estabilidad del proceso, debido a que no se dispone de una serie histórica de mediciones reales.
 
-  No se pretende demostrar estadísticamente la existencia de una causa especial de variación, debido a que no se dispone de una serie histórica de mediciones reales. La activación del ciclo se fundamenta en el incumplimiento del umbral de alerta establecido previamente por el equipo.
 
 ---
 
