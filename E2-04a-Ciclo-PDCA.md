@@ -187,19 +187,141 @@ El alcance del plan se limita a mejorar la ejecución del proceso A02, sin modif
 
 ---
 
-<html>
-<body>
-<!--StartFragment--><h2><span>2. Hacer</span></h2><p><span>El plan de acción se implementó mediante una prueba piloto simulada durante el segundo incremento de EmergAlert, específicamente en el seguimiento de las actividades ACT-12 (#79), ACT-13 (#80) y ACT-15 (#82).</span></p><p><span>Durante los dos primeros días laborables del ciclo, el equipo definió el procedimiento para el tratamiento de las desviaciones, estableció las responsabilidades correspondientes y elaboró una plantilla común para su registro en GitHub Issues. Asimismo, se estableció un plazo interno de aprobación de 3 días laborables y un mecanismo de seguimiento de las decisiones pendientes al finalizar el segundo día desde su registro.</span></p><p><span>Entre los días laborables 3 y 7 del ciclo se aplicó el procedimiento a cinco nuevas desviaciones, conservando la cantidad de casos y su distribución por actividad respecto a la línea base.</span></p><h3><span>Implementación del plan de acción</span></h3>
-Acción | Actividad realizada durante la simulación | Día laborable del ciclo
--- | -- | --
-A1. Definir el procedimiento para el tratamiento de desviaciones. | Se establecieron las actividades de registro, análisis, aprobación, ejecución y verificación de las acciones correctivas, junto con las responsabilidades correspondientes. | 1
-A2. Estandarizar el registro de desviaciones. | Se elaboró una plantilla común para documentar las desviaciones en GitHub Issues. | 2
-A3. Establecer plazos y mecanismos de seguimiento. | Se estableció el plazo de aprobación de 3 días laborables y la revisión de las decisiones pendientes al finalizar el segundo día. | 2
-A4. Implementar una prueba piloto. | Se socializó el procedimiento y se aplicó al tratamiento de cinco nuevas desviaciones relacionadas con las actividades ACT-12, ACT-13 y ACT-15. | 3 a 7
+## 2. Hacer
 
-<p><span>Durante la simulación, cuatro de las cinco acciones correctivas fueron aprobadas dentro del plazo interno de 3 días laborables. Únicamente la desviación D-09 requirió un tiempo adicional debido a la necesidad de complementar las evidencias técnicas.</span></p><p><span>Al cierre de la prueba piloto, las cinco acciones correctivas se encontraban aprobadas, quedando pendientes su ejecución y posterior verificación de efectividad, de acuerdo con el procedimiento establecido en 07d-Proceso-Evaluacion-control-proyecto.</span></p><p><span>Los tiempos correspondientes a la ejecución y verificación no se incluyen en la medición del KPI-3, puesto que este indicador considera únicamente el tiempo transcurrido entre el registro de la desviación y la aprobación de la acción correctiva.</span></p><p><span>Los registros consolidados constituyen la información de entrada para la evaluación del desempeño del proceso en la siguiente etapa del ciclo PDCA.</span></p><!--EndFragment-->
-</body>
-</html>
+El plan de acción se implementó mediante una prueba piloto simulada durante el segundo incremento de EmergAlert, específicamente en el seguimiento de las actividades ACT-12 (#79), ACT-13 (#80) y ACT-15 (#82).
+
+Durante los dos primeros días laborables del ciclo, el equipo definió el procedimiento para el tratamiento de las desviaciones, estableció las responsabilidades correspondientes y elaboró una plantilla común para su registro en GitHub Issues. Asimismo, se estableció un plazo interno de aprobación de 3 días laborables y un mecanismo de seguimiento de las decisiones pendientes al finalizar el segundo día desde su registro.
+
+Entre los días laborables 3 y 7 del ciclo se aplicó el procedimiento a cinco nuevas desviaciones, conservando la cantidad de casos y su distribución por actividad respecto a la línea base.
+
+### Implementación del plan de acción
+
+| **Acción** | **Actividad realizada durante la simulación** | **Día laborable del ciclo** |
+|---|---|---|
+| A1. Definir el procedimiento para el tratamiento de desviaciones. | Se establecieron las actividades de registro, análisis, aprobación, ejecución y verificación de las acciones correctivas, junto con las responsabilidades correspondientes. | 1 |
+| A2. Estandarizar el registro de desviaciones. | Se elaboró una plantilla común para documentar las desviaciones en GitHub Issues. | 2 |
+| A3. Establecer plazos y mecanismos de seguimiento. | Se estableció el plazo de aprobación de 3 días laborables y la revisión de las decisiones pendientes al finalizar el segundo día. | 2 |
+| A4. Implementar una prueba piloto. | Se socializó el procedimiento y se aplicó al tratamiento de cinco nuevas desviaciones relacionadas con las actividades ACT-12, ACT-13 y ACT-15. | 3 a 7 |
+
+### Registro de las desviaciones
+
+Durante la prueba piloto se simularon cinco registros mediante la plantilla establecida para GitHub Issues. En cada registro se incorporó la información necesaria para analizar la desviación, formular una acción correctiva y realizar el seguimiento de su aprobación.
+
+#### Desviación D-06
+
+| **Campo** | **Información registrada** |
+|---|---|
+| Identificación | D-06. |
+| Origen | ACT-12 (#79) — Implementar la integración con SGC e IDEAM. |
+| Descripción | Se identificaron registros provenientes de las fuentes oficiales con campos incompletos, lo que dificulta el procesamiento de la información. |
+| Fecha de registro | Día laborable 3 del ciclo. |
+| Evidencia | Resultado de una prueba de integración en la que se identificaron registros con información faltante. |
+| Análisis de impacto | Posibles errores en el procesamiento y presentación de la información utilizada para generar alertas. |
+| Acción correctiva propuesta | Incorporar validaciones de los campos requeridos antes de procesar la información recibida. |
+| Responsable de aprobación | Responsable autorizado del proceso A02. |
+| Fecha límite de aprobación | Día laborable 6 del ciclo. |
+| Fecha de aprobación | Día laborable 5 del ciclo. |
+| Estado | Acción correctiva aprobada, pendiente de ejecución y verificación. |
+
+#### Desviación D-07
+
+| **Campo** | **Información registrada** |
+|---|---|
+| Identificación | D-07. |
+| Origen | ACT-12 (#79) — Implementar la integración con SGC e IDEAM. |
+| Descripción | El sistema no gestiona adecuadamente las interrupciones temporales en la comunicación con las fuentes oficiales. |
+| Fecha de registro | Día laborable 3 del ciclo. |
+| Evidencia | Resultado de una prueba de integración en la que se simuló la interrupción temporal de la comunicación con una fuente oficial. |
+| Análisis de impacto | Posibles retrasos en la actualización de la información requerida para generar alertas. |
+| Acción correctiva propuesta | Incorporar mecanismos de reintento y notificación de errores de comunicación con las fuentes oficiales. |
+| Responsable de aprobación | Responsable autorizado del proceso A02. |
+| Fecha límite de aprobación | Día laborable 6 del ciclo. |
+| Fecha de aprobación | Día laborable 6 del ciclo. |
+| Estado | Acción correctiva aprobada, pendiente de ejecución y verificación. |
+
+#### Desviación D-08
+
+| **Campo** | **Información registrada** |
+|---|---|
+| Identificación | D-08. |
+| Origen | ACT-13 (#80) — Implementar la identificación de áreas de afectación. |
+| Descripción | Se identificaron inconsistencias en la delimitación de las áreas de afectación para determinadas ubicaciones geográficas. |
+| Fecha de registro | Día laborable 4 del ciclo. |
+| Evidencia | Comparación entre las áreas de afectación esperadas y las obtenidas durante una prueba funcional. |
+| Análisis de impacto | Posible identificación incorrecta de las zonas afectadas por un evento. |
+| Acción correctiva propuesta | Revisar y ajustar los criterios utilizados para delimitar las áreas de afectación. |
+| Responsable de aprobación | Responsable autorizado del proceso A02. |
+| Fecha límite de aprobación | Día laborable 7 del ciclo. |
+| Fecha de aprobación | Día laborable 6 del ciclo. |
+| Estado | Acción correctiva aprobada, pendiente de ejecución y verificación. |
+
+#### Desviación D-09
+
+| **Campo** | **Información registrada** |
+|---|---|
+| Identificación | D-09. |
+| Origen | ACT-13 (#80) — Implementar la identificación de áreas de afectación. |
+| Descripción | Se identificaron diferencias en los resultados obtenidos al evaluar ubicaciones próximas a los límites de un área de afectación. |
+| Fecha de registro | Día laborable 3 del ciclo. |
+| Evidencia | Resultados preliminares de pruebas funcionales que no permitieron determinar completamente las condiciones en las que se presentaba el problema. |
+| Análisis de impacto | Posible inclusión o exclusión incorrecta de ubicaciones dentro de las áreas de afectación. |
+| Acción correctiva propuesta | Revisar los criterios de inclusión de ubicaciones y complementar las pruebas correspondientes a los límites de las áreas de afectación. |
+| Responsable de aprobación | Responsable autorizado del proceso A02. |
+| Fecha límite de aprobación | Día laborable 6 del ciclo. |
+| Fecha de aprobación | Día laborable 7 del ciclo. |
+| Estado | Acción correctiva aprobada fuera del plazo interno, pendiente de ejecución y verificación. |
+
+#### Desviación D-10
+
+| **Campo** | **Información registrada** |
+|---|---|
+| Identificación | D-10. |
+| Origen | ACT-15 (#82) — Implementar la consulta y gestión de alertas. |
+| Descripción | La información presentada durante la consulta de determinadas alertas no coincide con la información almacenada por el sistema. |
+| Fecha de registro | Día laborable 5 del ciclo. |
+| Evidencia | Resultado de una prueba funcional en la que se comparó la información presentada al usuario con los datos almacenados. |
+| Análisis de impacto | Posible presentación de información incorrecta durante la consulta de alertas. |
+| Acción correctiva propuesta | Revisar el procesamiento y la presentación de los datos durante la consulta de alertas. |
+| Responsable de aprobación | Responsable autorizado del proceso A02. |
+| Fecha límite de aprobación | Día laborable 8 del ciclo. |
+| Fecha de aprobación | Día laborable 7 del ciclo. |
+| Estado | Acción correctiva aprobada, pendiente de ejecución y verificación. |
+
+### Seguimiento de las decisiones pendientes
+
+Como parte del procedimiento implementado, se revisó el estado de las desviaciones al finalizar el segundo día laborable desde su registro. Cuando una acción correctiva permanecía pendiente de aprobación, se notificó al responsable autorizado para priorizar su atención.
+
+| **Desviación** | **Día de seguimiento** | **Resultado del seguimiento** |
+|---|---|---|
+| D-06 | Día 5 | La información registrada fue suficiente para completar el análisis y aprobar la acción correctiva. |
+| D-07 | Día 5 | La acción permanecía pendiente de aprobación. Se notificó al responsable autorizado y se obtuvo su aprobación al día siguiente. |
+| D-08 | Día 6 | Se completó el análisis de impacto y se aprobó la acción correctiva. |
+| D-09 | Día 5 | Se notificó al responsable autorizado y se solicitó información técnica adicional para completar el análisis de impacto. |
+| D-10 | Día 7 | Se revisó la información registrada y se aprobó la acción correctiva. |
+
+En el caso de la desviación D-09, las evidencias incorporadas inicialmente no fueron suficientes para completar el análisis de impacto. Durante el día laborable 6 se complementó la información mediante pruebas adicionales sobre los límites de las áreas de afectación. La revisión de estos resultados permitió aprobar la acción correctiva durante el día laborable 7, superando en un día el plazo interno establecido.
+
+### Consolidación de los resultados de la prueba piloto
+
+Al finalizar la prueba piloto se consolidaron los registros de las cinco desviaciones atendidas. Para cada caso se calculó el tiempo transcurrido entre el registro de la desviación y la aprobación de su acción correctiva, mediante la diferencia entre el día laborable de aprobación y el día laborable de registro.
+
+| **Desviación** | **Actividad relacionada** | **Día de registro** | **Día límite** | **Día de aprobación** | **Tiempo de respuesta (días laborables)** |
+|---|---|---:|---:|---:|---:|
+| D-06 | ACT-12 (#79) | 3 | 6 | 5 | 2 |
+| D-07 | ACT-12 (#79) | 3 | 6 | 6 | 3 |
+| D-08 | ACT-13 (#80) | 4 | 7 | 6 | 2 |
+| D-09 | ACT-13 (#80) | 3 | 6 | 7 | 4 |
+| D-10 | ACT-15 (#82) | 5 | 8 | 7 | 2 |
+| **Total** | | | | | **13** |
+
+Durante la simulación, cuatro de las cinco acciones correctivas fueron aprobadas dentro del plazo interno de 3 días laborables. Únicamente la desviación D-09 requirió un tiempo adicional debido a la necesidad de complementar las evidencias técnicas.
+
+Al cierre de la prueba piloto, las cinco acciones correctivas se encontraban aprobadas, quedando pendientes su ejecución y posterior verificación de efectividad, de acuerdo con el procedimiento establecido en 07d-Proceso-Evaluacion-control-proyecto.
+
+Los tiempos correspondientes a la ejecución y verificación no se incluyen en la medición del KPI-3, puesto que este indicador considera únicamente el tiempo transcurrido entre el registro de la desviación y la aprobación de la acción correctiva.
+
+Los registros consolidados constituyen la información de entrada para la evaluación del desempeño del proceso en la siguiente etapa del ciclo PDCA.
 
 ---
 
