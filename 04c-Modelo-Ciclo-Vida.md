@@ -16,11 +16,9 @@ Aunque el proyecto contempla una única entrega oficial al Adquiriente / entidad
 
 ## Orden y relación entre los procesos seleccionados
 
-El mapa de procesos elaborado en el Paso 3 contempla **21 procesos de ISO/IEC/IEEE 12207:2017**, distribuidos en tres procesos estratégicos, seis de apoyo y doce clave o misionales.
+_(explicación detallada, apoyándose en el mapa de procesos del Paso 3)_
 
-**Figura 1. Mapa de procesos de EmergAlert.** Las entradas, actividades, salidas y recursos de cada uno de los 21 procesos de la figura se describen en [[03a-Mapa-Procesos-Caracterizacion]]. El flujo de los procesos clave (T02 a T13) generado con GitHub Actions está en [docs/mapa-procesos.md](https://github.com/Calidad-Software-UNAL-2026-2/entregas-1-2-grupo-13/blob/main/docs/mapa-procesos.md).
-
-<a href="https://github.com/user-attachments/assets/45ba53f2-3311-4e1c-8923-119e55e92191"><img width="100%" alt="Mapa de procesos EmergAlert" src="https://github.com/user-attachments/assets/45ba53f2-3311-4e1c-8923-119e55e92191" /></a>
+El mapa de procesos elaborado en el Paso 3 contempla **22 procesos de ISO/IEC/IEEE 12207:2017**, distribuidos en cuatro procesos estratégicos, seis de apoyo y doce clave o misionales.
 
 El mapa representa una secuencia principal de procesos clave, complementada por las contribuciones de los procesos estratégicos y de apoyo. Para adoptar el modelo iterativo e incremental, esta secuencia se utilizará como referencia para cada incremento, permitiendo repetir los procesos necesarios y retroalimentar las actividades anteriores cuando se identifiquen defectos, cambios o necesidades de mejora.
 
