@@ -187,50 +187,19 @@ El alcance del plan se limita a mejorar la ejecución del proceso A02, sin modif
 
 ---
 
-## 2. Hacer
+<html>
+<body>
+<!--StartFragment--><h2><span>2. Hacer</span></h2><p><span>El plan de acción se implementó mediante una prueba piloto simulada durante el segundo incremento de EmergAlert, específicamente en el seguimiento de las actividades ACT-12 (#79), ACT-13 (#80) y ACT-15 (#82).</span></p><p><span>Durante los dos primeros días laborables del ciclo, el equipo definió el procedimiento para el tratamiento de las desviaciones, estableció las responsabilidades correspondientes y elaboró una plantilla común para su registro en GitHub Issues. Asimismo, se estableció un plazo interno de aprobación de 3 días laborables y un mecanismo de seguimiento de las decisiones pendientes al finalizar el segundo día desde su registro.</span></p><p><span>Entre los días laborables 3 y 7 del ciclo se aplicó el procedimiento a cinco nuevas desviaciones, conservando la cantidad de casos y su distribución por actividad respecto a la línea base.</span></p><h3><span>Implementación del plan de acción</span></h3>
+Acción | Actividad realizada durante la simulación | Día laborable del ciclo
+-- | -- | --
+A1. Definir el procedimiento para el tratamiento de desviaciones. | Se establecieron las actividades de registro, análisis, aprobación, ejecución y verificación de las acciones correctivas, junto con las responsabilidades correspondientes. | 1
+A2. Estandarizar el registro de desviaciones. | Se elaboró una plantilla común para documentar las desviaciones en GitHub Issues. | 2
+A3. Establecer plazos y mecanismos de seguimiento. | Se estableció el plazo de aprobación de 3 días laborables y la revisión de las decisiones pendientes al finalizar el segundo día. | 2
+A4. Implementar una prueba piloto. | Se socializó el procedimiento y se aplicó al tratamiento de cinco nuevas desviaciones relacionadas con las actividades ACT-12, ACT-13 y ACT-15. | 3 a 7
 
-El plan de acción se implementa mediante una prueba piloto durante el segundo incremento de EmergAlert, específicamente en el seguimiento de las actividades ACT-12 (#79), ACT-13 (#80) y ACT-15 (#82).
-
-Inicialmente, el equipo define el procedimiento para el tratamiento de las desviaciones y establece las responsabilidades correspondientes. Se diferencian las actividades de aprobación, ejecución y verificación de las acciones correctivas, puesto que el KPI-3 mide únicamente el tiempo transcurrido entre el registro de una desviación y la aprobación de la acción correspondiente.
-
-### Implementación del procedimiento
-
-El tratamiento de las desviaciones se realiza mediante las siguientes actividades:
-
-1. Registrar la desviación identificada en GitHub Issues.
-2. Relacionar la desviación con la actividad, requisito o riesgo correspondiente.
-3. Incorporar las evidencias y realizar el análisis de impacto.
-4. Formular una acción correctiva para atender el problema identificado.
-5. Asignar el responsable autorizado para aprobar la acción correctiva.
-6. Revisar las decisiones pendientes al finalizar el segundo día laborable desde su registro.
-7. Registrar la aprobación de la acción correctiva y continuar con su ejecución y posterior verificación.
-
-Para garantizar que los integrantes del equipo dispongan de la información necesaria para evaluar las desviaciones y tomar decisiones, se establece una plantilla común de registro en GitHub Issues.
-
-| **Campo** | **Información que se registra** |
-|---|---|
-| Identificación | Identificador de la desviación. |
-| Origen | Actividad, requisito o riesgo relacionado con la desviación. |
-| Descripción | Situación observada y condición esperada. |
-| Fecha de registro | Fecha en la que se documenta la desviación. |
-| Evidencia | Información que respalda la existencia de la desviación. |
-| Análisis de impacto | Posibles consecuencias sobre la calidad, el cronograma, el costo o los riesgos del proyecto. |
-| Acción correctiva propuesta | Medida planteada para atender el problema y sus causas. |
-| Responsable de aprobación | Persona o rol autorizado para aprobar la acción correctiva. |
-| Fecha límite de aprobación | Fecha establecida para aprobar la acción correctiva, considerando el plazo interno de 3 días laborables. |
-| Fecha de aprobación | Fecha en la que se aprueba formalmente la acción correctiva. |
-| Estado | Situación actual de la desviación dentro del procedimiento de tratamiento. |
-
-### Desarrollo de la prueba piloto
-
-El procedimiento se aplica a cinco nuevas desviaciones relacionadas con las mismas actividades consideradas en la línea base. Se mantiene la cantidad de casos y su distribución por actividad, con el propósito de facilitar la comparación de los resultados antes y después de implementar las acciones de mejora.
-
-Durante la aplicación del procedimiento, cuatro desviaciones reciben la aprobación de sus acciones correctivas dentro del plazo establecido. Sin embargo, una de ellas requiere información técnica adicional para completar el análisis de impacto, por lo que su aprobación se realiza después de 4 días laborables.
-
-Esta situación permite identificar que, además de establecer responsabilidades y plazos de aprobación, es necesario garantizar que las evidencias incorporadas desde el registro inicial sean suficientes para evaluar la desviación y determinar la acción correctiva correspondiente.
-
-Una vez aprobadas las acciones correctivas, se continúa con su ejecución y verificación de acuerdo con la caracterización establecida en [[07d-Proceso-Evaluacion-control-proyecto]]. La aprobación de una acción correctiva no implica el cierre de la desviación, puesto que este depende de la comprobación de su efectividad.
-
+<p><span>Durante la simulación, cuatro de las cinco acciones correctivas fueron aprobadas dentro del plazo interno de 3 días laborables. Únicamente la desviación D-09 requirió un tiempo adicional debido a la necesidad de complementar las evidencias técnicas.</span></p><p><span>Al cierre de la prueba piloto, las cinco acciones correctivas se encontraban aprobadas, quedando pendientes su ejecución y posterior verificación de efectividad, de acuerdo con el procedimiento establecido en 07d-Proceso-Evaluacion-control-proyecto.</span></p><p><span>Los tiempos correspondientes a la ejecución y verificación no se incluyen en la medición del KPI-3, puesto que este indicador considera únicamente el tiempo transcurrido entre el registro de la desviación y la aprobación de la acción correctiva.</span></p><p><span>Los registros consolidados constituyen la información de entrada para la evaluación del desempeño del proceso en la siguiente etapa del ciclo PDCA.</span></p><!--EndFragment-->
+</body>
+</html>
 
 ---
 
