@@ -163,12 +163,9 @@ Facilitará el acceso a personas de zonas rurales que no tienen medios directos 
 
 ## 5. EDT / WBS
 
-_Herramienta libre (diagrams.net, PowerPoint, Excel, a mano, etc.).
-Arrastra la imagen/captura directamente a este editor — GitHub la sube
-y genera el enlace automáticamente._
 
-<!-- Arrastra aquí la imagen del EDT -->
-<img width="1674" height="812" alt="EDT- Calidad de software drawio" src="https://github.com/user-attachments/assets/5ed588ce-8102-46bb-954c-deca26fb2a06" />
+<img width="1669" height="685" alt="EDT- Calidad de software drawio (1)" src="https://github.com/user-attachments/assets/b40f1184-a988-4ce4-8228-95fdf4eec91c" />
+
 
 
 ## 6. Índice de entregables del proyecto
